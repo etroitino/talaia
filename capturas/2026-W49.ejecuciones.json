@@ -138,7 +138,7 @@
 "2026-11-30T11"
 ],
 "rss_desde": "2026-11-29T21:38:34+00:00",
-"rss_hasta": "2026-11-30T10:53:40+00:00"
+"rss_hasta": "2026-11-30T11:00:20+00:00"
 },
 "dw": {
 "error": {},
@@ -238,7 +238,7 @@
 "2026-11-30T11"
 ],
 "rss_desde": "2026-11-29T08:10:00+00:00",
-"rss_hasta": "2026-11-30T10:59:12+00:00"
+"rss_hasta": "2026-11-30T11:05:28+00:00"
 },
 "el-pais": {
 "error": {},
@@ -258,7 +258,7 @@
 "2026-11-30T11"
 ],
 "rss_desde": "2026-11-11T16:19:04+00:00",
-"rss_hasta": "2026-11-30T10:58:43+00:00"
+"rss_hasta": "2026-11-30T11:02:42+00:00"
 },
 "el-periodico": {
 "error": {},
@@ -278,7 +278,7 @@
 "2026-11-30T11"
 ],
 "rss_desde": "2026-11-27T11:49:07+00:00",
-"rss_hasta": "2026-11-30T09:50:00+00:00"
+"rss_hasta": "2026-11-30T10:00:21+00:00"
 },
 "el-punt-avui-girona": {
 "error": {
@@ -287,7 +287,8 @@
 "2026-11-30T03": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-11-30T07": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-11-30T09": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-11-30T10": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-11-30T10": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-11-30T11": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-11-29T23",
@@ -325,7 +326,7 @@
 "2026-11-30T11"
 ],
 "rss_desde": "2026-10-04T10:42:43+00:00",
-"rss_hasta": "2026-11-30T10:41:20+00:00"
+"rss_hasta": "2026-11-30T10:52:23+00:00"
 },
 "euronews": {
 "error": {
@@ -347,7 +348,7 @@
 "2026-11-30T11"
 ],
 "rss_desde": "2026-11-28T11:29:27+00:00",
-"rss_hasta": "2026-11-30T10:53:43+00:00"
+"rss_hasta": "2026-11-30T11:06:47+00:00"
 },
 "france-24": {
 "error": {
@@ -409,7 +410,7 @@
 "2026-11-30T11"
 ],
 "rss_desde": "2026-11-25T21:45:21+00:00",
-"rss_hasta": "2026-11-30T10:00:17+00:00"
+"rss_hasta": "2026-11-30T10:57:28+00:00"
 },
 "la-vanguardia": {
 "error": {},
@@ -429,7 +430,7 @@
 "2026-11-30T11"
 ],
 "rss_desde": "2026-09-13T03:50:00+00:00",
-"rss_hasta": "2026-11-30T09:45:39+00:00"
+"rss_hasta": "2026-11-30T10:47:32+00:00"
 },
 "maldita": {
 "error": {
