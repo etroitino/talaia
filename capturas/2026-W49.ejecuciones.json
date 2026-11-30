@@ -22,7 +22,7 @@
 "2026-11-30T03"
 ],
 "rss_desde": "2026-11-29T16:31:01+00:00",
-"rss_hasta": "2026-11-30T03:11:08+00:00"
+"rss_hasta": "2026-11-30T03:16:11+00:00"
 },
 "al-jazeera": {
 "error": {},
@@ -171,7 +171,8 @@
 "el-punt-avui-girona": {
 "error": {
 "2026-11-30T01": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-11-30T02": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-11-30T02": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-11-30T03": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-11-29T23",
