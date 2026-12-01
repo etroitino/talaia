@@ -168,7 +168,7 @@
 "2026-12-01T01"
 ],
 "rss_desde": "2026-11-27T16:46:47+00:00",
-"rss_hasta": "2026-12-01T00:16:30+00:00"
+"rss_hasta": "2026-12-01T01:11:55+00:00"
 },
 "cgtn": {
 "error": {},
@@ -372,7 +372,7 @@
 "2026-12-01T01"
 ],
 "rss_desde": "2026-11-27T20:28:12+00:00",
-"rss_hasta": "2026-11-30T23:59:57+00:00"
+"rss_hasta": "2026-12-01T01:12:06+00:00"
 },
 "el-nacional": {
 "error": {},
@@ -491,7 +491,8 @@
 "2026-11-30T17": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-11-30T19": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-11-30T20": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-11-30T22": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-11-30T22": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-01T01": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-11-29T23",
@@ -1044,7 +1045,7 @@
 "2026-12-01T01"
 ],
 "rss_desde": "2026-11-25T11:15:35+00:00",
-"rss_hasta": "2026-12-01T00:45:18+00:00"
+"rss_hasta": "2026-12-01T01:03:53+00:00"
 },
 "verificat": {
 "error": {},
