@@ -1298,7 +1298,8 @@
 },
 "maldita": {
 "error": {
-"2026-11-30T00": "HTTP Error 503: Service Unavailable"
+"2026-11-30T00": "HTTP Error 503: Service Unavailable",
+"2026-12-02T03": "The read operation timed out"
 },
 "ok": [
 "2026-11-29T23",
@@ -1778,7 +1779,7 @@
 "2026-12-02T03"
 ],
 "rss_desde": "2026-11-29T13:15:55+00:00",
-"rss_hasta": "2026-12-01T19:31:33+00:00"
+"rss_hasta": "2026-12-02T03:34:42+00:00"
 },
 "the-guardian": {
 "error": {},
