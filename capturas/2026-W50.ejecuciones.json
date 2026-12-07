@@ -143,7 +143,7 @@
 "2026-12-07T20"
 ],
 "rss_desde": "2026-12-04T19:02:19+00:00",
-"rss_hasta": "2026-12-07T19:03:43+00:00"
+"rss_hasta": "2026-12-07T20:04:54+00:00"
 },
 "cgtn": {
 "error": {},
@@ -230,7 +230,7 @@
 "2026-12-07T20"
 ],
 "rss_desde": "2026-11-08T09:54:00+00:00",
-"rss_hasta": "2026-12-07T17:27:00+00:00"
+"rss_hasta": "2026-12-07T20:07:00+00:00"
 },
 "efe-verifica": {
 "error": {},
@@ -375,7 +375,7 @@
 "2026-12-07T20"
 ],
 "rss_desde": "2026-11-27T04:30:01+00:00",
-"rss_hasta": "2026-12-07T19:52:38+00:00"
+"rss_hasta": "2026-12-07T20:00:05+00:00"
 },
 "el-periodico": {
 "error": {},
@@ -414,7 +414,8 @@
 "2026-12-07T12": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-07T13": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-07T14": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-07T18": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-07T18": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-07T20": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-06T23",
@@ -499,7 +500,7 @@
 "2026-12-07T20"
 ],
 "rss_desde": "2026-12-05T12:53:24+00:00",
-"rss_hasta": "2026-12-07T18:59:21+00:00"
+"rss_hasta": "2026-12-07T20:06:08+00:00"
 },
 "france-24": {
 "error": {
@@ -828,7 +829,7 @@
 "2026-12-07T20"
 ],
 "rss_desde": "2026-12-05T23:11:16+00:00",
-"rss_hasta": "2026-12-07T19:48:17+00:00"
+"rss_hasta": "2026-12-07T20:04:44+00:00"
 },
 "tehran-times": {
 "error": {
@@ -888,7 +889,7 @@
 "2026-12-07T20"
 ],
 "rss_desde": "2026-12-02T16:56:00+00:00",
-"rss_hasta": "2026-12-07T19:39:59+00:00"
+"rss_hasta": "2026-12-07T19:59:22+00:00"
 },
 "verificat": {
 "error": {},
