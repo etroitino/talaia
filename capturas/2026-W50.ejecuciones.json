@@ -399,7 +399,7 @@
 "2026-12-12T04"
 ],
 "rss_desde": "2026-12-06T15:39:18+00:00",
-"rss_hasta": "2026-12-12T03:41:25+00:00"
+"rss_hasta": "2026-12-12T04:05:40+00:00"
 },
 "ara": {
 "error": {},
@@ -1596,7 +1596,7 @@
 "2026-12-12T04"
 ],
 "rss_desde": "2026-12-05T19:30:00+00:00",
-"rss_hasta": "2026-12-11T23:00:00+00:00"
+"rss_hasta": "2026-12-12T04:30:00+00:00"
 },
 "el-pais": {
 "error": {},
@@ -1889,7 +1889,8 @@
 "2026-12-11T19": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-11T21": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-12T00": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-12T02": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-12T02": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-12T04": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-06T23",
@@ -2705,7 +2706,7 @@
 "2026-12-12T04"
 ],
 "rss_desde": "2026-12-03T10:38:00+00:00",
-"rss_hasta": "2026-12-12T02:03:04+00:00"
+"rss_hasta": "2026-12-12T04:23:07+00:00"
 },
 "la-vanguardia": {
 "error": {},
@@ -3508,7 +3509,7 @@
 "2026-12-12T04"
 ],
 "rss_desde": "2026-11-29T13:10:06+00:00",
-"rss_hasta": "2026-12-12T02:51:38+00:00"
+"rss_hasta": "2026-12-12T04:22:40+00:00"
 },
 "rtve": {
 "error": {},
