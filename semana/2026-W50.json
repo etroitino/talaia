@@ -5,9 +5,9 @@
  "period_start": "2026-12-07T00:00:00+01:00",
  "period_end_exclusive": "2026-12-14T00:00:00+01:00",
  "cutoff_at": "2026-12-13T23:00:00+00:00",
- "generated_at": "2026-12-14T07:10:21+00:00",
+ "generated_at": "2026-12-14T12:31:47+00:00",
  "status": "cerrado",
- "analysis_status": "sin_ia",
+ "analysis_status": "parcial",
  "analysis_note": "análisis interrumpido: cuota de Groq agotada (HTTP 429)",
  "coverage_warnings": [
   {
@@ -31,11 +31,11 @@
   "last_capture": "2026-12-13T22:00:00+00:00",
   "capture_hours": 168,
   "expected_hours": 168,
-  "articles": 10952
+  "articles": 10956
  },
- "model_id": null,
+ "model_id": "openai/gpt-oss-120b",
  "prompt_version": "2026-10-25.1",
- "input_hash": "sha256:dfa72a27b235f97565b77ee03ec89b9ab8cb01d5570bed8ecb691aac895c4254",
+ "input_hash": "sha256:6c5b55b7a87b39374e8eea056a68a46063d300d506ed283fbb6b33af83b61962",
  "synthetic": false,
  "sources": [
   {
@@ -288,9 +288,9 @@
    "window_start": "2026-12-06T23:00:39+00:00",
    "window_end": "2026-12-13T22:14:49+00:00",
    "articles_in_period": 211,
-   "articles_evaluated": 5,
+   "articles_evaluated": 6,
    "access_counts": {
-    "completo": 5
+    "completo": 6
    },
    "capture_hours_ok": 168,
    "errors": [
@@ -306,11 +306,11 @@
    "status": "evaluable",
    "window_start": "2026-12-06T23:05:00+00:00",
    "window_end": "2026-12-13T22:24:06+00:00",
-   "articles_in_period": 1216,
+   "articles_in_period": 1218,
    "articles_evaluated": 6,
    "access_counts": {
-    "completo": 5,
-    "parcial": 1
+    "completo": 4,
+    "parcial": 2
    },
    "capture_hours_ok": 168,
    "errors": [],
@@ -324,7 +324,7 @@
    "status": "evaluable",
    "window_start": "2026-12-07T06:00:14+00:00",
    "window_end": "2026-12-13T22:59:12+00:00",
-   "articles_in_period": 468,
+   "articles_in_period": 469,
    "articles_evaluated": 5,
    "access_counts": {
     "completo": 2,
@@ -392,11 +392,11 @@
    "source_id": "el-mundo",
    "status": "evaluable",
    "window_start": "2026-12-06T23:02:55+00:00",
-   "window_end": "2026-12-13T22:25:58+00:00",
-   "articles_in_period": 467,
-   "articles_evaluated": 5,
+   "window_end": "2026-12-13T22:57:07+00:00",
+   "articles_in_period": 468,
+   "articles_evaluated": 6,
    "access_counts": {
-    "completo": 5
+    "completo": 6
    },
    "capture_hours_ok": 168,
    "errors": [],
@@ -411,9 +411,9 @@
    "window_start": "2026-12-06T23:03:00+00:00",
    "window_end": "2026-12-13T22:49:44+00:00",
    "articles_in_period": 727,
-   "articles_evaluated": 4,
+   "articles_evaluated": 3,
    "access_counts": {
-    "parcial": 4
+    "parcial": 3
    },
    "capture_hours_ok": 168,
    "errors": [],
@@ -511,7 +511,8 @@
    "articles_in_period": 155,
    "articles_evaluated": 6,
    "access_counts": {
-    "completo": 6
+    "completo": 5,
+    "parcial": 1
    },
    "capture_hours_ok": 168,
    "errors": [],
@@ -545,8 +546,9 @@
    "articles_in_period": 218,
    "articles_evaluated": 6,
    "access_counts": {
-    "inaccesible": 2,
-    "parcial": 4
+    "parcial": 4,
+    "completo": 1,
+    "inaccesible": 1
    },
    "capture_hours_ok": 168,
    "errors": [
@@ -621,9 +623,9 @@
    "window_start": "2026-12-06T23:28:36+00:00",
    "window_end": "2026-12-13T22:29:02+00:00",
    "articles_in_period": 654,
-   "articles_evaluated": 6,
+   "articles_evaluated": 7,
    "access_counts": {
-    "completo": 2,
+    "completo": 3,
     "parcial": 4
    },
    "capture_hours_ok": 168,
@@ -673,9 +675,9 @@
    "window_start": "2026-12-06T23:38:34+00:00",
    "window_end": "2026-12-13T14:57:44+00:00",
    "articles_in_period": 213,
-   "articles_evaluated": 4,
+   "articles_evaluated": 3,
    "access_counts": {
-    "parcial": 2,
+    "parcial": 1,
     "completo": 2
    },
    "capture_hours_ok": 168,
@@ -740,17 +742,34 @@
   }
  ],
  "selection": {
-  "candidates": 8564,
+  "candidates": 8572,
   "rule": "Se reagrupan desde cero los titulares capturados en el periodo; un suceso necesita medios de al menos 2 países. Orden: más países distintos, luego más medios distintos, luego el artículo más reciente.",
   "reason_fewer": null
  },
  "events": [
   {
    "id": "ev-b5247ddeb5",
-   "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-   "title_is_headline": true,
-   "title_source_id": "bbc-news",
-   "summary_claims": [],
+   "title": "Explosiones en fábrica de explosivos en Serbia dejan muertos, heridos y desplazados",
+   "title_is_headline": false,
+   "summary_claims": [
+    {
+     "id": "ev-b5247ddeb5-c1",
+     "text": "Las explosiones en la fábrica de explosivos de Serbia causaron al menos trece muertos y entre mil setecientos y mil ochocientos heridos, según varios medios.",
+     "evidence_ids": [
+      "e-f35ed6212668-2",
+      "e-c5b7a577754f-1",
+      "e-c70bbefae0a0-1"
+     ]
+    },
+    {
+     "id": "ev-b5247ddeb5-c2",
+     "text": "Las autoridades investigan la causa del siniestro y no descartan la posibilidad de sabotaje.",
+     "evidence_ids": [
+      "e-f35ed6212668-3",
+      "e-46b21c1e4d50-4"
+     ]
+    }
+   ],
    "source_ids": [
     "3cat-324",
     "abc",
@@ -797,7 +816,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/serbia-lendema-de-lexplosio-a-baric-entre-el-dol-la-solidaritat-i-linterrogant-del-sabotatge/noticia/3444980/",
      "title": "Sèrbia, l'endemà de l'explosió a Baric: entre el dol, la solidaritat i l'interrogant del sabotatge",
      "published_at": "2026-12-13T09:36:24+00:00",
-     "retrieved_at": "2026-12-14T07:14:16+00:00",
+     "retrieved_at": "2026-12-14T12:35:05+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -815,13 +834,13 @@
      "final_url": "https://www.abc.es/internacional/varios-muertos-700-heridos-explosion-complejo-industrial-20261212093512-nt.html",
      "title": "Al menos once muertos y 1.770 heridos por la explosión de un complejo industrial de defensa en Serbia",
      "published_at": "2026-12-12T08:52:07+00:00",
-     "retrieved_at": "2026-12-14T07:14:19+00:00",
+     "retrieved_at": "2026-12-14T12:35:08+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
      "access_reason": "el medio declara contenido de pago: solo la parte visible",
-     "text_hash": "sha256:0e043794f47dc4a744780219bbf7fb9a5c0504f4690fa4b7ee0f8add13f9d2cf",
-     "text_chars": 6750,
+     "text_hash": "sha256:32287cf750c4328f4b37895d3966bdd0e206b9163fd4722673b30767732df579",
+     "text_chars": 6716,
      "extraction_scope": "cuerpo_parcial",
      "language": "es",
      "analyzed": false
@@ -833,7 +852,7 @@
      "final_url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
      "title": "Serbia mourns as factory explosions death toll rises to 13",
      "published_at": "2026-12-13T12:25:50+00:00",
-     "retrieved_at": "2026-12-14T07:14:21+00:00",
+     "retrieved_at": "2026-12-14T12:35:10+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -851,7 +870,7 @@
      "final_url": "https://www.ara.cat/internacional/explosio-instal-lacio-industria-defensa-serbia-causa-700-ferits_1_5940562.html",
      "title": "Gairebé 1.800 ferits i almenys 13 morts per diverses detonacions en una fàbrica d’explosius a Sèrbia",
      "published_at": "2026-12-12T08:28:34+00:00",
-     "retrieved_at": "2026-12-14T07:14:23+00:00",
+     "retrieved_at": "2026-12-14T12:35:13+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -869,12 +888,12 @@
      "final_url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
      "published_at": "2026-12-13T20:14:46+00:00",
-     "retrieved_at": "2026-12-14T07:14:26+00:00",
+     "retrieved_at": "2026-12-14T12:35:15+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
      "access_reason": "párrafos visibles",
-     "text_hash": "sha256:a05c9d171ac24de484574cc6649c1ec70fa9c5b1def288a2352ce6b5a4bdd4af",
+     "text_hash": "sha256:f01b1b56cc3b23ec7f7fb1035405c40b583d8e2d9b56597d6eb85a565af28d9b",
      "text_chars": 3968,
      "extraction_scope": "cuerpo_completo",
      "language": "en",
@@ -887,7 +906,7 @@
      "final_url": "https://news.cgtn.com/news/2026-12-13/news-1SQlS9sYZr2/p.html",
      "title": "Death toll rises to 13 in the Serbian munitions plant explosions",
      "published_at": "2026-12-13T10:01:16+00:00",
-     "retrieved_at": "2026-12-14T07:14:28+00:00",
+     "retrieved_at": "2026-12-14T12:35:18+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "parcial",
@@ -896,7 +915,7 @@
      "text_chars": 317,
      "extraction_scope": "cuerpo_parcial",
      "language": "en",
-     "analyzed": false
+     "analyzed": true
     },
     {
      "id": "de80df48efbb",
@@ -905,7 +924,7 @@
      "final_url": "https://www.dw.com/en/serbia-declares-three-days-of-mourning-after-explosives-factory-blast/a-80206839?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Blast at Serbian explosives factory kills 11, injures 1,600",
      "published_at": "2026-12-12T12:41:00+00:00",
-     "retrieved_at": "2026-12-14T07:14:31+00:00",
+     "retrieved_at": "2026-12-14T12:35:20+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -923,7 +942,7 @@
      "final_url": "https://www.elmundo.es/internacional/2026/12/13/6b1e5e39e4d4d888578b45ac.html",
      "title": "Serbia decreta tres días de luto nacional tras la devastadora explosión que dejó al menos 13 muertos y cerca de 1.800 heridos mientras se investigan sus causas",
      "published_at": "2026-12-13T09:05:52+00:00",
-     "retrieved_at": "2026-12-14T07:14:34+00:00",
+     "retrieved_at": "2026-12-14T12:35:25+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
      "access_status": "completo",
@@ -941,7 +960,7 @@
      "final_url": "https://www.elnacional.cat/ca/internacional/bari-ja-no-existeix-explosio-mortal-fabrica-explosius-serbia-redueix-poble-runa-destruccio_1739601_102.html",
      "title": "Barič ja no existeix: l'explosió mortal d'una fàbrica d'explosius sèrbia redueix el poble a runa i destrucció",
      "published_at": "2026-12-13T16:58:24+00:00",
-     "retrieved_at": "2026-12-14T07:14:36+00:00",
+     "retrieved_at": "2026-12-14T12:35:27+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -959,7 +978,7 @@
      "final_url": "https://elpais.com/internacional/2026-12-13/los-supervivientes-de-la-explosion-en-serbia-fue-como-una-bomba-atomica-de-pronto-se-hizo-de-dia.html",
      "title": "Los supervivientes de la explosión en Serbia: “Fue como una bomba atómica, de pronto se hizo de día”",
      "published_at": "2026-12-13T17:12:58+00:00",
-     "retrieved_at": "2026-12-14T07:14:38+00:00",
+     "retrieved_at": "2026-12-14T12:35:29+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -977,7 +996,7 @@
      "final_url": "https://www.eldiario.es/internacional/theguardian/serbia-no-descarta-sabotaje-explosion-masiva-13-muertos-1-800-heridos-complejo-industrial_1_13733354.html",
      "title": "Serbia no descarta un sabotaje tras la explosión masiva con 13 muertos y 1.800 heridos en un complejo industrial",
      "published_at": "2026-12-13T15:59:51+00:00",
-     "retrieved_at": "2026-12-14T07:14:40+00:00",
+     "retrieved_at": "2026-12-14T12:35:31+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -995,7 +1014,7 @@
      "final_url": "https://es.euronews.com/2026/12/13/serbia-investiga-causas-explosiones-fabrica-baric-posible-sabotaje",
      "title": "¿Sabotaje o accidente? Serbia busca respuestas tras las devastadoras explosiones en una fábrica",
      "published_at": "2026-12-13T18:08:26+00:00",
-     "retrieved_at": "2026-12-14T07:14:43+00:00",
+     "retrieved_at": "2026-12-14T12:35:34+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1013,14 +1032,14 @@
      "final_url": "https://www.france24.com/es/video/20261213-serbia-de-luto-tras-devastadoras-explosiones-en-una-f%C3%A1brica-militar-no-se-descarta-sabotaje",
      "title": "Serbia de luto tras devastadoras explosiones en una fábrica militar: no se descarta sabotaje",
      "published_at": "2026-12-13T18:53:09+00:00",
-     "retrieved_at": "2026-12-14T07:14:45+00:00",
+     "retrieved_at": "2026-12-14T12:35:36+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
-     "access_status": "inaccesible",
-     "access_reason": "HTTP 403 (control de acceso; no se intenta sortear)",
-     "text_hash": null,
-     "text_chars": 0,
-     "extraction_scope": "ninguno",
+     "access_status": "parcial",
+     "access_reason": "texto corto (734 caracteres, párrafos visibles)",
+     "text_hash": "sha256:7e90c05e66066f92625475d62f225d1b6d0d76b25a378236c30492b37077a281",
+     "text_chars": 734,
+     "extraction_scope": "cuerpo_parcial",
      "language": "es",
      "analyzed": false
     },
@@ -1031,7 +1050,7 @@
      "final_url": "https://www.haaretz.com/world-news/europe/2026-12-12/ty-article/explosion-at-defense-plant-near-belgrade-injures-hundreds/000001a2-6993-d6f3-aff7-7ff775410000",
      "title": "At least 10 killed, 1,600 injured after explosion at Serbia defense plant",
      "published_at": "2026-12-12T10:15:03+00:00",
-     "retrieved_at": "2026-12-14T07:14:47+00:00",
+     "retrieved_at": "2026-12-14T12:35:38+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -1049,7 +1068,7 @@
      "final_url": "https://www.lavanguardia.com/internacional/20261213/11707424/pense-habia-empezado-guerra-terror-madrugada-explosiones-serbia.html",
      "title": "“Pensé que había empezado la guerra”: el terror de una madrugada de explosiones en Serbia",
      "published_at": "2026-12-13T16:34:32+00:00",
-     "retrieved_at": "2026-12-14T07:14:49+00:00",
+     "retrieved_at": "2026-12-14T12:35:40+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1067,7 +1086,7 @@
      "final_url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
      "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
      "published_at": "2026-12-12T09:18:01+00:00",
-     "retrieved_at": "2026-12-14T07:14:52+00:00",
+     "retrieved_at": "2026-12-14T12:35:43+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1085,7 +1104,7 @@
      "final_url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/",
      "title": "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
      "published_at": "2026-12-12T10:48:55+00:00",
-     "retrieved_at": "2026-12-14T07:14:54+00:00",
+     "retrieved_at": "2026-12-14T12:35:45+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1094,7 +1113,7 @@
      "text_chars": 1885,
      "extraction_scope": "cuerpo_completo",
      "language": "en",
-     "analyzed": false
+     "analyzed": true
     },
     {
      "id": "c5b7a577754f",
@@ -1103,7 +1122,7 @@
      "final_url": "https://rt-english.com/news/650060-explosion-military-explosives-plant-belgrade/",
      "title": "Multiple blasts at defense factory in Serbia kill 13 and injure 1,300 – media",
      "published_at": "2026-12-12T08:32:08+00:00",
-     "retrieved_at": "2026-12-14T07:14:56+00:00",
+     "retrieved_at": "2026-12-14T12:35:47+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1112,7 +1131,7 @@
      "text_chars": 3925,
      "extraction_scope": "cuerpo_completo",
      "language": "en",
-     "analyzed": false
+     "analyzed": true
     },
     {
      "id": "fd9e7552fa51",
@@ -1121,7 +1140,7 @@
      "final_url": "https://tass.com/emergencies/2234303",
      "title": "Fire at munitions plant near Belgrade contained, detonations continue — acting president",
      "published_at": "2026-12-13T16:51:02+00:00",
-     "retrieved_at": "2026-12-14T07:14:59+00:00",
+     "retrieved_at": "2026-12-14T12:35:58+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1139,7 +1158,7 @@
      "final_url": "https://www.tehrantimes.com/news/533058/Huge-blast-at-Serbian-explosives-factory-causes-fatalities-injures",
      "title": "Massive blast at Serbian explosives factory kills at least 11, injuring over 1,600",
      "published_at": "2026-12-12T10:48:44+00:00",
-     "retrieved_at": "2026-12-14T07:15:03+00:00",
+     "retrieved_at": "2026-12-14T12:36:03+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -1157,7 +1176,7 @@
      "final_url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
      "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
      "published_at": "2026-12-13T12:44:41+00:00",
-     "retrieved_at": "2026-12-14T07:15:06+00:00",
+     "retrieved_at": "2026-12-14T12:36:06+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1166,11 +1185,397 @@
      "text_chars": 7539,
      "extraction_scope": "recortado",
      "language": "en",
-     "analyzed": false
+     "analyzed": true
     }
    ],
-   "evidence": [],
-   "comparisons": [],
+   "evidence": [
+    {
+     "id": "e-f35ed6212668-1",
+     "article_id": "f35ed6212668",
+     "exact_quote": "Los vecinos de la pequeña localidad serbia de Barič han inspeccionado este domingo sus viviendas devastadas tras una serie de explosiones en una fábrica de explosivos",
+     "language": "es",
+     "translation_es": null,
+     "speaker": {
+      "type": "periodista",
+      "name": null
+     },
+     "text_hash": "sha256:de5997f205169d764cc91a0d61d8ff636c85eb41b2691cb7610f2f42f4193423",
+     "extraction_scope": "recortado"
+    },
+    {
+     "id": "e-f35ed6212668-2",
+     "article_id": "f35ed6212668",
+     "exact_quote": "Las explosiones, que en la madrugada del sábado arrasaron viviendas y edificios cercanos, han causado al menos 13 muertos y más de 1.800 heridos",
+     "language": "es",
+     "translation_es": null,
+     "speaker": {
+      "type": "periodista",
+      "name": null
+     },
+     "text_hash": "sha256:de5997f205169d764cc91a0d61d8ff636c85eb41b2691cb7610f2f42f4193423",
+     "extraction_scope": "recortado"
+    },
+    {
+     "id": "e-f35ed6212668-3",
+     "article_id": "f35ed6212668",
+     "exact_quote": "La causa exacta de la catástrofe sigue siendo desconocida. Las autoridades han indicado que se están investigando todas las posibilidades, desde un fallo técnico hasta un error humano o un posible sabotaje",
+     "language": "es",
+     "translation_es": null,
+     "speaker": {
+      "type": "periodista",
+      "name": null
+     },
+     "text_hash": "sha256:de5997f205169d764cc91a0d61d8ff636c85eb41b2691cb7610f2f42f4193423",
+     "extraction_scope": "recortado"
+    },
+    {
+     "id": "e-f35ed6212668-4",
+     "article_id": "f35ed6212668",
+     "exact_quote": "Según el primer ministro saliente, Đuro Macut, unas 340 personas que han perdido sus hogares ya han sido alojadas en tres escuelas de primaria del municipio de Obrenovac",
+     "language": "es",
+     "translation_es": null,
+     "speaker": {
+      "type": "periodista",
+      "name": null
+     },
+     "text_hash": "sha256:de5997f205169d764cc91a0d61d8ff636c85eb41b2691cb7610f2f42f4193423",
+     "extraction_scope": "recortado"
+    },
+    {
+     "id": "e-46b21c1e4d50-1",
+     "article_id": "46b21c1e4d50",
+     "exact_quote": "death toll rises to 14 and public is urged not to speculate about causes of explosion",
+     "language": "en",
+     "translation_es": null,
+     "speaker": {
+      "type": "periodista",
+      "name": null
+     },
+     "text_hash": "sha256:7b6cd3ce44e86516a571aa630565c79199077b08c5973ba051fc057233a7141b",
+     "extraction_scope": "recortado"
+    },
+    {
+     "id": "e-46b21c1e4d50-2",
+     "article_id": "46b21c1e4d50",
+     "exact_quote": "Serbia had increased security at military and defence industry facilities, the country’s acting president, Aleksandar Čupić, said on Sunday after a meeting of the national security council",
+     "language": "en",
+     "translation_es": null,
+     "speaker": {
+      "type": "periodista",
+      "name": null
+     },
+     "text_hash": "sha256:7b6cd3ce44e86516a571aa630565c79199077b08c5973ba051fc057233a7141b",
+     "extraction_scope": "recortado"
+    },
+    {
+     "id": "e-46b21c1e4d50-3",
+     "article_id": "46b21c1e4d50",
+     "exact_quote": "The number of injured stood at 1,727, the Serbian health minister said on Sunday",
+     "language": "en",
+     "translation_es": null,
+     "speaker": {
+      "type": "periodista",
+      "name": null
+     },
+     "text_hash": "sha256:7b6cd3ce44e86516a571aa630565c79199077b08c5973ba051fc057233a7141b",
+     "extraction_scope": "recortado"
+    },
+    {
+     "id": "e-46b21c1e4d50-4",
+     "article_id": "46b21c1e4d50",
+     "exact_quote": "The caretaker government said it had not ruled out the “possibility of sabotage”, and the prosecutor’s office for organised crime has taken over the investigation",
+     "language": "en",
+     "translation_es": null,
+     "speaker": {
+      "type": "periodista",
+      "name": null
+     },
+     "text_hash": "sha256:7b6cd3ce44e86516a571aa630565c79199077b08c5973ba051fc057233a7141b",
+     "extraction_scope": "recortado"
+    },
+    {
+     "id": "e-c5b7a577754f-1",
+     "article_id": "c5b7a577754f",
+     "exact_quote": "Thirteen people have been killed and more than 1,700 injured in explosions at a defense facility near Belgrade, the country’s authorities have confirmed.",
+     "language": "en",
+     "translation_es": null,
+     "speaker": {
+      "type": "periodista",
+      "name": null
+     },
+     "text_hash": "sha256:94757b6aa4d0728d604b9f5c52422697436da17cb58314ec1d5e0903fedefa4a",
+     "extraction_scope": "cuerpo_completo"
+    },
+    {
+     "id": "e-c5b7a577754f-3",
+     "article_id": "c5b7a577754f",
+     "exact_quote": "The country’s acting Defense Minister Bratislav Gasic said on Saturday that the authorities haven’t ruled out sabotage as a possible cause of the explosion at the plant.",
+     "language": "en",
+     "translation_es": null,
+     "speaker": {
+      "type": "periodista",
+      "name": null
+     },
+     "text_hash": "sha256:94757b6aa4d0728d604b9f5c52422697436da17cb58314ec1d5e0903fedefa4a",
+     "extraction_scope": "cuerpo_completo"
+    },
+    {
+     "id": "e-c70bbefae0a0-1",
+     "article_id": "c70bbefae0a0",
+     "exact_quote": "The death toll from the explosions at a Serbian munitions plant has risen to 13 after two more bodies were found at the scene, according to local media.",
+     "language": "en",
+     "translation_es": "El número de muertos por las explosiones en una fábrica de municiones serbia ha aumentado a 13 después de que se encontraran dos cuerpos más en el lugar, según los medios locales.",
+     "speaker": {
+      "type": "periodista",
+      "name": null
+     },
+     "text_hash": "sha256:aa9b5d5f55df03c8ade1d68bf69805f519668a85249f60627feef41a222eaa9a",
+     "extraction_scope": "cuerpo_parcial"
+    }
+   ],
+   "comparisons": [
+    {
+     "source_id": "ara",
+     "article_ids": [
+      "a9b8720faea1"
+     ],
+     "framing_claims": [],
+     "language_claims": [],
+     "actor_claims": [],
+     "cited_source_claims": []
+    },
+    {
+     "source_id": "cgtn",
+     "article_ids": [
+      "c70bbefae0a0"
+     ],
+     "framing_claims": [
+      {
+       "text": "Presenta el suceso como un aumento de la cifra de muertos a 13 tras el hallazgo de dos cuerpos adicionales.",
+       "evidence_ids": [
+        "e-c70bbefae0a0-1"
+       ]
+      }
+     ],
+     "language_claims": [
+      {
+       "term": "has risen",
+       "descriptive_alternative": "increased",
+       "evidence_ids": [
+        "e-c70bbefae0a0-1"
+       ]
+      }
+     ],
+     "actor_claims": [
+      {
+       "actor": "local media",
+       "role": "informan del número de muertos",
+       "evidence_ids": [
+        "e-c70bbefae0a0-1"
+       ]
+      }
+     ],
+     "cited_source_claims": [
+      {
+       "source": "local media",
+       "evidence_ids": [
+        "e-c70bbefae0a0-1"
+       ]
+      }
+     ]
+    },
+    {
+     "source_id": "euronews",
+     "article_ids": [
+      "f35ed6212668"
+     ],
+     "framing_claims": [
+      {
+       "text": "El medio presenta la explosión como una catástrofe de gran magnitud, resaltando la devastación de viviendas, la incertidumbre sobre la causa y la respuesta humanitaria del gobierno",
+       "evidence_ids": [
+        "e-f35ed6212668-1",
+        "e-f35ed6212668-2",
+        "e-f35ed6212668-3"
+       ]
+      }
+     ],
+     "language_claims": [
+      {
+       "term": "devastadas",
+       "descriptive_alternative": "muy dañadas",
+       "evidence_ids": [
+        "e-f35ed6212668-1"
+       ]
+      },
+      {
+       "term": "catástrofe",
+       "descriptive_alternative": "evento catastrófico",
+       "evidence_ids": [
+        "e-f35ed6212668-3"
+       ]
+      }
+     ],
+     "actor_claims": [
+      {
+       "actor": "vecinos de Barič",
+       "role": "testigos que inspeccionan los daños",
+       "evidence_ids": [
+        "e-f35ed6212668-1"
+       ]
+      },
+      {
+       "actor": "autoridades",
+       "role": "investigadores de la causa y organizadores de la evacuación",
+       "evidence_ids": [
+        "e-f35ed6212668-3"
+       ]
+      },
+      {
+       "actor": "Đuro Macut",
+       "role": "primer ministro que informa sobre el alojamiento de desplazados",
+       "evidence_ids": [
+        "e-f35ed6212668-4"
+       ]
+      }
+     ],
+     "cited_source_claims": [
+      {
+       "source": "autoridades",
+       "evidence_ids": [
+        "e-f35ed6212668-3"
+       ]
+      },
+      {
+       "source": "Đuro Macut",
+       "evidence_ids": [
+        "e-f35ed6212668-4"
+       ]
+      }
+     ]
+    },
+    {
+     "source_id": "politico-europe",
+     "article_ids": [
+      "08b81b3f1912"
+     ],
+     "framing_claims": [],
+     "language_claims": [],
+     "actor_claims": [],
+     "cited_source_claims": []
+    },
+    {
+     "source_id": "rt",
+     "article_ids": [
+      "c5b7a577754f"
+     ],
+     "framing_claims": [
+      {
+       "text": "Presenta el suceso como una tragedia de gran magnitud con altas cifras de muertos y heridos, resaltando la gravedad de la explosión y sus consecuencias.",
+       "evidence_ids": [
+        "e-c5b7a577754f-1"
+       ]
+      }
+     ],
+     "language_claims": [],
+     "actor_claims": [
+      {
+       "actor": "authorities",
+       "role": "confirman el número de muertos y heridos",
+       "evidence_ids": [
+        "e-c5b7a577754f-1"
+       ]
+      },
+      {
+       "actor": "Bratislav Gasic",
+       "role": "sugiere la posibilidad de sabotaje",
+       "evidence_ids": [
+        "e-c5b7a577754f-3"
+       ]
+      }
+     ],
+     "cited_source_claims": [
+      {
+       "source": "country’s authorities",
+       "evidence_ids": [
+        "e-c5b7a577754f-1"
+       ]
+      },
+      {
+       "source": "Defense Minister Bratislav Gasic",
+       "evidence_ids": [
+        "e-c5b7a577754f-3"
+       ]
+      }
+     ]
+    },
+    {
+     "source_id": "the-guardian",
+     "article_ids": [
+      "46b21c1e4d50"
+     ],
+     "framing_claims": [
+      {
+       "text": "El medio presenta el suceso como una tragedia nacional, subrayando la magnitud de la muerte y la incertidumbre sobre la causa",
+       "evidence_ids": [
+        "e-46b21c1e4d50-1",
+        "e-46b21c1e4d50-2"
+       ]
+      }
+     ],
+     "language_claims": [
+      {
+       "term": "possibility of sabotage",
+       "descriptive_alternative": "posible sabotaje",
+       "evidence_ids": [
+        "e-46b21c1e4d50-4"
+       ]
+      }
+     ],
+     "actor_claims": [
+      {
+       "actor": "Aleksandar Čupić",
+       "role": "presidente en funciones que informa del aumento de seguridad y advierte contra la especulación",
+       "evidence_ids": [
+        "e-46b21c1e4d50-2"
+       ]
+      },
+      {
+       "actor": "el ministro de salud serbio",
+       "role": "informa del número de heridos",
+       "evidence_ids": [
+        "e-46b21c1e4d50-3"
+       ]
+      },
+      {
+       "actor": "gobierno interino",
+       "role": "declara que no descarta la posibilidad de sabotaje y encarga la investigación",
+       "evidence_ids": [
+        "e-46b21c1e4d50-4"
+       ]
+      }
+     ],
+     "cited_source_claims": [
+      {
+       "source": "Aleksandar Čupić, presidente en funciones",
+       "evidence_ids": [
+        "e-46b21c1e4d50-2"
+       ]
+      },
+      {
+       "source": "ministro de salud serbio",
+       "evidence_ids": [
+        "e-46b21c1e4d50-3"
+       ]
+      },
+      {
+       "source": "gobierno interino",
+       "evidence_ids": [
+        "e-46b21c1e4d50-4"
+       ]
+      }
+     ]
+    }
+   ],
    "omissions": [],
    "figure_differences": [],
    "temporal_notes": [
@@ -1178,7 +1583,7 @@
     "No todos los textos están completos: de los artículos con texto parcial o sin texto no se deducen omisiones."
    ],
    "highlight_claims": [],
-   "analysis_status": "sin_ia",
+   "analysis_status": "completo",
    "matrix": {
     "diari-de-girona": "sin_coincidencias",
     "el-punt-avui-girona": "sin_coincidencias",
@@ -1249,7 +1654,7 @@
      "final_url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
      "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
      "published_at": "2026-12-10T21:44:43+00:00",
-     "retrieved_at": "2026-12-14T07:15:08+00:00",
+     "retrieved_at": "2026-12-14T12:36:08+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -1267,7 +1672,7 @@
      "final_url": "https://news.cgtn.com/news/2026-12-12/Gadi-Eisenkot-becomes-Israel-s-new-prime-minister-what-to-expect-1SN8RkjZM64/p.html",
      "title": "Gadi Eisenkot becomes Israel's new prime minister – what to expect",
      "published_at": "2026-12-12T01:39:55+00:00",
-     "retrieved_at": "2026-12-14T07:15:08+00:00",
+     "retrieved_at": "2026-12-14T12:36:08+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -1276,7 +1681,7 @@
      "text_chars": 4906,
      "extraction_scope": "cuerpo_completo",
      "language": "en",
-     "analyzed": false
+     "analyzed": true
     },
     {
      "id": "bcd5912a5f2e",
@@ -1285,7 +1690,7 @@
      "final_url": "https://www.dw.com/en/gadi-eisenkot-becomes-israels-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
      "published_at": "2026-12-10T18:08:00+00:00",
-     "retrieved_at": "2026-12-14T07:15:09+00:00",
+     "retrieved_at": "2026-12-14T12:36:09+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1294,7 +1699,7 @@
      "text_chars": 5284,
      "extraction_scope": "cuerpo_completo",
      "language": "en",
-     "analyzed": false
+     "analyzed": true
     },
     {
      "id": "8418d2b055f3",
@@ -1303,16 +1708,16 @@
      "final_url": "https://www.elmundo.es/internacional/2026/12/10/6b1ad0cafc6c8338608b45a3.html",
      "title": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en lugar de Benjamin Netanyahu",
      "published_at": "2026-12-10T16:33:13+00:00",
-     "retrieved_at": "2026-12-14T07:15:09+00:00",
+     "retrieved_at": "2026-12-14T12:36:09+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
      "access_status": "completo",
      "access_reason": "articleBody",
      "text_hash": "sha256:9493d7a32ca354db9a0cfd2a57f3c9ae4a4c0e49afbd54c43d850155b38327e1",
      "text_chars": 6206,
-     "extraction_scope": "cuerpo_completo",
+     "extraction_scope": "recortado",
      "language": "es",
-     "analyzed": false
+     "analyzed": true
     },
     {
      "id": "f25133a4d109",
@@ -1321,7 +1726,7 @@
      "final_url": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html",
      "title": "Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu",
      "published_at": "2026-12-10T20:17:22+00:00",
-     "retrieved_at": "2026-12-14T07:15:10+00:00",
+     "retrieved_at": "2026-12-14T12:36:10+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
      "access_status": "parcial",
@@ -1339,16 +1744,16 @@
      "final_url": "https://es.euronews.com/2026/12/10/eisenkot-presenta-nuevo-gobierno-tensa-sesion-kneset-marcada-ataques-netanyahu",
      "title": "Eisenkot acaba con la era Netanyahu y se convierte en el nuevo primer ministro de Israel",
      "published_at": "2026-12-10T17:59:20+00:00",
-     "retrieved_at": "2026-12-14T07:15:11+00:00",
+     "retrieved_at": "2026-12-14T12:36:10+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
      "access_reason": "articleBody",
      "text_hash": "sha256:76f4d17e422d18dc2c803b0a254c624a8f44fa4073123d32d20a25428ee8b0ca",
      "text_chars": 10900,
-     "extraction_scope": "cuerpo_completo",
+     "extraction_scope": "recortado",
      "language": "es",
-     "analyzed": false
+     "analyzed": true
     },
     {
      "id": "9b4c8ba5dd8d",
@@ -1357,14 +1762,14 @@
      "final_url": "https://www.france24.com/es/medio-oriente/20261210-gadi-eisenkot-es-elegido-primer-ministro-de-israel-y-acaba-con-la-era-netanyahu",
      "title": "Gadi Eisenkot es elegido primer ministro de Israel y acaba con la era Netanyahu",
      "published_at": "2026-12-10T20:19:39+00:00",
-     "retrieved_at": "2026-12-14T07:15:11+00:00",
-     "genre": "no_verificado",
-     "genre_basis": null,
-     "access_status": "inaccesible",
-     "access_reason": "HTTP 403 (control de acceso; no se intenta sortear)",
-     "text_hash": null,
-     "text_chars": 0,
-     "extraction_scope": "ninguno",
+     "retrieved_at": "2026-12-14T12:36:10+00:00",
+     "genre": "noticia",
+     "genre_basis": "declarado: NewsArticle",
+     "access_status": "completo",
+     "access_reason": "párrafos visibles",
+     "text_hash": "sha256:c7ed758bb7fc0843b0b018d749c97e25df92bbfe219c287c6cd03560f5bfc01d",
+     "text_chars": 4694,
+     "extraction_scope": "cuerpo_completo",
      "language": "es",
      "analyzed": false
     },
@@ -1375,7 +1780,7 @@
      "final_url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article/.premium/gadi-eisenkot-becomes-israels-15th-prime-minister-after-knesset-ousts-netanyahu/000001a2-614f-dc15-a3fb-fdefb0140000",
      "title": "Gadi Eisenkot becomes Israel's 15th prime minister after Knesset ousts Netanyahu",
      "published_at": "2026-12-10T20:17:05+00:00",
-     "retrieved_at": "2026-12-14T07:15:11+00:00",
+     "retrieved_at": "2026-12-14T12:36:10+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -1393,7 +1798,7 @@
      "final_url": "https://www.npr.org/2026/12/11/nx-s1-6072180/israels-new-prime-minister-gadi-eisenkot-is-sworn-in-unseating-netanyahu",
      "title": "Israel's new prime minister Gadi Eisenkot is sworn in, unseating Netanyahu",
      "published_at": "2026-12-11T09:39:32+00:00",
-     "retrieved_at": "2026-12-14T07:15:11+00:00",
+     "retrieved_at": "2026-12-14T12:36:11+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -1411,7 +1816,7 @@
      "final_url": "https://rt-english.com/news/649986-knesset-approves-new-israeli-govt/",
      "title": "Eisenkot sworn in as Israel’s prime minister: As it happened",
      "published_at": "2026-12-10T20:33:01+00:00",
-     "retrieved_at": "2026-12-14T07:15:11+00:00",
+     "retrieved_at": "2026-12-14T12:36:11+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1429,16 +1834,16 @@
      "final_url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
      "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
      "published_at": "2026-12-10T20:28:53+00:00",
-     "retrieved_at": "2026-12-14T07:15:12+00:00",
+     "retrieved_at": "2026-12-14T12:36:13+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
      "access_reason": "párrafos visibles",
      "text_hash": "sha256:7bab804763c3a97a77546e5ee70c3ed3f5e81badbdc1ffcf261fc2853119e651",
      "text_chars": 8091,
-     "extraction_scope": "cuerpo_completo",
+     "extraction_scope": "recortado",
      "language": "en",
-     "analyzed": false
+     "analyzed": true
     }
    ],
    "evidence": [],
@@ -1469,7 +1874,7 @@
     "euronews": "encontrada",
     "bbc-news": "sin_coincidencias",
     "the-guardian": "encontrada",
-    "france-24": "parcial",
+    "france-24": "encontrada",
     "tass": "sin_coincidencias",
     "rt": "encontrada",
     "al-jazeera": "parcial",
@@ -1522,7 +1927,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/amenaca-de-trump-per-evitar-un-nou-shutdown-retirar-tropes-deuropa-i-retallar-lajuda-a-ucraina/noticia/3444158/",
      "title": "Amenaça de Trump per evitar un nou shutdown: retirar tropes d'Europa i retallar l'ajuda a Ucraïna",
      "published_at": "2026-12-08T10:02:03+00:00",
-     "retrieved_at": "2026-12-14T07:15:13+00:00",
+     "retrieved_at": "2026-12-14T12:36:13+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1540,7 +1945,7 @@
      "final_url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
      "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
      "published_at": "2026-12-08T11:38:49+00:00",
-     "retrieved_at": "2026-12-14T07:15:13+00:00",
+     "retrieved_at": "2026-12-14T12:36:14+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1558,7 +1963,7 @@
      "final_url": "https://www.ara.cat/internacional/estats-units/trump-amenaca-retirar-tropes-d-europa-democrates-no-eviten-tancament-govern_1_5936317.html",
      "title": "Trump amenaça els demòcrates amb retirar les tropes d’Europa i reduir l’ajuda a Ucraïna si forcen un tancament del govern",
      "published_at": "2026-12-07T19:00:25+00:00",
-     "retrieved_at": "2026-12-14T07:15:14+00:00",
+     "retrieved_at": "2026-12-14T12:36:14+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -1576,7 +1981,7 @@
      "final_url": "https://news.cgtn.com/news/2026-12-08/Trump-threatens-to-halt-Ukraine-aid-if-gov-t-shuts-down-1SHACXACpuE/p.html",
      "title": "Trump threatens to halt Ukraine aid if gov't shuts down",
      "published_at": "2026-12-08T04:12:20+00:00",
-     "retrieved_at": "2026-12-14T07:15:15+00:00",
+     "retrieved_at": "2026-12-14T12:36:15+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -1594,7 +1999,7 @@
      "final_url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Trump threatens Ukraine aid cuts if US government shuts down",
      "published_at": "2026-12-08T04:53:00+00:00",
-     "retrieved_at": "2026-12-14T07:15:15+00:00",
+     "retrieved_at": "2026-12-14T12:36:15+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1612,7 +2017,7 @@
      "final_url": "https://www.elmundo.es/internacional/2026/12/07/6b170e4cfdddff15458b4573.html",
      "title": "Trump chantajea a los Demócratas en la negociación presupuestaria: \"Si fuerzan un cierre del Gobierno, nos veremos obligados a retirar nuestras tropas, incluidas Ucrania y la OTAN\"",
      "published_at": "2026-12-07T20:06:26+00:00",
-     "retrieved_at": "2026-12-14T07:15:16+00:00",
+     "retrieved_at": "2026-12-14T12:36:16+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
      "access_status": "completo",
@@ -1630,7 +2035,7 @@
      "final_url": "https://www.elnacional.cat/ca/internacional/trump-amenaca-retirada-militar-tot-mon-si-democrates-no-eviten-tancament-govern_1737105_102.html",
      "title": "Trump amenaça amb una retirada militar arreu del món si els demòcrates no eviten el tancament del govern",
      "published_at": "2026-12-07T19:14:33+00:00",
-     "retrieved_at": "2026-12-14T07:15:17+00:00",
+     "retrieved_at": "2026-12-14T12:36:16+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1648,14 +2053,14 @@
      "final_url": "https://elpais.com/us/2026-12-07/trump-amenaza-con-retirar-las-tropas-de-europa-y-reducir-la-ayuda-a-ucrania-si-los-democratas-fuerzan-el-cierre-del-gobierno.html",
      "title": "Trump amenaza con retirar las tropas de Europa y reducir la ayuda a Ucrania si los demócratas fuerzan el cierre del Gobierno",
      "published_at": "2026-12-07T18:56:31+00:00",
-     "retrieved_at": "2026-12-14T07:15:17+00:00",
-     "genre": "no_verificado",
-     "genre_basis": null,
-     "access_status": "inaccesible",
-     "access_reason": "HTTP 403 (control de acceso; no se intenta sortear)",
-     "text_hash": null,
-     "text_chars": 0,
-     "extraction_scope": "ninguno",
+     "retrieved_at": "2026-12-14T12:36:16+00:00",
+     "genre": "noticia",
+     "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
+     "access_status": "completo",
+     "access_reason": "articleBody",
+     "text_hash": "sha256:e3b485e7f8f08b087ec47930ddc10104b34ed52e6b26007b9ce163bd0f43160d",
+     "text_chars": 5273,
+     "extraction_scope": "cuerpo_completo",
      "language": "es",
      "analyzed": false
     },
@@ -1666,7 +2071,7 @@
      "final_url": "https://www.eldiario.es/internacional/trump-amenaza-retirar-tropas-europa-ayuda-ucrania-si-democratas-no-aprueban-cuentas-evitan-shutdown_1_13721753.html",
      "title": "Trump amenaza con retirar las tropas de Europa y la ayuda a Ucrania si los demócratas no aprueban sus cuentas y evitan otro 'shutdown'",
      "published_at": "2026-12-07T18:34:40+00:00",
-     "retrieved_at": "2026-12-14T07:15:17+00:00",
+     "retrieved_at": "2026-12-14T12:36:16+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1684,7 +2089,7 @@
      "final_url": "https://es.euronews.com/2026/12/07/trump-amenaza-retirar-tropas-recortar-ayuda-ucrania-democratas-fuerzan-cierre-gobierno",
      "title": "Trump amenaza con retirar tropas y recortar ayuda a Ucrania si los demócratas fuerzan el cierre del Gobierno",
      "published_at": "2026-12-07T21:17:59+00:00",
-     "retrieved_at": "2026-12-14T07:15:18+00:00",
+     "retrieved_at": "2026-12-14T12:36:17+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1702,7 +2107,7 @@
      "final_url": "https://www.france24.com/es/video/20261208-trump-amenaza-cortar-la-ayuda-a-ucrania-si-no-se-aprueba-el-presupuesto",
      "title": "Trump amenaza cortar la ayuda a Ucrania si no se aprueba el presupuesto",
      "published_at": "2026-12-08T22:09:01+00:00",
-     "retrieved_at": "2026-12-14T07:15:18+00:00",
+     "retrieved_at": "2026-12-14T12:36:17+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -1720,7 +2125,7 @@
      "final_url": "https://www.lavanguardia.com/internacional/20261207/11702941/trump-dice-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html",
      "title": "Trump retirará tropas de Europa y cortará la ayuda a Ucrania si cierra el Gobierno",
      "published_at": "2026-12-07T19:08:42+00:00",
-     "retrieved_at": "2026-12-14T07:15:18+00:00",
+     "retrieved_at": "2026-12-14T12:36:17+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1738,7 +2143,7 @@
      "final_url": "https://rt-english.com/news/649799-trump-govt-shutdown-threat/",
      "title": "Trump threatens overseas troops pullback, Ukraine aid cutoff",
      "published_at": "2026-12-08T10:39:56+00:00",
-     "retrieved_at": "2026-12-14T07:15:18+00:00",
+     "retrieved_at": "2026-12-14T12:36:17+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "completo",
@@ -1756,7 +2161,7 @@
      "final_url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
      "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
      "published_at": "2026-12-07T21:01:51+00:00",
-     "retrieved_at": "2026-12-14T07:15:19+00:00",
+     "retrieved_at": "2026-12-14T12:36:19+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1786,7 +2191,7 @@
     "ara": "parcial",
     "el-periodico": "sin_coincidencias",
     "el-nacional": "encontrada",
-    "el-pais": "parcial",
+    "el-pais": "encontrada",
     "el-mundo": "encontrada",
     "abc": "sin_coincidencias",
     "eldiario-es": "encontrada",
@@ -1846,7 +2251,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/capturen-viu-el-tigre-fugit-fa-8-dies-a-lindia-i-que-va-obligar-a-tancar-escoles/noticia/3444986/",
      "title": "Capturen viu el tigre fugit fa 8 dies a l'Índia i que va obligar a tancar escoles",
      "published_at": "2026-12-13T09:37:49+00:00",
-     "retrieved_at": "2026-12-14T07:15:19+00:00",
+     "retrieved_at": "2026-12-14T12:36:19+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1864,7 +2269,7 @@
      "final_url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss",
      "title": "Escaped tiger captured after eight-day hunt in India",
      "published_at": "2026-12-13T10:15:02+00:00",
-     "retrieved_at": "2026-12-14T07:15:20+00:00",
+     "retrieved_at": "2026-12-14T12:36:19+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -1882,7 +2287,7 @@
      "final_url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
      "title": "Escaped tiger recaptured alive in India after a week on loose",
      "published_at": "2026-12-13T02:25:54+00:00",
-     "retrieved_at": "2026-12-14T07:15:20+00:00",
+     "retrieved_at": "2026-12-14T12:36:19+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -1900,7 +2305,7 @@
      "final_url": "https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-all-1573-xml-mrss",
      "title": "India: Escaped tiger recaptured after days on the loose",
      "published_at": "2026-12-13T06:47:00+00:00",
-     "retrieved_at": "2026-12-14T07:15:20+00:00",
+     "retrieved_at": "2026-12-14T12:36:19+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1918,7 +2323,7 @@
      "final_url": "https://www.elmundo.es/ciencia/2026/12/13/6b1e36dafc6c83e34f8b456f.html",
      "title": "Capturan a un tigre de 12 años que se escapó de un zoo en India tras una frenética búsqueda de ocho días",
      "published_at": "2026-12-13T06:20:42+00:00",
-     "retrieved_at": "2026-12-14T07:15:21+00:00",
+     "retrieved_at": "2026-12-14T12:36:20+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
      "access_status": "completo",
@@ -1936,14 +2341,14 @@
      "final_url": "https://elpais.com/internacional/2026-12-09/elefantes-y-fuerzas-de-elite-se-unen-para-dar-captura-a-un-tigre-fugado-de-un-zoo-de-la-india.html",
      "title": "Elefantes y fuerzas de élite se unen para dar captura a un tigre fugado de un zoo de la India",
      "published_at": "2026-12-09T10:11:13+00:00",
-     "retrieved_at": "2026-12-14T07:15:21+00:00",
-     "genre": "noticia",
-     "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
-     "access_status": "completo",
-     "access_reason": "articleBody",
-     "text_hash": "sha256:2f4e3bd85af4101423881a97f2e19d5630effce8d70d2f5a5d1421a2ef084d15",
-     "text_chars": 2494,
-     "extraction_scope": "cuerpo_completo",
+     "retrieved_at": "2026-12-14T12:36:20+00:00",
+     "genre": "no_verificado",
+     "genre_basis": null,
+     "access_status": "inaccesible",
+     "access_reason": "HTTP 403 (control de acceso; no se intenta sortear)",
+     "text_hash": null,
+     "text_chars": 0,
+     "extraction_scope": "ninguno",
      "language": "es",
      "analyzed": false
     },
@@ -1954,7 +2359,7 @@
      "final_url": "https://es.euronews.com/2026/12/13/capturan-en-tamil-nadu-al-tigre-fugitivo-tras-mas-de-una-semana-de-busqueda",
      "title": "Capturan en India al tigre fugitivo T37 tras más de una semana de búsqueda",
      "published_at": "2026-12-13T14:41:08+00:00",
-     "retrieved_at": "2026-12-14T07:15:23+00:00",
+     "retrieved_at": "2026-12-14T12:36:20+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1972,7 +2377,7 @@
      "final_url": "https://www.lavanguardia.com/internacional/20261213/11707356/capturan-vivo-tigre-escapo-zoo-india-ocho-dias-busqueda.html",
      "title": "Capturan vivo al tigre que se escapó de un zoo en la India tras ocho días de búsqueda",
      "published_at": "2026-12-13T11:32:07+00:00",
-     "retrieved_at": "2026-12-14T07:15:24+00:00",
+     "retrieved_at": "2026-12-14T12:36:20+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1990,7 +2395,7 @@
      "final_url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
      "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
      "published_at": "2026-12-13T22:28:54+00:00",
-     "retrieved_at": "2026-12-14T07:15:24+00:00",
+     "retrieved_at": "2026-12-14T12:36:21+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2008,7 +2413,7 @@
      "final_url": "https://tass.com/society/2234247",
      "title": "Tiger that escaped from zoo in southern India recaptured after nine-day search",
      "published_at": "2026-12-13T10:13:32+00:00",
-     "retrieved_at": "2026-12-14T07:15:24+00:00",
+     "retrieved_at": "2026-12-14T12:36:21+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -2026,7 +2431,7 @@
      "final_url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
      "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
      "published_at": "2026-12-11T08:36:51+00:00",
-     "retrieved_at": "2026-12-14T07:15:25+00:00",
+     "retrieved_at": "2026-12-14T12:36:25+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2056,7 +2461,7 @@
     "ara": "sin_coincidencias",
     "el-periodico": "sin_coincidencias",
     "el-nacional": "sin_coincidencias",
-    "el-pais": "encontrada",
+    "el-pais": "parcial",
     "el-mundo": "encontrada",
     "abc": "sin_coincidencias",
     "eldiario-es": "sin_coincidencias",
@@ -2114,7 +2519,7 @@
      "final_url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
      "title": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
      "published_at": "2026-12-09T10:33:41+00:00",
-     "retrieved_at": "2026-12-14T07:15:26+00:00",
+     "retrieved_at": "2026-12-14T12:36:25+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -2132,7 +2537,7 @@
      "final_url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
      "published_at": "2026-12-09T05:46:52+00:00",
-     "retrieved_at": "2026-12-14T07:15:26+00:00",
+     "retrieved_at": "2026-12-14T12:36:26+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -2150,7 +2555,7 @@
      "final_url": "https://www.dw.com/en/houthis-hit-saudi-arabias-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
      "published_at": "2026-12-09T04:21:00+00:00",
-     "retrieved_at": "2026-12-14T07:15:26+00:00",
+     "retrieved_at": "2026-12-14T12:36:26+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2168,7 +2573,7 @@
      "final_url": "https://www.haaretz.com/middle-east-news/2026-12-09/ty-article/saudi-kingdom-tower-damaged-13-injured-in-houthi-attack-on-a-riyadh-landmark/000001a2-5946-d619-adb3-7d5e70ec0000",
      "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
      "published_at": "2026-12-09T07:15:26+00:00",
-     "retrieved_at": "2026-12-14T07:15:27+00:00",
+     "retrieved_at": "2026-12-14T12:36:27+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -2186,7 +2591,7 @@
      "final_url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
      "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
      "published_at": "2026-12-09T08:40:12+00:00",
-     "retrieved_at": "2026-12-14T07:15:27+00:00",
+     "retrieved_at": "2026-12-14T12:36:27+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2204,7 +2609,7 @@
      "final_url": "https://rt-english.com/news/649844-saudi-skyscraper-hit-houthis/",
      "title": "Iconic Saudi skyscraper hit after Houthi threat (VIDEOS)",
      "published_at": "2026-12-08T23:08:13+00:00",
-     "retrieved_at": "2026-12-14T07:15:28+00:00",
+     "retrieved_at": "2026-12-14T12:36:27+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2222,7 +2627,7 @@
      "final_url": "https://tass.com/emergencies/2231585",
      "title": "Strike on Riyadh’s Kingdom Centre skyscraper injures 13 — Saudi authorities",
      "published_at": "2026-12-09T02:37:09+00:00",
-     "retrieved_at": "2026-12-14T07:15:29+00:00",
+     "retrieved_at": "2026-12-14T12:36:30+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -2240,7 +2645,7 @@
      "final_url": "https://www.tehrantimes.com/news/533013/Yemen-hits-Saudi-iconic-Kingdom-Tower",
      "title": "Yemen hits Saudi iconic Kingdom Tower",
      "published_at": "2026-12-09T13:19:10+00:00",
-     "retrieved_at": "2026-12-14T07:15:30+00:00",
+     "retrieved_at": "2026-12-14T12:36:31+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -2258,7 +2663,7 @@
      "final_url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
      "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
      "published_at": "2026-12-09T03:08:29+00:00",
-     "retrieved_at": "2026-12-14T07:15:31+00:00",
+     "retrieved_at": "2026-12-14T12:36:32+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2352,7 +2757,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/mor-punch-el-macaco-japones-que-es-va-fer-viral-pel-vincle-amb-un-orangutan-de-peluix/noticia/3444751/",
      "title": "Mor Punch, el macaco japonès que es va fer viral pel vincle amb un orangutan de peluix",
      "published_at": "2026-12-11T13:53:51+00:00",
-     "retrieved_at": "2026-12-14T07:15:32+00:00",
+     "retrieved_at": "2026-12-14T12:36:32+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2370,13 +2775,13 @@
      "final_url": "https://www.abc.es/sociedad/muere-punch-mono-japones-conmovio-mundo-tras-20261211101450-nt.html",
      "title": "Muere Punch, el mono rechazado que conmovió a las redes",
      "published_at": "2026-12-11T09:40:27+00:00",
-     "retrieved_at": "2026-12-14T07:15:32+00:00",
+     "retrieved_at": "2026-12-14T12:36:32+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
      "access_reason": "el medio declara contenido de pago: solo la parte visible",
-     "text_hash": "sha256:01ed814cdc89ddc27fd8811223a54b2b370c33343d6713a902d0530df3f9c262",
-     "text_chars": 2297,
+     "text_hash": "sha256:90aeef1a891974cb6dfb6e588e49958759767e831996433d189ac256f41fcc38",
+     "text_chars": 2263,
      "extraction_scope": "cuerpo_parcial",
      "language": "es",
      "analyzed": false
@@ -2388,7 +2793,7 @@
      "final_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
      "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
      "published_at": "2026-12-12T16:10:54+00:00",
-     "retrieved_at": "2026-12-14T07:15:33+00:00",
+     "retrieved_at": "2026-12-14T12:36:33+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -2406,7 +2811,7 @@
      "final_url": "https://www.ara.cat/societat/mor-punch-mico-commocionar-mon-abracant-peluix_1_5939402.html",
      "title": "Mor el Punch, el mico que va commocionar el món abraçant un peluix",
      "published_at": "2026-12-11T09:59:56+00:00",
-     "retrieved_at": "2026-12-14T07:15:33+00:00",
+     "retrieved_at": "2026-12-14T12:36:33+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2424,7 +2829,7 @@
      "final_url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo",
      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
      "published_at": "2026-12-11T10:55:51+00:00",
-     "retrieved_at": "2026-12-14T07:15:34+00:00",
+     "retrieved_at": "2026-12-14T12:36:33+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -2442,7 +2847,7 @@
      "final_url": "https://www.diaridegirona.cat/societat/2026/12/11/muere-punch-mono-japones-peluche-dv-137383622.html",
      "title": "Mor Punch, el mico japonès que va commoure el món en aferrar-se a un peluix després de ser abandonat per la seva mare",
      "published_at": "2026-12-11T09:49:20+00:00",
-     "retrieved_at": "2026-12-14T07:15:34+00:00",
+     "retrieved_at": "2026-12-14T12:36:34+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -2460,12 +2865,12 @@
      "final_url": "https://www.dw.com/en/punch-the-monkey-dies-at-japans-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Punch the monkey, dies at Japan's Ichikawa zoo",
      "published_at": "2026-12-11T09:23:00+00:00",
-     "retrieved_at": "2026-12-14T07:15:36+00:00",
+     "retrieved_at": "2026-12-14T12:36:36+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
      "access_reason": "articleBody",
-     "text_hash": "sha256:a63be44eef6ce992214ed3a79fb77ae15bd5d192c063da8e2467065d7b21d49d",
+     "text_hash": "sha256:b840dd17bc8363d447f2eaf37c7021d929ce204a533f577ca48403e7fd175054",
      "text_chars": 2096,
      "extraction_scope": "cuerpo_completo",
      "language": "en",
@@ -2478,7 +2883,7 @@
      "final_url": "https://www.elmundo.es/ciencia/2026/12/12/6b1d1407fdddff9d578b4597.html",
      "title": "Una multitud llora en Japón la muerte de Punch, el macaco viral: \"Era solo un bebé, tenía la esperanza de que se recuperara\"",
      "published_at": "2026-12-12T09:44:46+00:00",
-     "retrieved_at": "2026-12-14T07:15:37+00:00",
+     "retrieved_at": "2026-12-14T12:36:37+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
      "access_status": "completo",
@@ -2496,7 +2901,7 @@
      "final_url": "https://www.elnacional.cat/ca/societat/mor-en-punch-mico-japones-viral-abracar-peluix-despres-ser-rebutjat-seva-mare_1738833_102.html",
      "title": "Mor en Punch, el mico japonès viral per abraçar un peluix després de ser rebutjat per la seva mare",
      "published_at": "2026-12-11T10:53:00+00:00",
-     "retrieved_at": "2026-12-14T07:15:38+00:00",
+     "retrieved_at": "2026-12-14T12:36:37+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2514,7 +2919,7 @@
      "final_url": "https://elpais.com/clima-y-medio-ambiente/2026-12-11/muere-punch-el-macaco-de-un-zoo-de-japon-que-se-viralizo-por-no-separarse-de-un-peluche.html",
      "title": "Muere ‘Punch’, el macaco de un zoo de Japón que se viralizó por no separarse de un peluche",
      "published_at": "2026-12-11T10:31:57+00:00",
-     "retrieved_at": "2026-12-14T07:15:38+00:00",
+     "retrieved_at": "2026-12-14T12:36:37+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
      "access_status": "completo",
@@ -2532,7 +2937,7 @@
      "final_url": "https://www.eldiario.es/spin/mundo-animal/muere-mono-punch-macaco-viralizo-inseparable-peluche-pm_1_13729580.html",
      "title": "Muere el mono Punch, el macaco que se viralizó por su inseparable peluche",
      "published_at": "2026-12-11T10:52:36+00:00",
-     "retrieved_at": "2026-12-14T07:15:39+00:00",
+     "retrieved_at": "2026-12-14T12:36:38+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2550,7 +2955,7 @@
      "final_url": "https://es.euronews.com/2026/12/11/muere-punch-el-mono-bebe-que-conquisto-internet-en-el-zoo-de-ichikawa",
      "title": "Muere Punch en Japón, el famoso macaco bebé que conmovió a internet abrazado a un peluche de IKEA",
      "published_at": "2026-12-11T10:12:03+00:00",
-     "retrieved_at": "2026-12-14T07:15:40+00:00",
+     "retrieved_at": "2026-12-14T12:36:39+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2568,14 +2973,14 @@
      "final_url": "https://www.france24.com/es/video/20261212-muere-punch-el-macaco-japon%C3%A9s-que-conmovi%C3%B3-al-mundo-con-su-peluche",
      "title": "Muere Punch, el macaco japonés que conmovió al mundo con su peluche",
      "published_at": "2026-12-12T01:07:23+00:00",
-     "retrieved_at": "2026-12-14T07:15:40+00:00",
+     "retrieved_at": "2026-12-14T12:36:39+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
-     "access_status": "parcial",
-     "access_reason": "texto corto (806 caracteres, párrafos visibles)",
-     "text_hash": "sha256:746446c3e2922bc1914d28f375a101a873613293c66a2f29125fab932a40e43a",
-     "text_chars": 806,
-     "extraction_scope": "cuerpo_parcial",
+     "access_status": "inaccesible",
+     "access_reason": "HTTP 403 (control de acceso; no se intenta sortear)",
+     "text_hash": null,
+     "text_chars": 0,
+     "extraction_scope": "ninguno",
      "language": "es",
      "analyzed": false
     },
@@ -2586,7 +2991,7 @@
      "final_url": "https://www.lavanguardia.com/natural/20261211/11705845/muere-punch-pequeno-mono-viral-abrazaba-orangutan-peluche.html",
      "title": "Muere Punch, el pequeño mono viral que abrazaba a su orangután de peluche",
      "published_at": "2026-12-11T09:47:33+00:00",
-     "retrieved_at": "2026-12-14T07:15:40+00:00",
+     "retrieved_at": "2026-12-14T12:36:39+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -2604,7 +3009,7 @@
      "final_url": "https://rt-english.com/news/650029-japan-baby-monkey-punch-dies/",
      "title": "Beloved baby monkey Punch dies in Japan (VIDEO)",
      "published_at": "2026-12-11T14:21:26+00:00",
-     "retrieved_at": "2026-12-14T07:15:40+00:00",
+     "retrieved_at": "2026-12-14T12:36:40+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2622,7 +3027,7 @@
      "final_url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
      "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
      "published_at": "2026-12-11T10:32:12+00:00",
-     "retrieved_at": "2026-12-14T07:15:41+00:00",
+     "retrieved_at": "2026-12-14T12:36:41+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2675,6 +3080,333 @@
    }
   },
   {
+   "id": "ev-437e021693",
+   "title": "🎙 PODCAST | Netanyahu ha caído: ¿cambia algo en Israel y en Gaza?",
+   "title_is_headline": true,
+   "title_source_id": "eldiario-es",
+   "summary_claims": [],
+   "source_ids": [
+    "3cat-324",
+    "al-jazeera",
+    "ara",
+    "bbc-news",
+    "dw",
+    "el-mundo",
+    "el-nacional",
+    "el-pais",
+    "eldiario-es",
+    "euronews",
+    "france-24",
+    "haaretz",
+    "la-vanguardia",
+    "the-guardian"
+   ],
+   "country_ids": [
+    "DE",
+    "ES",
+    "FR",
+    "GB",
+    "IL",
+    "QA"
+   ],
+   "first_published_at": "2026-12-07T15:10:46+00:00",
+   "last_published_at": "2026-12-13T20:14:18+00:00",
+   "articles": [
+    {
+     "id": "c6f9600e4ab9",
+     "source_id": "3cat-324",
+     "url": "https://www.3cat.cat/3catinfo/eisenkot-posa-en-marxa-lexecutiu-de-coalicio-els-canvis-despres-de-dues-decades-de-netanyahu/noticia/3444698/",
+     "final_url": "https://www.3cat.cat/3catinfo/eisenkot-posa-en-marxa-lexecutiu-de-coalicio-els-canvis-despres-de-dues-decades-de-netanyahu/noticia/3444698/",
+     "title": "Eisenkot posa en marxa l'executiu de coalició: els canvis després de dues dècades de Netanyahu",
+     "published_at": "2026-12-11T11:50:51+00:00",
+     "retrieved_at": "2026-12-14T12:36:41+00:00",
+     "genre": "noticia",
+     "genre_basis": "declarado: NewsArticle",
+     "access_status": "completo",
+     "access_reason": "articleBody",
+     "text_hash": "sha256:25ed134618f1312a2a205d185122257ec11998287be6c839726cd79de4619a1b",
+     "text_chars": 6463,
+     "extraction_scope": "cuerpo_completo",
+     "language": "ca",
+     "analyzed": false
+    },
+    {
+     "id": "c72dfcd02bb6",
+     "source_id": "al-jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/the-swearing-in-was-ugly-can-eisenkot-transform-netanyahus-israel?traffic_source=rss",
+     "final_url": "https://www.aljazeera.com/news/2026/12/11/the-swearing-in-was-ugly-can-eisenkot-transform-netanyahus-israel?traffic_source=rss",
+     "title": "‘The swearing-in was ugly’: Can Eisenkot transform Netanyahu’s Israel?",
+     "published_at": "2026-12-11T12:39:36+00:00",
+     "retrieved_at": "2026-12-14T12:36:42+00:00",
+     "genre": "noticia",
+     "genre_basis": "declarado: NewsArticle",
+     "access_status": "completo",
+     "access_reason": "párrafos visibles",
+     "text_hash": "sha256:8df6ec5e49ec4204f0f25b97f0b898e35740882cdcdc5aca7eafe0a90866665c",
+     "text_chars": 5169,
+     "extraction_scope": "cuerpo_completo",
+     "language": "en",
+     "analyzed": false
+    },
+    {
+     "id": "e7e27ceac03b",
+     "source_id": "ara",
+     "url": "https://www.ara.cat/internacional/proxim-orient/israel-pais-dividit-davant-final-l-netanyahu_1_5940804.html",
+     "final_url": "https://www.ara.cat/internacional/proxim-orient/israel-pais-dividit-davant-final-l-netanyahu_1_5940804.html",
+     "title": "Israel, un país dividit davant el final de l’era Netanyahu",
+     "published_at": "2026-12-12T20:57:33+00:00",
+     "retrieved_at": "2026-12-14T12:36:42+00:00",
+     "genre": "noticia",
+     "genre_basis": "declarado: NewsArticle",
+     "access_status": "parcial",
+     "access_reason": "el medio declara contenido de pago: solo la parte visible",
+     "text_hash": "sha256:91a9acafa5e732309d57da3119851564068e1a9efb29ed453f01bdf240e7f226",
+     "text_chars": 6750,
+     "extraction_scope": "cuerpo_parcial",
+     "language": "ca",
+     "analyzed": false
+    },
+    {
+     "id": "80642accccff",
+     "source_id": "bbc-news",
+     "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo",
+     "final_url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo",
+     "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+     "published_at": "2026-12-10T22:12:55+00:00",
+     "retrieved_at": "2026-12-14T12:36:42+00:00",
+     "genre": "no_verificado",
+     "genre_basis": null,
+     "access_status": "parcial",
+     "access_reason": "texto corto (547 caracteres, párrafos visibles)",
+     "text_hash": "sha256:02b8187fb81dffc3ac6b9ee4513d9b305b1155e2ad8a018ac8c303d5fb41b3ca",
+     "text_chars": 547,
+     "extraction_scope": "cuerpo_parcial",
+     "language": "en",
+     "analyzed": false
+    },
+    {
+     "id": "070c6405245f",
+     "source_id": "dw",
+     "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-xml-mrss",
+     "final_url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israels-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-xml-mrss",
+     "title": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
+     "published_at": "2026-12-10T21:01:00+00:00",
+     "retrieved_at": "2026-12-14T12:36:42+00:00",
+     "genre": "noticia",
+     "genre_basis": "declarado: NewsArticle",
+     "access_status": "completo",
+     "access_reason": "articleBody",
+     "text_hash": "sha256:0a4b3454eb2b5ef8c595bbdb80b0de17f050076e58b7c2078719cc8b522e01ac",
+     "text_chars": 5450,
+     "extraction_scope": "cuerpo_completo",
+     "language": "en",
+     "analyzed": false
+    },
+    {
+     "id": "e95d768a3691",
+     "source_id": "el-mundo",
+     "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c3283e85ececd0b8b4588.html",
+     "final_url": "https://www.elmundo.es/internacional/2026/12/11/6b1c3283e85ececd0b8b4588.html",
+     "title": "Eisenkot estrena el poder en un Israel fracturado mientras Netanyahu agita la calle para volver",
+     "published_at": "2026-12-11T17:50:07+00:00",
+     "retrieved_at": "2026-12-14T12:36:43+00:00",
+     "genre": "noticia",
+     "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
+     "access_status": "completo",
+     "access_reason": "articleBody",
+     "text_hash": "sha256:c8f026dc6bef7caeb9d2b517a2fe75e1f648a6ea1682bb75708fdd4cbd21b524",
+     "text_chars": 6774,
+     "extraction_scope": "cuerpo_completo",
+     "language": "es",
+     "analyzed": false
+    },
+    {
+     "id": "b44fda325d57",
+     "source_id": "el-nacional",
+     "url": "https://www.elnacional.cat/ca/internacional/israel-despres-netanyahu-es-pot-esperar-nou-govern-eisenkot_1739181_102.html",
+     "final_url": "https://www.elnacional.cat/ca/internacional/israel-despres-netanyahu-es-pot-esperar-nou-govern-eisenkot_1739181_102.html",
+     "title": "Israel després de Netanyahu: què es pot esperar del nou govern d'Eisenkot",
+     "published_at": "2026-12-11T19:11:41+00:00",
+     "retrieved_at": "2026-12-14T12:36:43+00:00",
+     "genre": "noticia",
+     "genre_basis": "declarado: NewsArticle",
+     "access_status": "completo",
+     "access_reason": "párrafos visibles",
+     "text_hash": "sha256:c653ff965ca25431d8226ccafe99f2c2c0e4593b6dfc12930cce3be19c409014",
+     "text_chars": 5919,
+     "extraction_scope": "cuerpo_completo",
+     "language": "ca",
+     "analyzed": false
+    },
+    {
+     "id": "25853da8115a",
+     "source_id": "el-pais",
+     "url": "https://elpais.com/internacional/2026-12-13/netanyahu-batalla-para-que-eisenkot-sea-un-breve-parentesis-en-su-reinado.html",
+     "final_url": "https://elpais.com/internacional/2026-12-13/netanyahu-batalla-para-que-eisenkot-sea-un-breve-parentesis-en-su-reinado.html",
+     "title": "Netanyahu batalla para que Eisenkot sea un breve paréntesis en su reinado",
+     "published_at": "2026-12-13T04:30:01+00:00",
+     "retrieved_at": "2026-12-14T12:36:44+00:00",
+     "genre": "no_verificado",
+     "genre_basis": null,
+     "access_status": "inaccesible",
+     "access_reason": "HTTP 403 (control de acceso; no se intenta sortear)",
+     "text_hash": null,
+     "text_chars": 0,
+     "extraction_scope": "ninguno",
+     "language": "es",
+     "analyzed": false
+    },
+    {
+     "id": "4c105558d7f0",
+     "source_id": "eldiario-es",
+     "url": "https://www.eldiario.es/un-tema-al-dia/podcast-netanyahu-caido-cambia-israel-gaza_132_13730750.html",
+     "final_url": "https://www.eldiario.es/un-tema-al-dia/podcast-netanyahu-caido-cambia-israel-gaza_132_13730750.html",
+     "title": "🎙 PODCAST | Netanyahu ha caído: ¿cambia algo en Israel y en Gaza?",
+     "published_at": "2026-12-13T20:14:18+00:00",
+     "retrieved_at": "2026-12-14T12:36:44+00:00",
+     "genre": "noticia",
+     "genre_basis": "declarado: NewsArticle",
+     "access_status": "completo",
+     "access_reason": "articleBody",
+     "text_hash": "sha256:1767f7ed7d09c07ef64c622ea06b6f4a48696a2b1017b49393b1ead81ffe04cc",
+     "text_chars": 2482,
+     "extraction_scope": "cuerpo_completo",
+     "language": "es",
+     "analyzed": false
+    },
+    {
+     "id": "48bbeb063c01",
+     "source_id": "euronews",
+     "url": "https://es.euronews.com/video/2026/12/11/israel-celebra-en-la-knesset-el-relevo-de-netanyahu-por-eisenkot",
+     "final_url": "https://es.euronews.com/video/2026/12/11/israel-celebra-en-la-knesset-el-relevo-de-netanyahu-por-eisenkot",
+     "title": "Israel celebra en la Knesset el relevo de Netanyahu por Eisenkot",
+     "published_at": "2026-12-11T07:06:47+00:00",
+     "retrieved_at": "2026-12-14T12:36:44+00:00",
+     "genre": "no_verificado",
+     "genre_basis": null,
+     "access_status": "completo",
+     "access_reason": "párrafos visibles",
+     "text_hash": "sha256:cdb5c52cac1bee617af310dcb9e9ff8e565fb59be37ddd61c146fa3b14136e3f",
+     "text_chars": 1448,
+     "extraction_scope": "cuerpo_completo",
+     "language": "es",
+     "analyzed": false
+    },
+    {
+     "id": "80599a3ea429",
+     "source_id": "france-24",
+     "url": "https://www.france24.com/es/video/20261211-netanyahu-dejar%C3%A1-el-poder-en-israel-la-inc%C3%B3gnita-sobre-sus-pr%C3%B3ximos-pasos",
+     "final_url": "https://www.france24.com/es/video/20261211-netanyahu-dejar%C3%A1-el-poder-en-israel-la-inc%C3%B3gnita-sobre-sus-pr%C3%B3ximos-pasos",
+     "title": "Netanyahu dejará el poder en Israel: la incógnita sobre sus próximos pasos",
+     "published_at": "2026-12-11T17:09:28+00:00",
+     "retrieved_at": "2026-12-14T12:36:44+00:00",
+     "genre": "no_verificado",
+     "genre_basis": null,
+     "access_status": "parcial",
+     "access_reason": "texto corto (759 caracteres, párrafos visibles)",
+     "text_hash": "sha256:442ec6d4e69688c51a270ac4a236fbe4148e44f9da993a1e963caa03b639208b",
+     "text_chars": 759,
+     "extraction_scope": "cuerpo_parcial",
+     "language": "es",
+     "analyzed": false
+    },
+    {
+     "id": "9510aa9165f1",
+     "source_id": "haaretz",
+     "url": "https://www.haaretz.com/opinion/2026-12-13/ty-article-opinion/.premium/after-netanyahu-we-must-not-let-collective-guilt-cloak-the-misdeeds/000001a2-4bf5-d1ea-abaa-cbfdd73c0000",
+     "final_url": "https://www.haaretz.com/opinion/2026-12-13/ty-article-opinion/.premium/after-netanyahu-we-must-not-let-collective-guilt-cloak-the-misdeeds/000001a2-4bf5-d1ea-abaa-cbfdd73c0000",
+     "title": "De-Netanyahuizing Israel: a lesson from postwar Germany",
+     "published_at": "2026-12-13T17:17:48+00:00",
+     "retrieved_at": "2026-12-14T12:36:44+00:00",
+     "genre": "no_verificado",
+     "genre_basis": null,
+     "access_status": "inaccesible",
+     "access_reason": "HTTP 403 (control de acceso; no se intenta sortear)",
+     "text_hash": null,
+     "text_chars": 0,
+     "extraction_scope": "ninguno",
+     "language": "en",
+     "analyzed": false
+    },
+    {
+     "id": "9d8845ff4e9e",
+     "source_id": "la-vanguardia",
+     "url": "https://www.lavanguardia.com/opinion/20261211/11705459/israel-despide-netanyahu.html",
+     "final_url": "https://www.lavanguardia.com/opinion/20261211/11705459/israel-despide-netanyahu.html",
+     "title": "Israel despide la era Netanyahu",
+     "published_at": "2026-12-10T23:05:00+00:00",
+     "retrieved_at": "2026-12-14T12:36:45+00:00",
+     "genre": "opinion",
+     "genre_basis": "declarado: OpinionNewsArticle",
+     "access_status": "parcial",
+     "access_reason": "el medio declara contenido de pago: solo la parte visible",
+     "text_hash": "sha256:1fcada06f25c2e92c2467128d5cc8b1fec811664de68966eab8be5fc4cf0958a",
+     "text_chars": 4682,
+     "extraction_scope": "cuerpo_parcial",
+     "language": "es",
+     "analyzed": false
+    },
+    {
+     "id": "67d9d4f0fa2a",
+     "source_id": "the-guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+     "final_url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+     "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+     "published_at": "2026-12-11T06:44:48+00:00",
+     "retrieved_at": "2026-12-14T12:36:45+00:00",
+     "genre": "noticia",
+     "genre_basis": "declarado: NewsArticle",
+     "access_status": "completo",
+     "access_reason": "párrafos visibles",
+     "text_hash": "sha256:ac3f0ce01d716689d1158db8db5c511147c1cf46cfcfe8a7acada904706716e6",
+     "text_chars": 15043,
+     "extraction_scope": "cuerpo_completo",
+     "language": "en",
+     "analyzed": false
+    }
+   ],
+   "evidence": [],
+   "comparisons": [],
+   "omissions": [],
+   "figure_differences": [],
+   "temporal_notes": [
+    "Los artículos comparados se publicaron con hasta 71 h de diferencia (el primero, de DW; el último, de elDiario.es). Una nota temprana y una crónica posterior no disponían de la misma información.",
+    "Se comparan géneros distintos (noticia, opinion): la opinión y el análisis valoran; la noticia informa.",
+    "No todos los textos están completos: de los artículos con texto parcial o sin texto no se deducen omisiones."
+   ],
+   "highlight_claims": [],
+   "analysis_status": "sin_ia",
+   "matrix": {
+    "diari-de-girona": "sin_coincidencias",
+    "el-punt-avui-girona": "sin_coincidencias",
+    "3cat-324": "encontrada",
+    "la-vanguardia": "parcial",
+    "ara": "parcial",
+    "el-periodico": "sin_coincidencias",
+    "el-nacional": "encontrada",
+    "el-pais": "parcial",
+    "el-mundo": "encontrada",
+    "abc": "sin_coincidencias",
+    "eldiario-es": "encontrada",
+    "el-confidencial": "sin_coincidencias",
+    "rtve": "no_evaluable",
+    "politico-europe": "sin_coincidencias",
+    "euronews": "encontrada",
+    "bbc-news": "parcial",
+    "the-guardian": "encontrada",
+    "france-24": "parcial",
+    "tass": "sin_coincidencias",
+    "rt": "sin_coincidencias",
+    "al-jazeera": "encontrada",
+    "tehran-times": "sin_coincidencias",
+    "global-times": "no_evaluable",
+    "cgtn": "sin_coincidencias",
+    "haaretz": "parcial",
+    "npr": "sin_coincidencias",
+    "dw": "encontrada"
+   }
+  },
+  {
    "id": "ev-e57f34dd95",
    "title": "Informe desde Bruselas: dimite el primer ministro tras fracaso en negociación del presupuesto",
    "title_is_headline": true,
@@ -2713,7 +3445,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/cau-el-govern-belga-segona-dimissio-del-primer-ministre-en-un-mes-i-mig-pel-seu-pla-de-retallades/noticia/3444948/",
      "title": "Cau el govern belga: segona dimissió del primer ministre en un mes i mig pel seu pla de retallades",
      "published_at": "2026-12-12T16:57:26+00:00",
-     "retrieved_at": "2026-12-14T07:15:41+00:00",
+     "retrieved_at": "2026-12-14T12:36:45+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2731,13 +3463,13 @@
      "final_url": "https://www.abc.es/internacional/primer-ministro-belga-vuelve-presentar-dimision-ante-20261212131824-nt.html",
      "title": "El Rey de Bélgica acepta la dimisión del primer ministro tras el fracaso de la negociación del presupuesto",
      "published_at": "2026-12-12T16:44:37+00:00",
-     "retrieved_at": "2026-12-14T07:15:42+00:00",
+     "retrieved_at": "2026-12-14T12:36:45+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
      "access_reason": "el medio declara contenido de pago: solo la parte visible",
-     "text_hash": "sha256:a3200ec34d269b4662cb8d57266ac34aa57e601494f9ac7a7c5c89d77d4e9ad8",
-     "text_chars": 2942,
+     "text_hash": "sha256:e11931b9676dab94f08d42d954be786d4e101c9d83ffa4a2a46a43a28773db01",
+     "text_chars": 2908,
      "extraction_scope": "cuerpo_parcial",
      "language": "es",
      "analyzed": false
@@ -2749,7 +3481,7 @@
      "final_url": "https://www.ara.cat/internacional/europa/ministre-belga-dimiteix-segon-cop-mes-mig_25_5940777.html",
      "title": "El primer ministre belga dimiteix després del fracàs de les negociacions pels pressupostos",
      "published_at": "2026-12-12T12:56:42+00:00",
-     "retrieved_at": "2026-12-14T07:15:42+00:00",
+     "retrieved_at": "2026-12-14T12:36:46+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -2767,7 +3499,7 @@
      "final_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
      "title": "Belgium's prime minister resigns after failed budget negotiations",
      "published_at": "2026-12-12T15:57:25+00:00",
-     "retrieved_at": "2026-12-14T07:15:42+00:00",
+     "retrieved_at": "2026-12-14T12:36:46+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -2785,7 +3517,7 @@
      "final_url": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
      "published_at": "2026-12-12T16:41:00+00:00",
-     "retrieved_at": "2026-12-14T07:15:42+00:00",
+     "retrieved_at": "2026-12-14T12:36:46+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2803,7 +3535,7 @@
      "final_url": "https://www.elnacional.cat/ca/internacional/belgica-endinsa-en-crisi-politica-segona-dimissio-primer-ministre-en-cinc-setmanes_1739412_102.html",
      "title": "Bèlgica s'endinsa en una crisi política amb la segona dimissió del primer ministre en cinc setmanes",
      "published_at": "2026-12-12T15:12:35+00:00",
-     "retrieved_at": "2026-12-14T07:15:44+00:00",
+     "retrieved_at": "2026-12-14T12:36:47+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2821,7 +3553,7 @@
      "final_url": "https://elpais.com/internacional/2026-12-12/el-primer-ministro-de-belgica-anuncia-su-dimision-tras-otro-fracaso-en-la-negociacion-presupuestaria.html",
      "title": "El primer ministro belga dimite tras otro fracaso en la negociación presupuestaria",
      "published_at": "2026-12-12T13:16:40+00:00",
-     "retrieved_at": "2026-12-14T07:15:44+00:00",
+     "retrieved_at": "2026-12-14T12:36:47+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -2839,7 +3571,7 @@
      "final_url": "https://www.eldiario.es/internacional/gobierno-belgica-cae-dimision-primer-ministro-bart-wever_1_13732282.html",
      "title": "El Gobierno de Bélgica cae tras la dimisión del primer ministro Bart De Wever",
      "published_at": "2026-12-12T14:58:17+00:00",
-     "retrieved_at": "2026-12-14T07:15:44+00:00",
+     "retrieved_at": "2026-12-14T12:36:47+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2857,7 +3589,7 @@
      "final_url": "https://www.france24.com/es/video/20261213-informe-desde-bruselas-dimite-el-primer-ministro-tras-fracaso-en-negociaci%C3%B3n-del-presupuesto",
      "title": "Informe desde Bruselas: dimite el primer ministro tras fracaso en negociación del presupuesto",
      "published_at": "2026-12-13T00:27:56+00:00",
-     "retrieved_at": "2026-12-14T07:15:44+00:00",
+     "retrieved_at": "2026-12-14T12:36:48+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -2875,7 +3607,7 @@
      "final_url": "https://www.lavanguardia.com/internacional/20261212/11706862/gobierno-belga-cae-incapacidad-llegar-acuerdo-presupuestario.html",
      "title": "El Gobierno belga cae por la incapacidad de llegar a un acuerdo presupuestario",
      "published_at": "2026-12-12T14:37:24+00:00",
-     "retrieved_at": "2026-12-14T07:15:44+00:00",
+     "retrieved_at": "2026-12-14T12:36:48+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2893,7 +3625,7 @@
      "final_url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/",
      "title": "Belgian PM De Wever resigns as budget stalemate fractures coalition",
      "published_at": "2026-12-12T11:32:43+00:00",
-     "retrieved_at": "2026-12-14T07:15:45+00:00",
+     "retrieved_at": "2026-12-14T12:36:48+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2911,7 +3643,7 @@
      "final_url": "https://rt-english.com/news/650073-belgian-pm-resigns-over-budget/",
      "title": "Belgian PM resigns over budget crisis",
      "published_at": "2026-12-12T20:51:27+00:00",
-     "retrieved_at": "2026-12-14T07:15:45+00:00",
+     "retrieved_at": "2026-12-14T12:36:48+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2929,7 +3661,7 @@
      "final_url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
      "title": "Belgian prime minister resigns after failure to agree cost-cutting budget",
      "published_at": "2026-12-12T17:09:40+00:00",
-     "retrieved_at": "2026-12-14T07:15:46+00:00",
+     "retrieved_at": "2026-12-14T12:36:52+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2977,313 +3709,6 @@
     "global-times": "no_evaluable",
     "cgtn": "sin_coincidencias",
     "haaretz": "sin_coincidencias",
-    "npr": "sin_coincidencias",
-    "dw": "encontrada"
-   }
-  },
-  {
-   "id": "ev-a4daa092b2",
-   "title": "¿Fin de la era Netanyahu? Eisenkot sella alianza con partido ultraortodoxo",
-   "title_is_headline": true,
-   "title_source_id": "france-24",
-   "summary_claims": [],
-   "source_ids": [
-    "abc",
-    "ara",
-    "bbc-news",
-    "cgtn",
-    "dw",
-    "el-nacional",
-    "el-pais",
-    "eldiario-es",
-    "euronews",
-    "france-24",
-    "haaretz",
-    "la-vanguardia",
-    "the-guardian"
-   ],
-   "country_ids": [
-    "CN",
-    "DE",
-    "ES",
-    "FR",
-    "GB",
-    "IL"
-   ],
-   "first_published_at": "2026-12-07T10:03:18+00:00",
-   "last_published_at": "2026-12-09T21:01:07+00:00",
-   "articles": [
-    {
-     "id": "0a3ac97f55dd",
-     "source_id": "abc",
-     "url": "https://www.abc.es/internacional/eisenkot-cierra-pacto-partido-ultraortodoxo-gobernar-israel-20261209141753-nt.html",
-     "final_url": "https://www.abc.es/internacional/eisenkot-cierra-pacto-partido-ultraortodoxo-gobernar-israel-20261209141753-nt.html",
-     "title": "Eisenkot cierra un pacto con un partido ultraortodoxo para gobernar en Israel",
-     "published_at": "2026-12-09T13:30:53+00:00",
-     "retrieved_at": "2026-12-14T07:15:46+00:00",
-     "genre": "noticia",
-     "genre_basis": "declarado: NewsArticle",
-     "access_status": "parcial",
-     "access_reason": "el medio declara contenido de pago: solo la parte visible",
-     "text_hash": "sha256:c31252352678809db2556efe8e322414ae5263629561ba400cf33c1183f1513e",
-     "text_chars": 5430,
-     "extraction_scope": "cuerpo_parcial",
-     "language": "es",
-     "analyzed": false
-    },
-    {
-     "id": "c2eaadf890d8",
-     "source_id": "ara",
-     "url": "https://www.ara.cat/internacional/proxim-orient/eisenkot-s-acosta-pacte-ultraortodoxos_1_5937722.html",
-     "final_url": "https://www.ara.cat/internacional/proxim-orient/eisenkot-s-acosta-pacte-ultraortodoxos_1_5937722.html",
-     "title": "Eisenkot s’acosta al poder amb un pacte amb els ultraortodoxos",
-     "published_at": "2026-12-09T18:51:20+00:00",
-     "retrieved_at": "2026-12-14T07:15:47+00:00",
-     "genre": "noticia",
-     "genre_basis": "declarado: NewsArticle",
-     "access_status": "parcial",
-     "access_reason": "el medio declara contenido de pago: solo la parte visible",
-     "text_hash": "sha256:f71885719f477ff4b706e3652b45d4b0a9394c86dd699f2e252f3d756882dc93",
-     "text_chars": 4263,
-     "extraction_scope": "cuerpo_parcial",
-     "language": "ca",
-     "analyzed": false
-    },
-    {
-     "id": "4d9cc511036b",
-     "source_id": "bbc-news",
-     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
-     "final_url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
-     "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-     "published_at": "2026-12-09T14:04:52+00:00",
-     "retrieved_at": "2026-12-14T07:15:47+00:00",
-     "genre": "noticia",
-     "genre_basis": "declarado: ReportageNewsArticle",
-     "access_status": "completo",
-     "access_reason": "párrafos visibles",
-     "text_hash": "sha256:675cf652a113f09977cb799c0fe01e1cc1aa0f4cf9ef22e0999a6da96e9ac9c3",
-     "text_chars": 5983,
-     "extraction_scope": "cuerpo_completo",
-     "language": "en",
-     "analyzed": false
-    },
-    {
-     "id": "ea67a11c3a88",
-     "source_id": "cgtn",
-     "url": "https://news.cgtn.com/news/2026-12-09/news-1SJTOg3LYeQ/p.html",
-     "final_url": "https://news.cgtn.com/news/2026-12-09/news-1SJTOg3LYeQ/p.html",
-     "title": "Israel's Eisenkot seals coalition deal with ultra-Orthodox party",
-     "published_at": "2026-12-09T12:42:56+00:00",
-     "retrieved_at": "2026-12-14T07:15:48+00:00",
-     "genre": "noticia",
-     "genre_basis": "declarado: ReportageNewsArticle",
-     "access_status": "parcial",
-     "access_reason": "texto corto (474 caracteres, párrafos visibles)",
-     "text_hash": "sha256:53e5773e9ddb6337e52fda86e5a653305df18a513286e5ea1e08bce8f19be71a",
-     "text_chars": 474,
-     "extraction_scope": "cuerpo_parcial",
-     "language": "en",
-     "analyzed": false
-    },
-    {
-     "id": "00f8596ecd85",
-     "source_id": "dw",
-     "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-xml-mrss",
-     "final_url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-xml-mrss",
-     "title": "Israel: Eisenkot strikes deal with ultra-Orthodox party",
-     "published_at": "2026-12-09T19:54:00+00:00",
-     "retrieved_at": "2026-12-14T07:15:48+00:00",
-     "genre": "noticia",
-     "genre_basis": "declarado: NewsArticle",
-     "access_status": "completo",
-     "access_reason": "articleBody",
-     "text_hash": "sha256:85841116be524a83880dc0b739ee1830bf23131009a645e68cce5a86c2397ff1",
-     "text_chars": 4146,
-     "extraction_scope": "cuerpo_completo",
-     "language": "en",
-     "analyzed": false
-    },
-    {
-     "id": "4500a6281ebb",
-     "source_id": "el-nacional",
-     "url": "https://www.elnacional.cat/ca/internacional/ultraortodoxos-trenquen-netanyahu-pacten-eisenkot-formar-majoria-investidura_1737807_102.html",
-     "final_url": "https://www.elnacional.cat/ca/internacional/ultraortodoxos-trenquen-netanyahu-pacten-eisenkot-formar-majoria-investidura_1737807_102.html",
-     "title": "Els ultraortodoxos trenquen amb Netanyahu i pacten amb Eisenkot per formar majoria d'investidura",
-     "published_at": "2026-12-09T15:32:28+00:00",
-     "retrieved_at": "2026-12-14T07:15:49+00:00",
-     "genre": "noticia",
-     "genre_basis": "declarado: NewsArticle",
-     "access_status": "completo",
-     "access_reason": "párrafos visibles",
-     "text_hash": "sha256:09bc5e8f179144d646593fd1291050608ca31774b6388e0e329a7edf31816e23",
-     "text_chars": 3887,
-     "extraction_scope": "cuerpo_completo",
-     "language": "ca",
-     "analyzed": false
-    },
-    {
-     "id": "ff7f94e59c54",
-     "source_id": "el-pais",
-     "url": "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html",
-     "final_url": "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html",
-     "title": "Eisenkot sella un pacto con un partido ultraortodoxo que aumenta sus opciones de desbancar este jueves a Netanyahu",
-     "published_at": "2026-12-09T08:01:42+00:00",
-     "retrieved_at": "2026-12-14T07:15:49+00:00",
-     "genre": "no_verificado",
-     "genre_basis": null,
-     "access_status": "inaccesible",
-     "access_reason": "HTTP 403 (control de acceso; no se intenta sortear)",
-     "text_hash": null,
-     "text_chars": 0,
-     "extraction_scope": "ninguno",
-     "language": "es",
-     "analyzed": false
-    },
-    {
-     "id": "e5697a92ccb4",
-     "source_id": "eldiario-es",
-     "url": "https://www.eldiario.es/internacional/eisenkot-cerca-sustituir-netanyahu-sumar-partido-ultraortodoxo-coalicion-gobierno_1_13724410.html",
-     "final_url": "https://www.eldiario.es/internacional/eisenkot-cerca-sustituir-netanyahu-sumar-partido-ultraortodoxo-coalicion-gobierno_1_13724410.html",
-     "title": "Eisenkot, más cerca de sustituir a Netanyahu tras sumar un partido ultraortodoxo a su coalición de gobierno",
-     "published_at": "2026-12-09T13:53:07+00:00",
-     "retrieved_at": "2026-12-14T07:15:50+00:00",
-     "genre": "noticia",
-     "genre_basis": "declarado: NewsArticle",
-     "access_status": "completo",
-     "access_reason": "articleBody",
-     "text_hash": "sha256:71c5a6124af057173bcc65a1a6dd44575e4881ca9ce91730a146fbbe82d244e8",
-     "text_chars": 3330,
-     "extraction_scope": "cuerpo_completo",
-     "language": "es",
-     "analyzed": false
-    },
-    {
-     "id": "a58d1ef3d0b4",
-     "source_id": "euronews",
-     "url": "https://es.euronews.com/2026/12/09/partido-ultraortodoxo-israeli-respalda-eisenkot-otorgando-votos-clave-nuevo-gobierno",
-     "final_url": "https://es.euronews.com/2026/12/09/partido-ultraortodoxo-israeli-respalda-eisenkot-otorgando-votos-clave-nuevo-gobierno",
-     "title": "El partido ultraortodoxo israelí respalda a Eisenkot, otorgando votos clave para el nuevo Gobierno",
-     "published_at": "2026-12-09T16:47:33+00:00",
-     "retrieved_at": "2026-12-14T07:15:50+00:00",
-     "genre": "noticia",
-     "genre_basis": "declarado: NewsArticle",
-     "access_status": "completo",
-     "access_reason": "articleBody",
-     "text_hash": "sha256:bf83330a59baf603a98231b5ffdda3e1804ba9d0a45a66f6cf55948884387827",
-     "text_chars": 5206,
-     "extraction_scope": "cuerpo_completo",
-     "language": "es",
-     "analyzed": false
-    },
-    {
-     "id": "5c858463ec36",
-     "source_id": "france-24",
-     "url": "https://www.france24.com/es/video/20261209-fin-de-la-era-netanyahu-eisenkot-sella-alianza-con-partido-ultraortodoxo",
-     "final_url": "https://www.france24.com/es/video/20261209-fin-de-la-era-netanyahu-eisenkot-sella-alianza-con-partido-ultraortodoxo",
-     "title": "¿Fin de la era Netanyahu? Eisenkot sella alianza con partido ultraortodoxo",
-     "published_at": "2026-12-09T21:01:07+00:00",
-     "retrieved_at": "2026-12-14T07:15:50+00:00",
-     "genre": "no_verificado",
-     "genre_basis": null,
-     "access_status": "parcial",
-     "access_reason": "texto corto (1068 caracteres, párrafos visibles)",
-     "text_hash": "sha256:7623578102bcb5b94f4bc3165cfaffaddf2a622fbe8321f157b05acf95a2a755",
-     "text_chars": 1068,
-     "extraction_scope": "cuerpo_parcial",
-     "language": "es",
-     "analyzed": false
-    },
-    {
-     "id": "aa1c0531910b",
-     "source_id": "haaretz",
-     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/the-promises-eisenkots-bloc-is-giving-up-to-oust-netanyahu/000001a2-59c5-d148-a9b7-dbdf37d60000",
-     "final_url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/the-promises-eisenkots-bloc-is-giving-up-to-oust-netanyahu/000001a2-59c5-d148-a9b7-dbdf37d60000",
-     "title": "The promises Eisenkot's bloc is breaking to oust Netanyahu",
-     "published_at": "2026-12-09T10:22:42+00:00",
-     "retrieved_at": "2026-12-14T07:15:50+00:00",
-     "genre": "no_verificado",
-     "genre_basis": null,
-     "access_status": "inaccesible",
-     "access_reason": "HTTP 403 (control de acceso; no se intenta sortear)",
-     "text_hash": null,
-     "text_chars": 0,
-     "extraction_scope": "ninguno",
-     "language": "en",
-     "analyzed": false
-    },
-    {
-     "id": "7c24265b4abc",
-     "source_id": "la-vanguardia",
-     "url": "https://www.lavanguardia.com/internacional/20261209/11704392/eisenkot-sella-pacto-ultraortodoxos-deja-netanyahu-paso-salida.html",
-     "final_url": "https://www.lavanguardia.com/internacional/20261209/11704392/eisenkot-sella-pacto-ultraortodoxos-deja-netanyahu-paso-salida.html",
-     "title": "Eisenkot sella su pacto con los ultraortodoxos y deja a Netanyahu a un paso de la salida",
-     "published_at": "2026-12-09T18:39:47+00:00",
-     "retrieved_at": "2026-12-14T07:15:51+00:00",
-     "genre": "noticia",
-     "genre_basis": "declarado: NewsArticle",
-     "access_status": "completo",
-     "access_reason": "articleBody",
-     "text_hash": "sha256:c91f2ccd88822ba96717e8ad172a5dd98747b9da1bd1c6f26c3a6d59dc83d4d6",
-     "text_chars": 4493,
-     "extraction_scope": "cuerpo_completo",
-     "language": "es",
-     "analyzed": false
-    },
-    {
-     "id": "342185bb24eb",
-     "source_id": "the-guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
-     "final_url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
-     "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
-     "published_at": "2026-12-08T17:51:35+00:00",
-     "retrieved_at": "2026-12-14T07:15:51+00:00",
-     "genre": "noticia",
-     "genre_basis": "declarado: NewsArticle",
-     "access_status": "completo",
-     "access_reason": "párrafos visibles",
-     "text_hash": "sha256:a6cfbb550830a98efc1f285025877504186f8db0a0bcf52bcaaee71141343336",
-     "text_chars": 4387,
-     "extraction_scope": "cuerpo_completo",
-     "language": "en",
-     "analyzed": false
-    }
-   ],
-   "evidence": [],
-   "comparisons": [],
-   "omissions": [],
-   "figure_differences": [],
-   "temporal_notes": [
-    "Los artículos comparados se publicaron con hasta 27 h de diferencia (el primero, de The Guardian; el último, de France 24). Una nota temprana y una crónica posterior no disponían de la misma información.",
-    "No todos los textos están completos: de los artículos con texto parcial o sin texto no se deducen omisiones."
-   ],
-   "highlight_claims": [],
-   "analysis_status": "sin_ia",
-   "matrix": {
-    "diari-de-girona": "sin_coincidencias",
-    "el-punt-avui-girona": "sin_coincidencias",
-    "3cat-324": "sin_coincidencias",
-    "la-vanguardia": "encontrada",
-    "ara": "parcial",
-    "el-periodico": "sin_coincidencias",
-    "el-nacional": "encontrada",
-    "el-pais": "parcial",
-    "el-mundo": "sin_coincidencias",
-    "abc": "parcial",
-    "eldiario-es": "encontrada",
-    "el-confidencial": "sin_coincidencias",
-    "rtve": "no_evaluable",
-    "politico-europe": "sin_coincidencias",
-    "euronews": "encontrada",
-    "bbc-news": "encontrada",
-    "the-guardian": "encontrada",
-    "france-24": "parcial",
-    "tass": "sin_coincidencias",
-    "rt": "sin_coincidencias",
-    "al-jazeera": "sin_coincidencias",
-    "tehran-times": "sin_coincidencias",
-    "global-times": "no_evaluable",
-    "cgtn": "parcial",
-    "haaretz": "parcial",
     "npr": "sin_coincidencias",
     "dw": "encontrada"
    }
@@ -3347,6 +3772,18 @@
    "description": "Sin artículos en la muestra sobre «Fans mourn Punch, the lonely monkey who died at a Japan zoo» de: Politico Europe (BE), TASS (RU), Tehran Times (IR), CGTN (CN), Haaretz (IL), NPR (US). La fuente sí tenía titulares capturados en esas fechas."
   },
   {
+   "event_id": "ev-437e021693",
+   "source_ids": [
+    "politico-europe",
+    "tass",
+    "rt",
+    "tehran-times",
+    "cgtn",
+    "npr"
+   ],
+   "description": "Sin artículos en la muestra sobre «🎙 PODCAST | Netanyahu ha caído: ¿cambia algo en Israel y en Gaza?» de: Politico Europe (BE), TASS (RU), RT (RU), Tehran Times (IR), CGTN (CN), NPR (US). La fuente sí tenía titulares capturados en esas fechas."
+  },
+  {
    "event_id": "ev-e57f34dd95",
    "source_ids": [
     "euronews",
@@ -3358,18 +3795,6 @@
     "npr"
    ],
    "description": "Sin artículos en la muestra sobre «Informe desde Bruselas: dimite el primer ministro tras fracaso en negociación del presupuesto» de: Euronews (FR), TASS (RU), Al Jazeera (QA), Tehran Times (IR), CGTN (CN), Haaretz (IL), NPR (US). La fuente sí tenía titulares capturados en esas fechas."
-  },
-  {
-   "event_id": "ev-a4daa092b2",
-   "source_ids": [
-    "politico-europe",
-    "tass",
-    "rt",
-    "al-jazeera",
-    "tehran-times",
-    "npr"
-   ],
-   "description": "Sin artículos en la muestra sobre «¿Fin de la era Netanyahu? Eisenkot sella alianza con partido ultraortodoxo» de: Politico Europe (BE), TASS (RU), RT (RU), Al Jazeera (QA), Tehran Times (IR), NPR (US). La fuente sí tenía titulares capturados en esas fechas."
   }
  ],
  "source_notes": [
@@ -3403,16 +3828,16 @@
   "Citar brevemente es una regla del producto, no una garantía jurídica universal."
  ],
  "api_limits": {
-  "x-ratelimit-limit-requests": "1000",
+  "x-ratelimit-limit-requests": "100",
   "x-ratelimit-limit-tokens": "8000",
-  "x-ratelimit-remaining-requests": "1000",
-  "x-ratelimit-remaining-tokens": "8000",
-  "x-ratelimit-reset-requests": "1ms",
-  "x-ratelimit-reset-tokens": "1ms"
+  "x-ratelimit-remaining-requests": "99",
+  "x-ratelimit-remaining-tokens": "3947",
+  "x-ratelimit-reset-requests": "14m24s",
+  "x-ratelimit-reset-tokens": "30.397s"
  },
  "token_usage": {
-  "tokens": 0,
-  "requests": 1,
-  "cache_hits": 2
+  "tokens": 5512,
+  "requests": 2,
+  "cache_hits": 11
  }
 }
