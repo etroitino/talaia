@@ -8,8 +8,8 @@
    "period_start": "2026-12-07T00:00:00+01:00",
    "period_end_exclusive": "2026-12-14T00:00:00+01:00",
    "cutoff_at": "2026-12-13T23:00:00+00:00",
-   "generated_at": "2026-12-14T12:31:47+00:00",
-   "input_hash": "sha256:6c5b55b7a87b39374e8eea056a68a46063d300d506ed283fbb6b33af83b61962",
+   "generated_at": "2026-12-14T13:46:55+00:00",
+   "input_hash": "sha256:3783a29768be8021df4e7314af21712b1a8be4d5012353d1d17526138f6e3848",
    "events": 8,
    "json": "semana/2026-W50.json",
    "md": "semana/2026-W50.md",
@@ -124,10 +124,6 @@
     "58011835aa02": "ev-e57f34dd95",
     "d01ea1a1f2be": "ev-e57f34dd95",
     "0358887cfb9d": "ev-e57f34dd95"
-   },
-   "ultimo_error": {
-    "at": "2026-12-14T13:32:07+00:00",
-    "message": "ValueError: ev-03702db8a9: referencia a evidencia inexistente e-8418d2b055f3-1"
    }
   },
   {
