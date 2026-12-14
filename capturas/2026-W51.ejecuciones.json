@@ -127,7 +127,9 @@
 "rss_hasta": "2026-12-13T21:57:15+00:00"
 },
 "el-punt-avui-girona": {
-"error": {},
+"error": {
+"2026-12-14T00": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+},
 "ok": [
 "2026-12-13T23",
 "2026-12-14T00"
