@@ -124,6 +124,10 @@
     "58011835aa02": "ev-e57f34dd95",
     "d01ea1a1f2be": "ev-e57f34dd95",
     "0358887cfb9d": "ev-e57f34dd95"
+   },
+   "ultimo_error": {
+    "at": "2026-12-14T14:16:37+00:00",
+    "message": "ValueError: ev-b5247ddeb5: referencia a evidencia inexistente e-c70bbefae0a0-1"
    }
   },
   {
