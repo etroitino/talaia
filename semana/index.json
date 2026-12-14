@@ -4,12 +4,12 @@
   {
    "week_id": "2026-W50",
    "status": "cerrado",
-   "analysis_status": "sin_ia",
+   "analysis_status": "parcial",
    "period_start": "2026-12-07T00:00:00+01:00",
    "period_end_exclusive": "2026-12-14T00:00:00+01:00",
    "cutoff_at": "2026-12-13T23:00:00+00:00",
-   "generated_at": "2026-12-14T02:31:39+00:00",
-   "input_hash": "sha256:cfa60097cbaf6ee81c8d11818024cdb94fd404ff81bc2d9ff6af8949a69cdc6e",
+   "generated_at": "2026-12-14T05:31:50+00:00",
+   "input_hash": "sha256:77145a200cb970791cfaf60afefd98c70a61d1a750a06317ef3b1704b65bf4f5",
    "events": 8,
    "json": "semana/2026-W50.json",
    "md": "semana/2026-W50.md",
@@ -20,7 +20,7 @@
     "5ef52f6c9d65": "ev-b5247ddeb5",
     "a9b8720faea1": "ev-b5247ddeb5",
     "1b1c0f16adc9": "ev-b5247ddeb5",
-    "d496e36e1d34": "ev-b5247ddeb5",
+    "c70bbefae0a0": "ev-b5247ddeb5",
     "de80df48efbb": "ev-b5247ddeb5",
     "5b310d9bb2f7": "ev-b5247ddeb5",
     "1b22a5f65e0c": "ev-b5247ddeb5",
@@ -123,10 +123,6 @@
     "aa1c0531910b": "ev-a4daa092b2",
     "7c24265b4abc": "ev-a4daa092b2",
     "342185bb24eb": "ev-a4daa092b2"
-   },
-   "ultimo_error": {
-    "at": "2026-12-14T05:17:02+00:00",
-    "message": "ValueError: ev-b5247ddeb5: referencia a evidencia inexistente e-c70bbefae0a0-1"
    }
   },
   {
