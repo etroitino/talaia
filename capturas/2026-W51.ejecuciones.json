@@ -367,7 +367,8 @@
 "el-punt-avui-girona": {
 "error": {
 "2026-12-14T00": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-14T11": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-14T11": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-14T17": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-13T23",
@@ -417,7 +418,7 @@
 "2026-12-14T17"
 ],
 "rss_desde": "2026-10-04T10:42:43+00:00",
-"rss_hasta": "2026-12-14T17:10:52+00:00"
+"rss_hasta": "2026-12-14T17:29:40+00:00"
 },
 "euronews": {
 "error": {},
@@ -443,7 +444,7 @@
 "2026-12-14T17"
 ],
 "rss_desde": "2026-12-12T17:25:35+00:00",
-"rss_hasta": "2026-12-14T17:19:24+00:00"
+"rss_hasta": "2026-12-14T17:35:30+00:00"
 },
 "france-24": {
 "error": {
@@ -684,7 +685,7 @@
 "2026-12-14T17"
 ],
 "rss_desde": "2026-12-07T17:24:14+00:00",
-"rss_hasta": "2026-12-14T16:49:33+00:00"
+"rss_hasta": "2026-12-14T17:32:45+00:00"
 },
 "rtve": {
 "error": {},
@@ -740,7 +741,7 @@
 "2026-12-14T17"
 ],
 "rss_desde": "2026-12-12T23:03:56+00:00",
-"rss_hasta": "2026-12-14T17:25:22+00:00"
+"rss_hasta": "2026-12-14T17:30:12+00:00"
 },
 "tehran-times": {
 "error": {},
