@@ -150,7 +150,7 @@
 "2026-12-15T05"
 ],
 "rss_desde": "2021-01-13T07:00:00+00:00",
-"rss_hasta": "2026-12-14T23:05:39+00:00"
+"rss_hasta": "2026-12-15T05:00:19+00:00"
 },
 "bbc-news": {
 "error": {},
@@ -492,7 +492,7 @@
 "2026-12-15T05"
 ],
 "rss_desde": "2026-11-23T09:28:42+00:00",
-"rss_hasta": "2026-12-15T04:30:01+00:00"
+"rss_hasta": "2026-12-15T04:45:01+00:00"
 },
 "el-periodico": {
 "error": {},
@@ -530,7 +530,7 @@
 "2026-12-15T05"
 ],
 "rss_desde": "2026-12-11T09:41:49+00:00",
-"rss_hasta": "2026-12-15T03:31:00+00:00"
+"rss_hasta": "2026-12-15T04:01:23+00:00"
 },
 "el-punt-avui-girona": {
 "error": {
@@ -542,7 +542,8 @@
 "2026-12-15T00": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-15T01": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-15T03": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-15T04": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-15T04": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-15T05": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-13T23",
@@ -616,7 +617,7 @@
 "2026-12-15T05"
 ],
 "rss_desde": "2026-10-04T10:42:43+00:00",
-"rss_hasta": "2026-12-14T22:06:10+00:00"
+"rss_hasta": "2026-12-15T05:01:47+00:00"
 },
 "euronews": {
 "error": {},
@@ -654,7 +655,7 @@
 "2026-12-15T05"
 ],
 "rss_desde": "2026-12-12T17:25:35+00:00",
-"rss_hasta": "2026-12-14T21:18:29+00:00"
+"rss_hasta": "2026-12-15T05:08:34+00:00"
 },
 "france-24": {
 "error": {
@@ -968,7 +969,7 @@
 "2026-12-15T05"
 ],
 "rss_desde": "2026-12-12T13:04:38+00:00",
-"rss_hasta": "2026-12-15T04:30:00+00:00"
+"rss_hasta": "2026-12-15T05:05:00+00:00"
 },
 "rt": {
 "error": {},
@@ -1087,7 +1088,7 @@
 "2026-12-15T05"
 ],
 "rss_desde": "2026-12-12T23:03:56+00:00",
-"rss_hasta": "2026-12-15T04:52:11+00:00"
+"rss_hasta": "2026-12-15T05:00:54+00:00"
 },
 "tehran-times": {
 "error": {},
@@ -1163,7 +1164,7 @@
 "2026-12-15T05"
 ],
 "rss_desde": "2026-12-08T07:30:53+00:00",
-"rss_hasta": "2026-12-15T04:40:47+00:00"
+"rss_hasta": "2026-12-15T05:03:11+00:00"
 },
 "verificat": {
 "error": {
