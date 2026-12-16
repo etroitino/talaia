@@ -270,7 +270,7 @@
 "2026-12-16T11"
 ],
 "rss_desde": "2021-01-13T07:00:00+00:00",
-"rss_hasta": "2026-12-16T11:04:29+00:00"
+"rss_hasta": "2026-12-16T11:17:22+00:00"
 },
 "bbc-news": {
 "error": {},
@@ -474,7 +474,7 @@
 "2026-12-16T11"
 ],
 "rss_desde": "2026-12-13T17:28:22+00:00",
-"rss_hasta": "2026-12-16T11:16:49+00:00"
+"rss_hasta": "2026-12-16T11:24:23+00:00"
 },
 "dw": {
 "error": {},
@@ -814,7 +814,7 @@
 "2026-12-16T11"
 ],
 "rss_desde": "2026-12-12T19:56:45+00:00",
-"rss_hasta": "2026-12-16T11:20:00+00:00"
+"rss_hasta": "2026-12-16T11:22:26+00:00"
 },
 "el-pais": {
 "error": {},
@@ -882,7 +882,7 @@
 "2026-12-16T11"
 ],
 "rss_desde": "2026-11-23T09:28:42+00:00",
-"rss_hasta": "2026-12-16T11:00:53+00:00"
+"rss_hasta": "2026-12-16T11:26:48+00:00"
 },
 "el-periodico": {
 "error": {},
@@ -976,7 +976,8 @@
 "2026-12-16T05": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-16T06": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-16T07": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-16T08": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-16T08": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-16T11": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-13T23",
@@ -1110,11 +1111,12 @@
 "2026-12-16T11"
 ],
 "rss_desde": "2026-03-29T20:10:07+00:00",
-"rss_hasta": "2026-12-16T11:09:49+00:00"
+"rss_hasta": "2026-12-16T11:16:39+00:00"
 },
 "euronews": {
 "error": {
-"2026-12-15T06": "HTTP Error 406: Not Acceptable"
+"2026-12-15T06": "HTTP Error 406: Not Acceptable",
+"2026-12-16T11": "HTTP Error 406: Not Acceptable"
 },
 "ok": [
 "2026-12-13T23",
@@ -1469,7 +1471,7 @@
 "2026-12-16T11"
 ],
 "rss_desde": "2026-08-05T04:00:00+00:00",
-"rss_hasta": "2026-12-16T10:36:05+00:00"
+"rss_hasta": "2026-12-16T11:15:13+00:00"
 },
 "maldita": {
 "error": {},
@@ -1951,7 +1953,7 @@
 "2026-12-16T11"
 ],
 "rss_desde": "2026-12-12T23:03:56+00:00",
-"rss_hasta": "2026-12-16T11:16:27+00:00"
+"rss_hasta": "2026-12-16T11:19:23+00:00"
 },
 "tehran-times": {
 "error": {},
@@ -2019,7 +2021,7 @@
 "2026-12-16T11"
 ],
 "rss_desde": "2026-12-13T10:05:23+00:00",
-"rss_hasta": "2026-12-16T11:11:40+00:00"
+"rss_hasta": "2026-12-16T11:28:42+00:00"
 },
 "the-guardian": {
 "error": {},
@@ -2087,7 +2089,7 @@
 "2026-12-16T11"
 ],
 "rss_desde": "2026-12-08T07:30:53+00:00",
-"rss_hasta": "2026-12-16T11:12:23+00:00"
+"rss_hasta": "2026-12-16T11:29:27+00:00"
 },
 "verificat": {
 "error": {
