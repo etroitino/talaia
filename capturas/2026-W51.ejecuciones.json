@@ -148,7 +148,7 @@
 "2026-12-16T18"
 ],
 "rss_desde": "2026-12-13T11:38:31+00:00",
-"rss_hasta": "2026-12-16T17:59:34+00:00"
+"rss_hasta": "2026-12-16T18:14:29+00:00"
 },
 "al-jazeera": {
 "error": {},
@@ -1080,7 +1080,8 @@
 "2026-12-16T14": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-16T15": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-16T16": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-16T17": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-16T17": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-16T18": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-13T23",
@@ -2158,7 +2159,7 @@
 "2026-12-16T18"
 ],
 "rss_desde": "2026-12-12T23:03:56+00:00",
-"rss_hasta": "2026-12-16T18:11:59+00:00"
+"rss_hasta": "2026-12-16T18:12:23+00:00"
 },
 "tehran-times": {
 "error": {},
