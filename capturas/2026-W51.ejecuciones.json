@@ -178,7 +178,7 @@
 "2026-12-16T03"
 ],
 "rss_desde": "2026-12-13T15:41:55+00:00",
-"rss_hasta": "2026-12-16T02:09:22+00:00"
+"rss_hasta": "2026-12-16T03:06:25+00:00"
 },
 "ara": {
 "error": {},
@@ -358,7 +358,7 @@
 "2026-12-16T03"
 ],
 "rss_desde": "2026-12-10T04:26:06+00:00",
-"rss_hasta": "2026-12-15T02:58:35+00:00"
+"rss_hasta": "2026-12-16T02:12:14+00:00"
 },
 "diari-de-girona": {
 "error": {},
@@ -859,7 +859,8 @@
 "2026-12-15T13": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-15T16": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-15T17": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-16T02": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-16T02": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-16T03": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-13T23",
@@ -1534,7 +1535,7 @@
 "2026-12-16T03"
 ],
 "rss_desde": "2026-12-12T13:04:38+00:00",
-"rss_hasta": "2026-12-16T00:37:55+00:00"
+"rss_hasta": "2026-12-16T03:00:00+00:00"
 },
 "rt": {
 "error": {},
@@ -1840,7 +1841,7 @@
 "2026-12-16T03"
 ],
 "rss_desde": "2026-12-08T07:30:53+00:00",
-"rss_hasta": "2026-12-16T02:31:06+00:00"
+"rss_hasta": "2026-12-16T02:59:30+00:00"
 },
 "verificat": {
 "error": {
