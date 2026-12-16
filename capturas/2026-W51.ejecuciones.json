@@ -124,7 +124,7 @@
 "2026-12-16T06"
 ],
 "rss_desde": "2026-12-13T11:38:31+00:00",
-"rss_hasta": "2026-12-16T06:18:21+00:00"
+"rss_hasta": "2026-12-16T06:35:31+00:00"
 },
 "al-jazeera": {
 "error": {},
@@ -439,7 +439,7 @@
 "2026-12-16T06"
 ],
 "rss_desde": "2026-12-13T17:28:22+00:00",
-"rss_hasta": "2026-12-16T06:24:42+00:00"
+"rss_hasta": "2026-12-16T06:45:57+00:00"
 },
 "dw": {
 "error": {},
@@ -880,7 +880,7 @@
 "2026-12-16T06"
 ],
 "rss_desde": "2026-12-11T09:41:49+00:00",
-"rss_hasta": "2026-12-16T04:00:46+00:00"
+"rss_hasta": "2026-12-16T05:49:00+00:00"
 },
 "el-punt-avui-girona": {
 "error": {
@@ -903,7 +903,8 @@
 "2026-12-15T17": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-16T02": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-16T03": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-16T05": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-16T05": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-16T06": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-13T23",
@@ -1549,7 +1550,7 @@
 "2026-12-16T06"
 ],
 "rss_desde": "2026-12-12T23:15:10+00:00",
-"rss_hasta": "2026-12-15T19:10:20+00:00"
+"rss_hasta": "2026-12-16T06:48:18+00:00"
 },
 "politico-europe": {
 "error": {},
