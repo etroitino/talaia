@@ -200,7 +200,7 @@
 "2026-12-17T20"
 ],
 "rss_desde": "2026-12-13T11:38:31+00:00",
-"rss_hasta": "2026-12-17T19:26:13+00:00"
+"rss_hasta": "2026-12-17T20:03:06+00:00"
 },
 "al-jazeera": {
 "error": {},
@@ -705,7 +705,7 @@
 "2026-12-17T20"
 ],
 "rss_desde": "2026-12-13T17:28:22+00:00",
-"rss_hasta": "2026-12-17T19:56:35+00:00"
+"rss_hasta": "2026-12-17T20:09:23+00:00"
 },
 "dw": {
 "error": {},
@@ -1109,7 +1109,7 @@
 "2026-12-17T20"
 ],
 "rss_desde": "2026-12-11T23:06:12+00:00",
-"rss_hasta": "2026-12-17T19:56:42+00:00"
+"rss_hasta": "2026-12-17T20:04:14+00:00"
 },
 "el-nacional": {
 "error": {},
@@ -1210,7 +1210,7 @@
 "2026-12-17T20"
 ],
 "rss_desde": "2026-12-12T19:56:45+00:00",
-"rss_hasta": "2026-12-17T19:38:54+00:00"
+"rss_hasta": "2026-12-17T20:07:18+00:00"
 },
 "el-pais": {
 "error": {},
@@ -1311,7 +1311,7 @@
 "2026-12-17T20"
 ],
 "rss_desde": "2026-11-23T09:28:42+00:00",
-"rss_hasta": "2026-12-17T19:17:39+00:00"
+"rss_hasta": "2026-12-17T20:10:34+00:00"
 },
 "el-periodico": {
 "error": {},
@@ -1452,7 +1452,8 @@
 "2026-12-17T15": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-17T17": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-17T18": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-17T19": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-17T19": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-17T20": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-13T23",
@@ -1652,7 +1653,7 @@
 "2026-12-17T20"
 ],
 "rss_desde": "2026-03-29T20:10:07+00:00",
-"rss_hasta": "2026-12-17T19:51:51+00:00"
+"rss_hasta": "2026-12-17T19:58:34+00:00"
 },
 "euronews": {
 "error": {
@@ -3106,7 +3107,7 @@
 "2026-12-17T20"
 ],
 "rss_desde": "2026-12-08T07:30:53+00:00",
-"rss_hasta": "2026-12-17T19:48:21+00:00"
+"rss_hasta": "2026-12-17T20:01:31+00:00"
 },
 "verificat": {
 "error": {
