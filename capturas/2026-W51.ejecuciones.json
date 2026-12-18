@@ -322,7 +322,7 @@
 "2026-12-18T03"
 ],
 "rss_desde": "2026-12-13T15:41:55+00:00",
-"rss_hasta": "2026-12-18T02:37:58+00:00"
+"rss_hasta": "2026-12-18T03:11:46+00:00"
 },
 "ara": {
 "error": {},
@@ -1554,7 +1554,8 @@
 "2026-12-17T20": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-17T21": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-17T23": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-18T01": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-18T01": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-18T03": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-13T23",
