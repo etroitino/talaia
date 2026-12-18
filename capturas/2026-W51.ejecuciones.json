@@ -316,7 +316,7 @@
 "2026-12-18T01"
 ],
 "rss_desde": "2026-12-13T15:41:55+00:00",
-"rss_hasta": "2026-12-18T01:01:40+00:00"
+"rss_hasta": "2026-12-18T01:20:38+00:00"
 },
 "ara": {
 "error": {},
@@ -1525,7 +1525,8 @@
 "2026-12-17T19": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-17T20": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-17T21": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-17T23": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-17T23": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-18T01": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-13T23",
@@ -1977,7 +1978,7 @@
 "2026-12-18T01"
 ],
 "rss_desde": "2026-12-12T23:34:20+00:00",
-"rss_hasta": "2026-12-17T23:29:32+00:00"
+"rss_hasta": "2026-12-18T01:28:41+00:00"
 },
 "global-times": {
 "error": {},
@@ -2831,7 +2832,7 @@
 "2026-12-18T01"
 ],
 "rss_desde": "2026-12-07T17:24:14+00:00",
-"rss_hasta": "2026-12-17T23:44:33+00:00"
+"rss_hasta": "2026-12-18T01:25:16+00:00"
 },
 "rtve": {
 "error": {},
