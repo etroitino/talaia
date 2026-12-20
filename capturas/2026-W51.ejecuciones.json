@@ -1153,7 +1153,7 @@
 "2026-12-20T12"
 ],
 "rss_desde": "2026-12-13T17:28:22+00:00",
-"rss_hasta": "2026-12-20T12:18:50+00:00"
+"rss_hasta": "2026-12-20T12:38:53+00:00"
 },
 "dw": {
 "error": {},
@@ -1813,7 +1813,7 @@
 "2026-12-20T12"
 ],
 "rss_desde": "2026-12-11T23:06:12+00:00",
-"rss_hasta": "2026-12-20T10:47:12+00:00"
+"rss_hasta": "2026-12-20T12:34:10+00:00"
 },
 "el-nacional": {
 "error": {},
@@ -1978,7 +1978,7 @@
 "2026-12-20T12"
 ],
 "rss_desde": "2026-12-12T19:56:45+00:00",
-"rss_hasta": "2026-12-20T12:22:00+00:00"
+"rss_hasta": "2026-12-20T12:33:34+00:00"
 },
 "el-pais": {
 "error": {},
@@ -2310,7 +2310,7 @@
 "2026-12-20T12"
 ],
 "rss_desde": "2026-12-11T09:41:49+00:00",
-"rss_hasta": "2026-12-20T10:52:47+00:00"
+"rss_hasta": "2026-12-20T11:40:27+00:00"
 },
 "el-punt-avui-girona": {
 "error": {
@@ -2360,7 +2360,8 @@
 "2026-12-18T11": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-18T12": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-18T14": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-19T20": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-19T20": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-20T12": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-13T23",
@@ -3385,7 +3386,7 @@
 "2026-12-20T12"
 ],
 "rss_desde": "2026-12-10T15:22:31+00:00",
-"rss_hasta": "2026-12-20T11:52:29+00:00"
+"rss_hasta": "2026-12-20T12:30:53+00:00"
 },
 "la-vanguardia": {
 "error": {
