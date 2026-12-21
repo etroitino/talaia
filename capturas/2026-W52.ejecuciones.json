@@ -24,7 +24,7 @@
 "2026-12-21T04"
 ],
 "rss_desde": "2026-12-20T12:32:11+00:00",
-"rss_hasta": "2026-12-21T04:08:17+00:00"
+"rss_hasta": "2026-12-21T04:42:14+00:00"
 },
 "al-jazeera": {
 "error": {},
@@ -37,7 +37,7 @@
 "2026-12-21T04"
 ],
 "rss_desde": "2026-12-20T15:16:10+00:00",
-"rss_hasta": "2026-12-21T03:41:30+00:00"
+"rss_hasta": "2026-12-21T04:34:18+00:00"
 },
 "ara": {
 "error": {},
@@ -188,7 +188,8 @@
 "2026-12-21T00": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-21T01": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-21T02": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-21T03": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-21T03": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-21T04": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-20T23",
@@ -229,7 +230,8 @@
 },
 "france-24": {
 "error": {
-"2026-12-21T00": "HTTP Error 403: Forbidden"
+"2026-12-21T00": "HTTP Error 403: Forbidden",
+"2026-12-21T04": "HTTP Error 403: Forbidden"
 },
 "ok": [
 "2026-12-20T23",
