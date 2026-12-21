@@ -128,7 +128,8 @@
 },
 "el-punt-avui-girona": {
 "error": {
-"2026-12-20T23": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-20T23": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-21T00": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-20T23",
@@ -156,7 +157,9 @@
 "rss_hasta": "2026-12-20T22:50:00+00:00"
 },
 "france-24": {
-"error": {},
+"error": {
+"2026-12-21T00": "HTTP Error 403: Forbidden"
+},
 "ok": [
 "2026-12-20T23",
 "2026-12-21T00"
