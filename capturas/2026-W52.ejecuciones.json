@@ -22,7 +22,7 @@
 "2026-12-21T03"
 ],
 "rss_desde": "2026-12-20T12:32:11+00:00",
-"rss_hasta": "2026-12-21T02:57:47+00:00"
+"rss_hasta": "2026-12-21T03:10:24+00:00"
 },
 "al-jazeera": {
 "error": {},
@@ -34,7 +34,7 @@
 "2026-12-21T03"
 ],
 "rss_desde": "2026-12-20T15:16:10+00:00",
-"rss_hasta": "2026-12-21T02:25:07+00:00"
+"rss_hasta": "2026-12-21T03:03:25+00:00"
 },
 "ara": {
 "error": {},
@@ -58,7 +58,7 @@
 "2026-12-21T03"
 ],
 "rss_desde": "2026-12-17T07:52:54+00:00",
-"rss_hasta": "2026-12-20T22:19:15+00:00"
+"rss_hasta": "2026-12-21T03:20:39+00:00"
 },
 "cgtn": {
 "error": {},
@@ -347,7 +347,7 @@
 "error": {
 "2026-12-21T01": "The read operation timed out",
 "2026-12-21T02": "The read operation timed out",
-"2026-12-21T03": "HTTP Error 503: Backend fetch failed"
+"2026-12-21T03": "The read operation timed out"
 },
 "ok": [
 "2026-12-20T23",
