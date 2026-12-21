@@ -5,7 +5,7 @@
  "period_start": "2026-12-14T00:00:00+01:00",
  "period_end_exclusive": "2026-12-21T00:00:00+01:00",
  "cutoff_at": "2026-12-20T23:00:00+00:00",
- "generated_at": "2026-12-21T10:00:30+00:00",
+ "generated_at": "2026-12-21T10:09:29+00:00",
  "status": "cerrado",
  "analysis_status": "parcial",
  "analysis_note": "análisis interrumpido: cuota de Groq agotada (HTTP 429)",
@@ -36,7 +36,7 @@
  },
  "model_id": "openai/gpt-oss-120b",
  "prompt_version": "2026-10-25.1",
- "input_hash": "sha256:deb5b5dbe2bb2735abb57658095680aed801d1f3b0a901de43c0412cd6e20399",
+ "input_hash": "sha256:0ef3dced5f65a64000ff1afc1be1f09c1492f612fc61e13ded63dd0656514981",
  "synthetic": false,
  "sources": [
   {
@@ -379,8 +379,7 @@
    "articles_in_period": 1113,
    "articles_evaluated": 7,
    "access_counts": {
-    "inaccesible": 5,
-    "completo": 2
+    "inaccesible": 7
    },
    "capture_hours_ok": 168,
    "errors": [],
@@ -414,7 +413,8 @@
    "articles_in_period": 825,
    "articles_evaluated": 4,
    "access_counts": {
-    "parcial": 4
+    "inaccesible": 1,
+    "parcial": 3
    },
    "capture_hours_ok": 168,
    "errors": [],
@@ -553,8 +553,8 @@
    "articles_in_period": 206,
    "articles_evaluated": 7,
    "access_counts": {
-    "parcial": 5,
-    "inaccesible": 2
+    "parcial": 6,
+    "completo": 1
    },
    "capture_hours_ok": 168,
    "errors": [
@@ -710,7 +710,7 @@
    "articles_in_period": 249,
    "articles_evaluated": 1,
    "access_counts": {
-    "parcial": 1
+    "inaccesible": 1
    },
    "capture_hours_ok": 168,
    "errors": [],
@@ -745,8 +745,8 @@
    "articles_in_period": 205,
    "articles_evaluated": 8,
    "access_counts": {
-    "inaccesible": 4,
-    "completo": 4
+    "completo": 7,
+    "inaccesible": 1
    },
    "capture_hours_ok": 168,
    "errors": [
@@ -771,11 +771,10 @@
    "summary_claims": [
     {
      "id": "ev-f8196fc579-c1",
-     "text": "Todos los medios informan que el Congreso de Estados Unidos anuló el veto presidencial de Donald Trump respecto a la ley que exige la publicación de documentos sobre Jeffrey Epstein.",
+     "text": "Todos los medios informan que el Congreso de EE.UU. anuló el veto presidencial de Donald Trump al proyecto de ley sobre los archivos de Jeffrey Epstein.",
      "evidence_ids": [
       "e-72c9fc966a78-1",
-      "e-8be05e460658-1",
-      "e-c8802c39b061-1"
+      "e-8be05e460658-1"
      ]
     }
    ],
@@ -821,7 +820,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/trump-fa-un-gest-mes-per-evitar-que-se-sapiguen-mes-detalls-sobre-el-pederasta-jeffrey-epstein/noticia/3445785/",
      "title": "Republicans contra Trump pel cas Epstein: el Congrés avala que es publiquin més arxius",
      "published_at": "2026-12-17T13:18:44+00:00",
-     "retrieved_at": "2026-12-21T10:03:14+00:00",
+     "retrieved_at": "2026-12-21T10:12:03+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -839,14 +838,14 @@
      "final_url": "https://www.abc.es/internacional/trump-pierde-control-partido-republicano-opacidad-sobre-20261218205013-nt.html",
      "title": "De Epstein a Nvidia, Trump empieza a perder el control de los republicanos",
      "published_at": "2026-12-18T19:53:21+00:00",
-     "retrieved_at": "2026-12-21T10:03:16+00:00",
-     "genre": "noticia",
-     "genre_basis": "declarado: NewsArticle",
-     "access_status": "parcial",
-     "access_reason": "el medio declara contenido de pago: solo la parte visible",
-     "text_hash": "sha256:22422bdcc38bdcec0ba79994e5af310818e221e9aeff298be284c39697ebdfc9",
-     "text_chars": 6512,
-     "extraction_scope": "cuerpo_parcial",
+     "retrieved_at": "2026-12-21T10:12:06+00:00",
+     "genre": "no_verificado",
+     "genre_basis": null,
+     "access_status": "inaccesible",
+     "access_reason": "HTTP 403 (control de acceso; no se intenta sortear)",
+     "text_hash": null,
+     "text_chars": 0,
+     "extraction_scope": "ninguno",
      "language": "es",
      "analyzed": false
     },
@@ -857,7 +856,7 @@
      "final_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
      "title": "Republicans defy Trump and override veto to release Epstein files",
      "published_at": "2026-12-18T01:01:40+00:00",
-     "retrieved_at": "2026-12-21T10:03:18+00:00",
+     "retrieved_at": "2026-12-21T10:12:09+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -875,7 +874,7 @@
      "final_url": "https://www.ara.cat/internacional/estats-units/trump-us-veto-impedir-publicacio-nous-arxius-d-epstein_1_5946050.html",
      "title": "El Congrés anul·la el veto de Trump a la publicació de nous papers d’Epstein",
      "published_at": "2026-12-17T06:19:38+00:00",
-     "retrieved_at": "2026-12-21T10:03:21+00:00",
+     "retrieved_at": "2026-12-21T10:12:11+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -893,7 +892,7 @@
      "final_url": "https://newsus.cgtn.com/news/2026-12-18/Democrats-slam-Trump-over-Epstein-bill-veto-1SXvYDeiDuM/p.html",
      "title": "Democrats slam Trump over Epstein bill veto",
      "published_at": "2026-12-17T17:36:45+00:00",
-     "retrieved_at": "2026-12-21T10:03:23+00:00",
+     "retrieved_at": "2026-12-21T10:12:14+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "parcial",
@@ -911,7 +910,7 @@
      "final_url": "https://www.diaridegirona.cat/espanya-internacional/2026/12/18/congres-revoca-veto-trump-desclassificacio-137622886.html",
      "title": "El Congrés revoca el veto de Trump a la desclassificació de més arxius d’Epstein",
      "published_at": "2026-12-18T05:01:58+00:00",
-     "retrieved_at": "2026-12-21T10:03:25+00:00",
+     "retrieved_at": "2026-12-21T10:12:16+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "solo_titular",
@@ -926,19 +925,19 @@
      "id": "c5ecd4daa452",
      "source_id": "dw",
      "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-xml-mrss",
-     "final_url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-xml-mrss",
+     "final_url": "https://www.dw.com/en/us-congress-overrides-trumps-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-xml-mrss",
      "title": "US Congress overrides Trump's veto of Epstein files bill",
      "published_at": "2026-12-17T16:43:00+00:00",
-     "retrieved_at": "2026-12-21T10:03:26+00:00",
-     "genre": "no_verificado",
-     "genre_basis": null,
-     "access_status": "inaccesible",
-     "access_reason": "no se pudo descargar (TimeoutError)",
-     "text_hash": null,
-     "text_chars": 0,
-     "extraction_scope": "ninguno",
+     "retrieved_at": "2026-12-21T10:12:17+00:00",
+     "genre": "noticia",
+     "genre_basis": "declarado: NewsArticle",
+     "access_status": "completo",
+     "access_reason": "articleBody",
+     "text_hash": "sha256:c4b27912c6e3d2aa1fdbf0f7c01a96e57fbb58292b688f9e0ffc3f541ebf1358",
+     "text_chars": 5081,
+     "extraction_scope": "cuerpo_completo",
      "language": "en",
-     "analyzed": false
+     "analyzed": true
     },
     {
      "id": "9b9b5cd8446a",
@@ -947,7 +946,7 @@
      "final_url": "https://www.elmundo.es/internacional/2026/12/17/6b2428b1e85ece18258b45ad.html",
      "title": "El veto de Trump al caso Epstein abre una brecha insoslayable entre los republicanos",
      "published_at": "2026-12-17T18:42:46+00:00",
-     "retrieved_at": "2026-12-21T10:04:00+00:00",
+     "retrieved_at": "2026-12-21T10:12:20+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
      "access_status": "completo",
@@ -965,7 +964,7 @@
      "final_url": "https://www.elnacional.cat/ca/internacional/trump-perd-control-seu-partit-republicans-es-rebellen-casos-epstein-nvidia_1742739_102.html",
      "title": "Trump perd el control del seu partit: els republicans es rebel·len pels casos Epstein i Nvidia",
      "published_at": "2026-12-19T10:00:30+00:00",
-     "retrieved_at": "2026-12-21T10:04:02+00:00",
+     "retrieved_at": "2026-12-21T10:12:22+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -983,7 +982,7 @@
      "final_url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html",
      "title": "Los republicanos se rebelan contra Trump por la gestión sobre el ‘caso Epstein’ y el escándalo de Nvidia",
      "published_at": "2026-12-19T04:30:00+00:00",
-     "retrieved_at": "2026-12-21T10:04:04+00:00",
+     "retrieved_at": "2026-12-21T10:12:24+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -1001,7 +1000,7 @@
      "final_url": "https://www.eldiario.es/internacional/rebelion-congreso-archivos-epstein-caso-nvidia-evidencian-perdida-control-trump-republicanos_1_13747328.html",
      "title": "La rebelión en el Congreso por los archivos de Epstein y el caso Nvidia evidencian la pérdida de control de Trump sobre los republicanos",
      "published_at": "2026-12-18T20:42:09+00:00",
-     "retrieved_at": "2026-12-21T10:04:06+00:00",
+     "retrieved_at": "2026-12-21T10:12:26+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1019,7 +1018,7 @@
      "final_url": "https://es.euronews.com/2026/12/18/el-congreso-de-eeuu-revoca-por-abrumadora-mayoria-el-veto-de-trump-sobre-los-archivos-de-e",
      "title": "El Congreso de EE.UU. revoca por abrumadora mayoría el veto de Trump sobre los archivos de Epstein",
      "published_at": "2026-12-18T06:49:24+00:00",
-     "retrieved_at": "2026-12-21T10:04:10+00:00",
+     "retrieved_at": "2026-12-21T10:12:30+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1037,7 +1036,7 @@
      "final_url": "https://www.france24.com/es/video/20261218-qu%C3%A9-expone-el-respaldo-de-republicano-a-la-anulaci%C3%B3n-del-veto-de-trump-a-ley-sobre-el-caso-epstein",
      "title": "¿Qué expone el respaldo de republicano a la anulación del veto de Trump a ley sobre el caso Epstein?",
      "published_at": "2026-12-18T01:37:52+00:00",
-     "retrieved_at": "2026-12-21T10:04:12+00:00",
+     "retrieved_at": "2026-12-21T10:12:32+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -1055,7 +1054,7 @@
      "final_url": "https://www.lavanguardia.com/internacional/20261217/11710669/trump-veta-sobre-bocina-ley-epstein-obligaba-publicar-archivos-censurados.html",
      "title": "El Congreso de EE.UU. anula el veto de Trump a la ley que obliga a publicar los archivos del caso Epstein",
      "published_at": "2026-12-17T07:02:28+00:00",
-     "retrieved_at": "2026-12-21T10:04:15+00:00",
+     "retrieved_at": "2026-12-21T10:12:34+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1073,7 +1072,7 @@
      "final_url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
      "published_at": "2026-12-17T12:13:24+00:00",
-     "retrieved_at": "2026-12-21T10:04:17+00:00",
+     "retrieved_at": "2026-12-21T10:12:36+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1091,7 +1090,7 @@
      "final_url": "https://rt-english.com/news/650298-trump-epstein-files-veto/",
      "title": "Congress overrides Trump’s veto of Epstein files bill",
      "published_at": "2026-12-17T23:44:33+00:00",
-     "retrieved_at": "2026-12-21T10:04:19+00:00",
+     "retrieved_at": "2026-12-21T10:12:39+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1109,7 +1108,7 @@
      "final_url": "https://tass.com/world/2237421",
      "title": "US Congress overrode Trump’s veto on Epstein files bill",
      "published_at": "2026-12-17T20:43:57+00:00",
-     "retrieved_at": "2026-12-21T10:04:23+00:00",
+     "retrieved_at": "2026-12-21T10:12:42+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1127,7 +1126,7 @@
      "final_url": "https://www.tehrantimes.com/news/533252/Congress-defies-Trump-overrides-veto-of-Epstein-files-disclosure",
      "title": "Congress defies Trump, overrides veto of Epstein files disclosure bill",
      "published_at": "2026-12-17T21:33:44+00:00",
-     "retrieved_at": "2026-12-21T10:04:26+00:00",
+     "retrieved_at": "2026-12-21T10:12:46+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1145,7 +1144,7 @@
      "final_url": "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii",
      "title": "‘Embarrassingly dumb’: Republicans rebuke Trump veto of Epstein files bill",
      "published_at": "2026-12-18T21:35:59+00:00",
-     "retrieved_at": "2026-12-21T10:04:29+00:00",
+     "retrieved_at": "2026-12-21T10:12:50+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1385,6 +1384,16 @@
      ]
     },
     {
+     "source_id": "dw",
+     "article_ids": [
+      "c5ecd4daa452"
+     ],
+     "framing_claims": [],
+     "language_claims": [],
+     "actor_claims": [],
+     "cited_source_claims": []
+    },
+    {
      "source_id": "euronews",
      "article_ids": [
       "c8802c39b061"
@@ -1558,36 +1567,28 @@
     "cgtn": "parcial",
     "haaretz": "sin_coincidencias",
     "npr": "encontrada",
-    "dw": "parcial"
+    "dw": "encontrada"
    }
   },
   {
    "id": "ev-8d38767e34",
-   "title": "Intercambio masivo de prisioneros entre Rusia y Ucrania",
+   "title": "Intercambio de prisioneros entre Rusia y Ucrania en diciembre de 2026",
    "title_is_headline": false,
    "summary_claims": [
     {
      "id": "ev-8d38767e34-c1",
-     "text": "Los medios coinciden en describir el intercambio como el mayor desde el inicio de la invasión rusa en 2022.",
+     "text": "Rusia y Ucrania realizaron un intercambio de prisioneros en Bielorrusia, catalogado como el mayor desde el inicio de la invasión a gran escala.",
      "evidence_ids": [
-      "e-4d676b64588b-1",
-      "e-c00742424379-1",
-      "e-3422c0fbcd76-1"
-     ]
-    },
-    {
-     "id": "ev-8d38767e34-c2",
-     "text": "Se reporta que más de 3.400 prisioneros fueron liberados en el intercambio.",
-     "evidence_ids": [
-      "e-4d676b64588b-1",
+      "e-3422c0fbcd76-1",
       "e-c00742424379-1"
      ]
     },
     {
-     "id": "ev-8d38767e34-c3",
-     "text": "El intercambio se realizó bajo la mediación del Gobierno bielorruso.",
+     "id": "ev-8d38767e34-c2",
+     "text": "El proceso se desarrolló en dos jornadas, con 500 prisioneros intercambiados por cada parte el primer día y la mediación de Estados Unidos y los Emiratos Árabes Unidos.",
      "evidence_ids": [
-      "e-4d676b64588b-2"
+      "e-6a011edc594e-1",
+      "e-6a011edc594e-2"
      ]
     }
    ],
@@ -1627,7 +1628,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/3400-soldats-tornen-a-casa-russia-i-ucraina-fan-lintercanvi-de-presoners-mes-gran-de-la-guerra/noticia/3445592/",
      "title": "3.400 soldats tornen a casa: Rússia i Ucraïna fan l'intercanvi de presoners més gran de la guerra",
      "published_at": "2026-12-16T19:36:52+00:00",
-     "retrieved_at": "2026-12-21T10:04:32+00:00",
+     "retrieved_at": "2026-12-21T10:12:52+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1645,7 +1646,7 @@
      "final_url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
      "title": "Russia and Ukraine conduct largest prisoner swap of war",
      "published_at": "2026-12-15T16:18:17+00:00",
-     "retrieved_at": "2026-12-21T10:04:32+00:00",
+     "retrieved_at": "2026-12-21T10:12:53+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1663,7 +1664,7 @@
      "final_url": "https://www.ara.cat/internacional/europa/russia-ucraina-l-intercanvi-presoners-mes-gran-tota-guerra_1_5944070.html",
      "title": "Rússia i Ucraïna fan l’intercanvi de presoners més gran de tota la guerra",
      "published_at": "2026-12-15T16:11:51+00:00",
-     "retrieved_at": "2026-12-21T10:04:33+00:00",
+     "retrieved_at": "2026-12-21T10:12:53+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -1681,7 +1682,7 @@
      "final_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
      "published_at": "2026-12-16T11:36:02+00:00",
-     "retrieved_at": "2026-12-21T10:04:33+00:00",
+     "retrieved_at": "2026-12-21T10:12:54+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -1696,19 +1697,19 @@
      "id": "6a011edc594e",
      "source_id": "dw",
      "url": "https://www.dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-xml-mrss",
-     "final_url": "https://www.dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-xml-mrss",
+     "final_url": "https://www.dw.com/en/ukraine-trump-questions-zelenskyys-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Russia and Ukraine set for largest prisoner exchange",
      "published_at": "2026-12-15T09:32:00+00:00",
-     "retrieved_at": "2026-12-21T10:04:36+00:00",
-     "genre": "no_verificado",
-     "genre_basis": null,
-     "access_status": "inaccesible",
-     "access_reason": "no se pudo descargar (TimeoutError)",
-     "text_hash": null,
-     "text_chars": 0,
-     "extraction_scope": "ninguno",
+     "retrieved_at": "2026-12-21T10:12:56+00:00",
+     "genre": "noticia",
+     "genre_basis": "declarado: NewsArticle",
+     "access_status": "completo",
+     "access_reason": "párrafos visibles",
+     "text_hash": "sha256:b989a546dbe86ceb461309d4c4ef45e16c8af4633f2edbc71691c6e4a24a4668",
+     "text_chars": 15600,
+     "extraction_scope": "recortado",
      "language": "en",
-     "analyzed": false
+     "analyzed": true
     },
     {
      "id": "8d2dab33f3df",
@@ -1717,7 +1718,7 @@
      "final_url": "https://www.elnacional.cat/ca/internacional/moscou-kiiv-pacten-alliberament-mes-gran-presoners-inici-guerra_1741044_102.html",
      "title": "Moscou i Kíiv pacten l'alliberament més gran de presoners des de l'inici de la guerra",
      "published_at": "2026-12-16T08:47:56+00:00",
-     "retrieved_at": "2026-12-21T10:05:18+00:00",
+     "retrieved_at": "2026-12-21T10:12:58+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1726,7 +1727,7 @@
      "text_chars": 3426,
      "extraction_scope": "cuerpo_completo",
      "language": "ca",
-     "analyzed": false
+     "analyzed": true
     },
     {
      "id": "4d676b64588b",
@@ -1735,16 +1736,16 @@
      "final_url": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html",
      "title": "Ucrania y Rusia llevan a cabo el mayor intercambio de prisioneros de la guerra: 3.400 soldados",
      "published_at": "2026-12-15T11:04:20+00:00",
-     "retrieved_at": "2026-12-21T10:05:18+00:00",
-     "genre": "noticia",
-     "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
-     "access_status": "completo",
-     "access_reason": "articleBody",
-     "text_hash": "sha256:748182d6f0a7303dd6e13f51f517f82d690e9eca70b539f88855270970efb444",
-     "text_chars": 3203,
-     "extraction_scope": "cuerpo_completo",
+     "retrieved_at": "2026-12-21T10:12:58+00:00",
+     "genre": "no_verificado",
+     "genre_basis": null,
+     "access_status": "inaccesible",
+     "access_reason": "HTTP 403 (control de acceso; no se intenta sortear)",
+     "text_hash": null,
+     "text_chars": 0,
+     "extraction_scope": "ninguno",
      "language": "es",
-     "analyzed": true
+     "analyzed": false
     },
     {
      "id": "bd19d41114c9",
@@ -1753,7 +1754,7 @@
      "final_url": "https://es.euronews.com/video/2026/12/16/rusia-y-ucrania-avanzan-en-canje-de-3404-prisioneros-de-guerra",
      "title": "Rusia y Ucrania avanzan en el canje de 3.404 prisioneros de guerra",
      "published_at": "2026-12-16T11:19:57+00:00",
-     "retrieved_at": "2026-12-21T10:05:21+00:00",
+     "retrieved_at": "2026-12-21T10:12:58+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "completo",
@@ -1771,7 +1772,7 @@
      "final_url": "https://www.france24.com/es/video/20261216-rusia-y-ucrania-realizan-el-mayor-intercambio-de-prisioneros-desde-2022",
      "title": "Rusia y Ucrania realizan el mayor intercambio de prisioneros desde 2022",
      "published_at": "2026-12-16T20:49:33+00:00",
-     "retrieved_at": "2026-12-21T10:05:21+00:00",
+     "retrieved_at": "2026-12-21T10:12:58+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -1789,7 +1790,7 @@
      "final_url": "https://www.lavanguardia.com/internacional/20261216/11709828/rusia-y-ucrania-completan-su-mayor-canje-de-prisioneros-de-guerra-con-witkoff-y-kushner-como-testigos.html",
      "title": "Rusia y Ucrania siguen su mayor canje de prisioneros, con Witkoff y Kushner como testigos",
      "published_at": "2026-12-16T09:34:49+00:00",
-     "retrieved_at": "2026-12-21T10:05:21+00:00",
+     "retrieved_at": "2026-12-21T10:12:58+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1807,7 +1808,7 @@
      "final_url": "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire",
      "title": "Ukraine and Russia swap prisoners ahead of ceasefire",
      "published_at": "2026-12-16T09:14:12+00:00",
-     "retrieved_at": "2026-12-21T10:05:21+00:00",
+     "retrieved_at": "2026-12-21T10:12:58+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -1825,7 +1826,7 @@
      "final_url": "https://www.politico.eu/article/ukraine-russia-swap-thousands-of-prisoners-as-steve-kushner-jared-witkoff-look-on/",
      "title": "Ukraine and Russia swap more than 1,000 prisoners as Kushner and Witkoff look on",
      "published_at": "2026-12-16T13:51:41+00:00",
-     "retrieved_at": "2026-12-21T10:05:21+00:00",
+     "retrieved_at": "2026-12-21T10:12:59+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1843,7 +1844,7 @@
      "final_url": "https://tass.com/world/2235831",
      "title": "Witkoff, Kushner plan to attend Russia-Ukraine prisoner swap in Belarus",
      "published_at": "2026-12-15T21:21:01+00:00",
-     "retrieved_at": "2026-12-21T10:05:24+00:00",
+     "retrieved_at": "2026-12-21T10:13:01+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1861,7 +1862,7 @@
      "final_url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
      "title": "Russia and Ukraine to exchange more than 3,400 prisoners over two days",
      "published_at": "2026-12-15T13:29:53+00:00",
-     "retrieved_at": "2026-12-21T10:05:25+00:00",
+     "retrieved_at": "2026-12-21T10:13:03+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1875,42 +1876,29 @@
    ],
    "evidence": [
     {
-     "id": "e-4d676b64588b-1",
-     "article_id": "4d676b64588b",
-     "exact_quote": "Más de 3.400 prisioneros: el mayor canje desde que comenzó la guerra en febrero de 2022",
-     "language": "es",
+     "id": "e-8d2dab33f3df-1",
+     "article_id": "8d2dab33f3df",
+     "exact_quote": "El primer intercanvi permet el retorn de 1.000 militars i s'emmarca en els contactes diplomàtics impulsats per Washington",
+     "language": "ca",
      "translation_es": null,
      "speaker": {
       "type": "periodista",
       "name": null
      },
-     "text_hash": "sha256:748182d6f0a7303dd6e13f51f517f82d690e9eca70b539f88855270970efb444",
+     "text_hash": "sha256:b9605a63653deec75dc39c18d4f74fc07e7bd32d5f7faafe12aeb88510646e42",
      "extraction_scope": "cuerpo_completo"
     },
     {
-     "id": "e-4d676b64588b-2",
-     "article_id": "4d676b64588b",
-     "exact_quote": "Rusia y Ucrania han iniciado este martes un intercambio masivo de militares cautivos bajo la mediación del Gobierno bielorruso",
-     "language": "es",
+     "id": "e-8d2dab33f3df-4",
+     "article_id": "8d2dab33f3df",
+     "exact_quote": "el gest humanitari no ha anat acompanyat de progressos significatius",
+     "language": "ca",
      "translation_es": null,
      "speaker": {
       "type": "periodista",
       "name": null
      },
-     "text_hash": "sha256:748182d6f0a7303dd6e13f51f517f82d690e9eca70b539f88855270970efb444",
-     "extraction_scope": "cuerpo_completo"
-    },
-    {
-     "id": "e-4d676b64588b-4",
-     "article_id": "4d676b64588b",
-     "exact_quote": "Su presidente, Aleksandr Lukashenko, supervisa personalmente la operación, según la agencia de noticias estatal Belta",
-     "language": "es",
-     "translation_es": null,
-     "speaker": {
-      "type": "periodista",
-      "name": null
-     },
-     "text_hash": "sha256:748182d6f0a7303dd6e13f51f517f82d690e9eca70b539f88855270970efb444",
+     "text_hash": "sha256:b9605a63653deec75dc39c18d4f74fc07e7bd32d5f7faafe12aeb88510646e42",
      "extraction_scope": "cuerpo_completo"
     },
     {
@@ -1951,6 +1939,58 @@
      },
      "text_hash": "sha256:666e6f23ac83ae178065ffcad03c714e77c2d1f347de9e01d9eb6c28ecee546e",
      "extraction_scope": "cuerpo_completo"
+    },
+    {
+     "id": "e-6a011edc594e-1",
+     "article_id": "6a011edc594e",
+     "exact_quote": "Russia and Ukraine exchanged 500 prisoners of war each on the first day of a two-day swap in Belarus, Russia's Defense Ministry said.",
+     "language": "en",
+     "translation_es": null,
+     "speaker": {
+      "type": "fuente_citada",
+      "name": "Russia's Defense Ministry"
+     },
+     "text_hash": "sha256:b989a546dbe86ceb461309d4c4ef45e16c8af4633f2edbc71691c6e4a24a4668",
+     "extraction_scope": "recortado"
+    },
+    {
+     "id": "e-6a011edc594e-2",
+     "article_id": "6a011edc594e",
+     "exact_quote": "It said the United States and the United Arab Emirates helped mediate the exchange.",
+     "language": "en",
+     "translation_es": null,
+     "speaker": {
+      "type": "fuente_citada",
+      "name": "Russia's Defense Ministry"
+     },
+     "text_hash": "sha256:b989a546dbe86ceb461309d4c4ef45e16c8af4633f2edbc71691c6e4a24a4668",
+     "extraction_scope": "recortado"
+    },
+    {
+     "id": "e-6a011edc594e-3",
+     "article_id": "6a011edc594e",
+     "exact_quote": "Russian Human Rights Commissioner Yana Lantratova said the final tally would be announced on December 16, the second day of the swap, according to the Russian state news agency TASS.",
+     "language": "en",
+     "translation_es": null,
+     "speaker": {
+      "type": "fuente_citada",
+      "name": "Yana Lantratova"
+     },
+     "text_hash": "sha256:b989a546dbe86ceb461309d4c4ef45e16c8af4633f2edbc71691c6e4a24a4668",
+     "extraction_scope": "recortado"
+    },
+    {
+     "id": "e-6a011edc594e-4",
+     "article_id": "6a011edc594e",
+     "exact_quote": "US President Donald Trump said last week that he and Russian President Vladimir Putin had finalized arrangements for the return of 3,404 prisoners, 1,702 from each side.",
+     "language": "en",
+     "translation_es": null,
+     "speaker": {
+      "type": "fuente_citada",
+      "name": "Donald Trump"
+     },
+     "text_hash": "sha256:b989a546dbe86ceb461309d4c4ef45e16c8af4633f2edbc71691c6e4a24a4668",
+     "extraction_scope": "recortado"
     }
    ],
    "comparisons": [
@@ -1965,73 +2005,112 @@
      "cited_source_claims": []
     },
     {
-     "source_id": "el-pais",
+     "source_id": "dw",
      "article_ids": [
-      "4d676b64588b"
+      "6a011edc594e"
      ],
      "framing_claims": [
       {
-       "text": "El medio presenta el intercambio como el mayor canje de prisioneros desde 2022 y subraya la mediación del Gobierno bielorruso",
+       "text": "DW presenta el intercambio como el mayor desde 2022, resaltando la cifra de 500 prisioneros por parte de cada bando y la mediación de EE. UU. y los Emiratos Árabes Unidos, además de mencionar acuerdos previos anunciados por Trump y la expectativa de un recuento final el 16 de diciembre.",
        "evidence_ids": [
-        "e-4d676b64588b-1",
-        "e-4d676b64588b-2"
+        "e-6a011edc594e-1",
+        "e-6a011edc594e-2",
+        "e-6a011edc594e-3",
+        "e-6a011edc594e-4"
        ]
       }
      ],
-     "language_claims": [
-      {
-       "term": "mayor",
-       "descriptive_alternative": "el más grande",
-       "evidence_ids": [
-        "e-4d676b64588b-1"
-       ]
-      },
-      {
-       "term": "masivo",
-       "descriptive_alternative": "de gran escala",
-       "evidence_ids": [
-        "e-4d676b64588b-2"
-       ]
-      }
-     ],
+     "language_claims": [],
      "actor_claims": [
       {
-       "actor": "Rusia",
-       "role": "parte del intercambio de prisioneros",
+       "actor": "Russia",
+       "role": "uno de los dos países que intercambian prisioneros",
        "evidence_ids": [
-        "e-4d676b64588b-2"
+        "e-6a011edc594e-1"
        ]
       },
       {
-       "actor": "Ucrania",
-       "role": "parte del intercambio de prisioneros",
+       "actor": "Ukraine",
+       "role": "uno de los dos países que intercambian prisioneros",
        "evidence_ids": [
-        "e-4d676b64588b-2"
+        "e-6a011edc594e-1"
        ]
       },
       {
-       "actor": "Gobierno bielorruso",
+       "actor": "United States",
        "role": "mediador del intercambio",
        "evidence_ids": [
-        "e-4d676b64588b-2"
+        "e-6a011edc594e-2"
        ]
       },
       {
-       "actor": "Aleksandr Lukashenko",
-       "role": "supervisa personalmente la operación",
+       "actor": "United Arab Emirates",
+       "role": "mediador del intercambio",
        "evidence_ids": [
-        "e-4d676b64588b-4"
+        "e-6a011edc594e-2"
+       ]
+      },
+      {
+       "actor": "Yana Lantratova",
+       "role": "comisionada de Derechos Humanos que anuncia el recuento final",
+       "evidence_ids": [
+        "e-6a011edc594e-3"
+       ]
+      },
+      {
+       "actor": "Donald Trump",
+       "role": "presidente que anunció acuerdos previos de devolución de prisioneros",
+       "evidence_ids": [
+        "e-6a011edc594e-4"
        ]
       }
      ],
      "cited_source_claims": [
       {
-       "source": "agencia de noticias estatal Belta",
+       "source": "Russia's Defense Ministry",
        "evidence_ids": [
-        "e-4d676b64588b-4"
+        "e-6a011edc594e-1",
+        "e-6a011edc594e-2"
+       ]
+      },
+      {
+       "source": "Yana Lantratova",
+       "evidence_ids": [
+        "e-6a011edc594e-3"
+       ]
+      },
+      {
+       "source": "Donald Trump",
+       "evidence_ids": [
+        "e-6a011edc594e-4"
        ]
       }
      ]
+    },
+    {
+     "source_id": "el-nacional",
+     "article_ids": [
+      "8d2dab33f3df"
+     ],
+     "framing_claims": [
+      {
+       "text": "Presenta el intercambio como el mayor desde 2022 y como resultado de contactos diplomáticos trilaterales impulsados por Washington",
+       "evidence_ids": [
+        "e-8d2dab33f3df-1"
+       ]
+      }
+     ],
+     "language_claims": [
+      {
+       "term": "gest humanitari",
+       "descriptive_alternative": "acción humanitaria",
+       "evidence_ids": [
+        "e-8d2dab33f3df-4"
+       ]
+      }
+     ],
+     "actor_claims": [],
+     "cited_source_claims": []
     },
     {
      "source_id": "euronews",
@@ -2110,10 +2189,9 @@
    "highlight_claims": [
     {
      "id": "ev-8d38767e34-l1",
-     "text": "Politico informa que el intercambio involucró más de 1.000 prisioneros, mientras que El País y The Guardian indican más de 3.400.",
+     "text": "El Nacional califica el intercambio como un \"gest humanitari\" que no ha venido acompañado de progresos significativos, mientras que otros medios lo describen como el mayor intercambio de prisioneros desde la invasión.",
      "evidence_ids": [
-      "e-3422c0fbcd76-1",
-      "e-4d676b64588b-1",
+      "e-8d2dab33f3df-4",
       "e-c00742424379-1"
      ]
     }
@@ -2127,7 +2205,7 @@
     "ara": "parcial",
     "el-periodico": "sin_coincidencias",
     "el-nacional": "encontrada",
-    "el-pais": "encontrada",
+    "el-pais": "parcial",
     "el-mundo": "sin_coincidencias",
     "abc": "sin_coincidencias",
     "eldiario-es": "sin_coincidencias",
@@ -2146,7 +2224,7 @@
     "cgtn": "sin_coincidencias",
     "haaretz": "sin_coincidencias",
     "npr": "parcial",
-    "dw": "parcial"
+    "dw": "encontrada"
    }
   },
   {
@@ -2191,7 +2269,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/almenys-61-morts-en-un-terratremol-de-magnitud-5-8-al-nord-oest-de-la-xina/noticia/3445109/",
      "title": "Almenys 62 morts en un terratrèmol de magnitud 5,8 al nord-oest de la Xina",
      "published_at": "2026-12-14T06:39:05+00:00",
-     "retrieved_at": "2026-12-21T10:05:25+00:00",
+     "retrieved_at": "2026-12-21T10:13:03+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2209,13 +2287,13 @@
      "final_url": "https://www.abc.es/internacional/terremoto-deja-fallecidos-decenas-atrapados-china-20261214054139-nt.html",
      "title": "Al menos 61 muertos y más de un centenar de heridos tras un terremoto en el noroeste de China",
      "published_at": "2026-12-14T04:41:39+00:00",
-     "retrieved_at": "2026-12-21T10:05:25+00:00",
+     "retrieved_at": "2026-12-21T10:13:04+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
      "access_reason": "el medio declara contenido de pago: solo la parte visible",
-     "text_hash": "sha256:eff149c200613cae7a6a4474fcf90f0e04c4119f4aa5ff282220bf8dea2c57c1",
-     "text_chars": 3085,
+     "text_hash": "sha256:464b575cac7d8d3905daf30e93deb01e4c7b36baa76989150dcdd99d619283bd",
+     "text_chars": 3166,
      "extraction_scope": "cuerpo_parcial",
      "language": "es",
      "analyzed": false
@@ -2227,7 +2305,7 @@
      "final_url": "https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold?traffic_source=rss",
      "title": "Photos: Deadly quake in China leaves thousands homeless in freezing cold",
      "published_at": "2026-12-15T09:46:33+00:00",
-     "retrieved_at": "2026-12-21T10:05:26+00:00",
+     "retrieved_at": "2026-12-21T10:13:04+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -2245,7 +2323,7 @@
      "final_url": "https://www.ara.cat/internacional/xina/almenys-61-morts-121-ferits-terratremol-nord-est-xina_1_5942555.html",
      "title": "Almenys 62 morts i 129 ferits en un terratrèmol al nord-oest de la Xina",
      "published_at": "2026-12-14T06:26:15+00:00",
-     "retrieved_at": "2026-12-21T10:05:26+00:00",
+     "retrieved_at": "2026-12-21T10:13:04+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2263,7 +2341,7 @@
      "final_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
      "published_at": "2026-12-14T02:00:49+00:00",
-     "retrieved_at": "2026-12-21T10:05:27+00:00",
+     "retrieved_at": "2026-12-21T10:13:05+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -2281,7 +2359,7 @@
      "final_url": "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Deadly earthquake jolts northwest China",
      "published_at": "2026-12-14T06:01:00+00:00",
-     "retrieved_at": "2026-12-21T10:05:27+00:00",
+     "retrieved_at": "2026-12-21T10:13:05+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2299,7 +2377,7 @@
      "final_url": "https://www.elmundo.es/internacional/2026/12/14/6b1f40d5fc6c83f3458b459b.html",
      "title": "Al menos 61 muertos tras un fuerte terremoto en una de las regiones más pobres del noroeste de China",
      "published_at": "2026-12-14T01:38:48+00:00",
-     "retrieved_at": "2026-12-21T10:05:27+00:00",
+     "retrieved_at": "2026-12-21T10:13:06+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
      "access_status": "completo",
@@ -2317,7 +2395,7 @@
      "final_url": "https://www.elnacional.cat/ca/internacional/terratremol-magnitud-58-nord-oest-xina-causa-almenys-61-morts_1739676_102.html",
      "title": "Un terratrèmol de magnitud 5,8 al nord-oest de la Xina causa almenys 61 morts",
      "published_at": "2026-12-14T06:33:46+00:00",
-     "retrieved_at": "2026-12-21T10:05:28+00:00",
+     "retrieved_at": "2026-12-21T10:13:06+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2335,7 +2413,7 @@
      "final_url": "https://elpais.com/internacional/2026-12-14/un-terremoto-golpea-china-y-deja-decenas-de-muertos.html",
      "title": "Un terremoto golpea China y deja al menos 62 muertos",
      "published_at": "2026-12-14T06:00:00+00:00",
-     "retrieved_at": "2026-12-21T10:05:28+00:00",
+     "retrieved_at": "2026-12-21T10:13:06+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -2353,7 +2431,7 @@
      "final_url": "https://www.eldiario.es/internacional/61-muertos-terremoto-magnitud-5-8-noroeste-china_1_13733854.html",
      "title": "Al menos 62 muertos por un terremoto de magnitud 5,8 en el noroeste de China",
      "published_at": "2026-12-14T06:44:11+00:00",
-     "retrieved_at": "2026-12-21T10:05:28+00:00",
+     "retrieved_at": "2026-12-21T10:13:06+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2371,7 +2449,7 @@
      "final_url": "https://es.euronews.com/video/2026/12/15/china-los-supervivientes-del-terremoto-luchan-por-mantenerse-calientes-en-refugios-de-emer",
      "title": "China: los supervivientes del terremoto luchan contra el frío en refugios provisionales",
      "published_at": "2026-12-15T10:26:51+00:00",
-     "retrieved_at": "2026-12-21T10:05:29+00:00",
+     "retrieved_at": "2026-12-21T10:13:07+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -2389,7 +2467,7 @@
      "final_url": "https://www.lavanguardia.com/internacional/20261214/11707752/terremoto-noroeste-glacial-china-deja-61-muertos.html",
      "title": "Un terremoto en el noroeste glacial de China deja al menos 62 muertos",
      "published_at": "2026-12-14T05:50:53+00:00",
-     "retrieved_at": "2026-12-21T10:05:29+00:00",
+     "retrieved_at": "2026-12-21T10:13:08+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2407,7 +2485,7 @@
      "final_url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
      "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
      "published_at": "2026-12-14T06:46:24+00:00",
-     "retrieved_at": "2026-12-21T10:05:29+00:00",
+     "retrieved_at": "2026-12-21T10:13:08+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2425,7 +2503,7 @@
      "final_url": "https://www.tehrantimes.com/news/533161/Over-60-killed-by-earthquake-in-northwest-China",
      "title": "Over 60 killed by earthquake in northwest China",
      "published_at": "2026-12-14T12:57:57+00:00",
-     "retrieved_at": "2026-12-21T10:05:29+00:00",
+     "retrieved_at": "2026-12-21T10:13:08+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -2443,7 +2521,7 @@
      "final_url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
      "published_at": "2026-12-14T04:56:11+00:00",
-     "retrieved_at": "2026-12-21T10:05:30+00:00",
+     "retrieved_at": "2026-12-21T10:13:10+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2531,7 +2609,7 @@
      "final_url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
      "published_at": "2026-12-18T23:54:45+00:00",
-     "retrieved_at": "2026-12-21T10:05:30+00:00",
+     "retrieved_at": "2026-12-21T10:13:10+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2549,7 +2627,7 @@
      "final_url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
      "published_at": "2026-12-18T07:05:36+00:00",
-     "retrieved_at": "2026-12-21T10:05:31+00:00",
+     "retrieved_at": "2026-12-21T10:13:10+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -2567,7 +2645,7 @@
      "final_url": "https://news.cgtn.com/news/2026-12-17/news-1SWUZKvPQHK/p.html",
      "title": "Philippine Senate votes to oust Vice President Sara Duterte",
      "published_at": "2026-12-17T08:58:24+00:00",
-     "retrieved_at": "2026-12-21T10:05:31+00:00",
+     "retrieved_at": "2026-12-21T10:13:11+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "parcial",
@@ -2585,7 +2663,7 @@
      "final_url": "https://www.dw.com/en/what-sara-dutertes-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-xml-mrss",
      "title": "What Sara Duterte's ouster means for Philippine politics",
      "published_at": "2026-12-18T13:35:00+00:00",
-     "retrieved_at": "2026-12-21T10:05:34+00:00",
+     "retrieved_at": "2026-12-21T10:13:13+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2603,7 +2681,7 @@
      "final_url": "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html",
      "title": "El Senado de Filipinas destituye a Sara Duterte como vicepresidenta y no se podrá presentar a las elecciones de 2028",
      "published_at": "2026-12-17T12:28:10+00:00",
-     "retrieved_at": "2026-12-21T10:06:03+00:00",
+     "retrieved_at": "2026-12-21T10:13:14+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -2621,7 +2699,7 @@
      "final_url": "https://www.france24.com/es/video/20261218-la-exvicepresidenta-duterte-acepta-su-inhabilitaci%C3%B3n-para-ocupar-cargos-p%C3%BAblicos-en-filipinas",
      "title": "La exvicepresidenta Duterte acepta su inhabilitación para ocupar cargos públicos en Filipinas",
      "published_at": "2026-12-18T15:49:46+00:00",
-     "retrieved_at": "2026-12-21T10:06:03+00:00",
+     "retrieved_at": "2026-12-21T10:13:14+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -2639,7 +2717,7 @@
      "final_url": "https://www.lavanguardia.com/politica/20261217/11711343/filipinas-consuma-destitucion-vicepresidenta-sara-duterte.html",
      "title": "Filipinas consuma la destitución de la vicepresidenta, Sara Duterte",
      "published_at": "2026-12-17T18:24:10+00:00",
-     "retrieved_at": "2026-12-21T10:06:03+00:00",
+     "retrieved_at": "2026-12-21T10:13:14+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2657,7 +2735,7 @@
      "final_url": "https://rt-english.com/news/650323-melchor-magdamo-sara-duterte-impeachment/",
      "title": "Sara Duterte’s impeachment aimed at eliminating political rival – Philippines lawyer to RT (VIDEO)",
      "published_at": "2026-12-18T18:14:35+00:00",
-     "retrieved_at": "2026-12-21T10:06:03+00:00",
+     "retrieved_at": "2026-12-21T10:13:15+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2675,7 +2753,7 @@
      "final_url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
      "published_at": "2026-12-17T09:29:10+00:00",
-     "retrieved_at": "2026-12-21T10:06:05+00:00",
+     "retrieved_at": "2026-12-21T10:13:16+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2762,7 +2840,7 @@
      "final_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
      "published_at": "2026-12-20T19:32:57+00:00",
-     "retrieved_at": "2026-12-21T10:06:05+00:00",
+     "retrieved_at": "2026-12-21T10:13:17+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -2780,7 +2858,7 @@
      "final_url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
      "published_at": "2026-12-20T16:23:27+00:00",
-     "retrieved_at": "2026-12-21T10:06:05+00:00",
+     "retrieved_at": "2026-12-21T10:13:17+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -2798,7 +2876,7 @@
      "final_url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
      "published_at": "2026-12-20T15:40:00+00:00",
-     "retrieved_at": "2026-12-21T10:06:05+00:00",
+     "retrieved_at": "2026-12-21T10:13:17+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2816,7 +2894,7 @@
      "final_url": "https://es.euronews.com/2026/12/20/un-tiroteo-deja-2-muertos-tras-una-protesta-masiva-de-hezbola-contra-su-desarme-en-el-cent",
      "title": "Un tiroteo deja 2 muertos tras una protesta masiva de Hezbolá contra su desarme en el centro de Beirut",
      "published_at": "2026-12-20T20:16:16+00:00",
-     "retrieved_at": "2026-12-21T10:06:34+00:00",
+     "retrieved_at": "2026-12-21T10:13:18+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2834,7 +2912,7 @@
      "final_url": "https://www.france24.com/es/video/20261220-miles-de-seguidores-de-hezbol%C3%A1-en-l%C3%ADbano-atendieron-al-llamado-de-protestas-masivas-en-beirut",
      "title": "Miles de seguidores de Hezbolá en Líbano atendieron al llamado de protestas masivas en Beirut",
      "published_at": "2026-12-20T20:27:33+00:00",
-     "retrieved_at": "2026-12-21T10:06:34+00:00",
+     "retrieved_at": "2026-12-21T10:13:18+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -2852,14 +2930,14 @@
      "final_url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-20/ty-article/hezbollah-holds-largest-rally-yet-decrying-disarming-attempts-by-lebanese-govt/000001a2-93a7-deb3-adbe-d7e7176f0000",
      "title": "One killed in Hezbollah rally in Beirut against disarming attempts by Lebanese government",
      "published_at": "2026-12-20T14:57:18+00:00",
-     "retrieved_at": "2026-12-21T10:06:34+00:00",
-     "genre": "noticia",
-     "genre_basis": "declarado: NewsArticle",
-     "access_status": "parcial",
-     "access_reason": "el medio declara contenido de pago: solo la parte visible",
-     "text_hash": "sha256:8737064e59163e8b8c7892fc8a24c420d3d8cf1832a8383c38f03239b0c96108",
-     "text_chars": 324,
-     "extraction_scope": "cuerpo_parcial",
+     "retrieved_at": "2026-12-21T10:13:18+00:00",
+     "genre": "no_verificado",
+     "genre_basis": null,
+     "access_status": "inaccesible",
+     "access_reason": "HTTP 403 (control de acceso; no se intenta sortear)",
+     "text_hash": null,
+     "text_chars": 0,
+     "extraction_scope": "ninguno",
      "language": "en",
      "analyzed": false
     },
@@ -2870,7 +2948,7 @@
      "final_url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
      "published_at": "2026-12-20T13:41:34+00:00",
-     "retrieved_at": "2026-12-21T10:06:36+00:00",
+     "retrieved_at": "2026-12-21T10:13:20+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2888,7 +2966,7 @@
      "final_url": "https://tass.com/world/2238509",
      "title": "One killed, three wounded in clashes after Hezbollah rally in Beirut",
      "published_at": "2026-12-20T17:45:56+00:00",
-     "retrieved_at": "2026-12-21T10:06:36+00:00",
+     "retrieved_at": "2026-12-21T10:13:21+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -2980,7 +3058,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/condemnen-a-luigi-mangione-a-mes-de-35-anys-de-preso-per-matar-a-trets-el-director-dunitedhealthcare/noticia/3446125/",
      "title": "Condemnen Luigi Mangione a més de 35 anys de presó per matar a trets el director de United Healthcare",
      "published_at": "2026-12-18T21:32:26+00:00",
-     "retrieved_at": "2026-12-21T10:06:37+00:00",
+     "retrieved_at": "2026-12-21T10:13:23+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2998,7 +3076,7 @@
      "final_url": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html",
      "title": "Luigi Mangione, 35 años y medio de cárcel por el asesinato del CEO de UnitedHealthcare",
      "published_at": "2026-12-18T21:35:00+00:00",
-     "retrieved_at": "2026-12-21T10:06:38+00:00",
+     "retrieved_at": "2026-12-21T10:13:23+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -3016,7 +3094,7 @@
      "final_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
      "published_at": "2026-12-19T00:22:17+00:00",
-     "retrieved_at": "2026-12-21T10:06:38+00:00",
+     "retrieved_at": "2026-12-21T10:13:24+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -3034,7 +3112,7 @@
      "final_url": "https://www.ara.cat/internacional/estats-units/35-anys-preso-luigi-mangione-jove-estatunidenc-matar-ceo-d-united-healthcare_1_5947975.html",
      "title": "35 anys de presó per a Luigi Mangione, el jove estatunidenc que va matar el CEO d’United Healthcare",
      "published_at": "2026-12-18T21:42:34+00:00",
-     "retrieved_at": "2026-12-21T10:06:39+00:00",
+     "retrieved_at": "2026-12-21T10:13:24+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -3052,7 +3130,7 @@
      "final_url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
      "published_at": "2026-12-18T22:41:40+00:00",
-     "retrieved_at": "2026-12-21T10:06:39+00:00",
+     "retrieved_at": "2026-12-21T10:13:25+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -3070,7 +3148,7 @@
      "final_url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
      "published_at": "2026-12-18T21:30:00+00:00",
-     "retrieved_at": "2026-12-21T10:06:39+00:00",
+     "retrieved_at": "2026-12-21T10:13:25+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -3088,7 +3166,7 @@
      "final_url": "https://www.elmundo.es/internacional/2026/12/18/6b256ba8fc6c8300448b456d.html",
      "title": "Luigi Mangione, condenado a 35 años por los cargos federales por el asesinato del consejero delegado de UnitedHealthcare",
      "published_at": "2026-12-18T21:30:42+00:00",
-     "retrieved_at": "2026-12-21T10:07:11+00:00",
+     "retrieved_at": "2026-12-21T10:13:58+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
      "access_status": "completo",
@@ -3106,7 +3184,7 @@
      "final_url": "https://www.elnacional.cat/ca/internacional/luigi-mangione-condemnat-35-anys-preso-assassinat-ceo-unitedhealthcare-nova-york_1742697_102.html",
      "title": "Luigi Mangione, condemnat a 35 anys de presó per l'assassinat del CEO de UnitedHealthcare a Nova York",
      "published_at": "2026-12-18T21:38:41+00:00",
-     "retrieved_at": "2026-12-21T10:07:11+00:00",
+     "retrieved_at": "2026-12-21T10:13:58+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -3124,7 +3202,7 @@
      "final_url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
      "title": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
      "published_at": "2026-12-18T21:27:57+00:00",
-     "retrieved_at": "2026-12-21T10:07:11+00:00",
+     "retrieved_at": "2026-12-21T10:13:58+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -3142,7 +3220,7 @@
      "final_url": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html",
      "title": "Luigi Mangione, condenado a 35 años de cárcel en el caso federal por el asesinato del CEO de UnitedHealthCare, Brian Thompson",
      "published_at": "2026-12-18T21:27:15+00:00",
-     "retrieved_at": "2026-12-21T10:07:11+00:00",
+     "retrieved_at": "2026-12-21T10:13:58+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -3160,7 +3238,7 @@
      "final_url": "https://es.euronews.com/2026/12/19/condenan-a-35-anos-de-carcel-a-luigi-mangione-por-acoso-ligado-al-asesinato-de-un-ejecutiv",
      "title": "Condenan a 35 años de cárcel a Luigi Mangione por acoso ligado al asesinato de un ejecutivo de seguros",
      "published_at": "2026-12-19T07:19:06+00:00",
-     "retrieved_at": "2026-12-21T10:07:12+00:00",
+     "retrieved_at": "2026-12-21T10:13:59+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -3178,14 +3256,14 @@
      "final_url": "https://www.france24.com/es/video/20261219-informe-desde-washington-luigi-mangione-es-sentenciado-a-35-a%C3%B1os-de-prisi%C3%B3n",
      "title": "Informe desde Washington: Luigi Mangione es sentenciado a 35 años de prisión",
      "published_at": "2026-12-19T01:02:13+00:00",
-     "retrieved_at": "2026-12-21T10:07:12+00:00",
+     "retrieved_at": "2026-12-21T10:14:00+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
-     "access_status": "inaccesible",
-     "access_reason": "HTTP 403 (control de acceso; no se intenta sortear)",
-     "text_hash": null,
-     "text_chars": 0,
-     "extraction_scope": "ninguno",
+     "access_status": "parcial",
+     "access_reason": "texto corto (675 caracteres, párrafos visibles)",
+     "text_hash": "sha256:c8300bcc890168f15328706b6769d28701ff0b683e5067903290a75df889f010",
+     "text_chars": 675,
+     "extraction_scope": "cuerpo_parcial",
      "language": "es",
      "analyzed": false
     },
@@ -3196,7 +3274,7 @@
      "final_url": "https://www.lavanguardia.com/internacional/20261218/11712252/luigi-mangione-condenado-35-anos-prision-asesinato-ejecutivo.html",
      "title": "Luigi Mangione, condenado a 35 años de prisión por el asesinato de un ejecutivo",
      "published_at": "2026-12-18T21:35:22+00:00",
-     "retrieved_at": "2026-12-21T10:07:12+00:00",
+     "retrieved_at": "2026-12-21T10:14:00+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -3214,7 +3292,7 @@
      "final_url": "https://tass.com/emergencies/2238193",
      "title": "Luigi Mangione sentenced to over 35 years over UnitedHealthcare CEO’s killing",
      "published_at": "2026-12-18T22:05:00+00:00",
-     "retrieved_at": "2026-12-21T10:07:12+00:00",
+     "retrieved_at": "2026-12-21T10:14:00+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -3232,7 +3310,7 @@
      "final_url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
      "title": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO – as it happened",
      "published_at": "2026-12-18T15:00:46+00:00",
-     "retrieved_at": "2026-12-21T10:07:14+00:00",
+     "retrieved_at": "2026-12-21T10:14:01+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "completo",
@@ -3321,13 +3399,13 @@
      "final_url": "https://www.abc.es/internacional/colombia-rompe-relaciones-diplomaticas-cuba-nicaragua-expulsa-20261215145149-nt.html",
      "title": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua y expulsa a su personal en 24 horas",
      "published_at": "2026-12-15T16:16:19+00:00",
-     "retrieved_at": "2026-12-21T10:07:14+00:00",
+     "retrieved_at": "2026-12-21T10:14:01+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
      "access_reason": "el medio declara contenido de pago: solo la parte visible",
-     "text_hash": "sha256:8153726851dc77565a81e5cdc962c4fc7c44e3be8a593e2bf4cecd5329844778",
-     "text_chars": 5042,
+     "text_hash": "sha256:08ff32a3fe269b4a5e57bd0b854d3711bea2f1118a79c1ed8fbeec2a09a83470",
+     "text_chars": 5123,
      "extraction_scope": "cuerpo_parcial",
      "language": "es",
      "analyzed": false
@@ -3339,7 +3417,7 @@
      "final_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
      "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
      "published_at": "2026-12-15T06:15:15+00:00",
-     "retrieved_at": "2026-12-21T10:07:14+00:00",
+     "retrieved_at": "2026-12-21T10:14:02+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -3357,7 +3435,7 @@
      "final_url": "https://news.cgtn.com/news/2026-12-15/news-1ST4Sfy9Bde/p.html",
      "title": "Colombia cuts diplomatic ties with Cuba, Nicaragua: President",
      "published_at": "2026-12-15T01:26:13+00:00",
-     "retrieved_at": "2026-12-21T10:07:14+00:00",
+     "retrieved_at": "2026-12-21T10:14:02+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -3375,7 +3453,7 @@
      "final_url": "https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
      "published_at": "2026-12-15T10:16:00+00:00",
-     "retrieved_at": "2026-12-21T10:07:15+00:00",
+     "retrieved_at": "2026-12-21T10:14:02+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -3393,7 +3471,7 @@
      "final_url": "https://elpais.com/america-colombia/2026-12-15/abelardo-de-la-espriella-rompe-relaciones-con-cuba-y-nicaragua.html",
      "title": "Abelardo de la Espriella rompe relaciones con Cuba y Nicaragua",
      "published_at": "2026-12-15T01:11:05+00:00",
-     "retrieved_at": "2026-12-21T10:07:15+00:00",
+     "retrieved_at": "2026-12-21T10:14:20+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -3411,7 +3489,7 @@
      "final_url": "https://www.eldiario.es/internacional/colombia-rompe-relaciones-cuba-nicaragua-pide-diplomaticos-cubanos-salir-pais-martes_1_13738598.html",
      "title": "Colombia rompe relaciones con Cuba y Nicaragua y pide a los diplomáticos cubanos salir del país este martes",
      "published_at": "2026-12-15T15:58:33+00:00",
-     "retrieved_at": "2026-12-21T10:07:15+00:00",
+     "retrieved_at": "2026-12-21T10:14:20+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -3429,7 +3507,7 @@
      "final_url": "https://es.euronews.com/2026/12/15/de-la-espriella-endurece-su-ultimatum-a-cuba-y-exige-la-salida-de-sus-diplomaticos-antes-d",
      "title": "De la Espriella endurece su ultimátum a Cuba y exige la salida de sus diplomáticos este martes",
      "published_at": "2026-12-15T15:35:01+00:00",
-     "retrieved_at": "2026-12-21T10:07:16+00:00",
+     "retrieved_at": "2026-12-21T10:14:21+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -3447,14 +3525,14 @@
      "final_url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-por-qu%C3%A9-colombia-rompe-relaciones-con-cuba-y-nicaragua-y-qu%C3%A9-papel-juega-trump-en-esa-decisi%C3%B3n",
      "title": "¿Por qué Colombia rompe relaciones con Cuba y Nicaragua y qué papel juega Trump en esa decisión?",
      "published_at": "2026-12-17T01:48:06+00:00",
-     "retrieved_at": "2026-12-21T10:07:16+00:00",
-     "genre": "no_verificado",
-     "genre_basis": null,
-     "access_status": "inaccesible",
-     "access_reason": "HTTP 403 (control de acceso; no se intenta sortear)",
-     "text_hash": null,
-     "text_chars": 0,
-     "extraction_scope": "ninguno",
+     "retrieved_at": "2026-12-21T10:14:21+00:00",
+     "genre": "noticia",
+     "genre_basis": "declarado: NewsArticle",
+     "access_status": "completo",
+     "access_reason": "párrafos visibles",
+     "text_hash": "sha256:8868ad4abe516b7366ec32e70e0fbfcb5a4914073e45f5b1893257ef69d8d5d3",
+     "text_chars": 10196,
+     "extraction_scope": "cuerpo_completo",
      "language": "es",
      "analyzed": false
     },
@@ -3465,7 +3543,7 @@
      "final_url": "https://www.lavanguardia.com/internacional/20261215/11709266/colombia-urge-diplomaticos-cuba-salir-pais-mayor-urgencia.html",
      "title": "Colombia urge a los diplomáticos de Cuba a salir del país con la mayor urgencia",
      "published_at": "2026-12-15T16:02:02+00:00",
-     "retrieved_at": "2026-12-21T10:07:16+00:00",
+     "retrieved_at": "2026-12-21T10:14:21+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -3483,7 +3561,7 @@
      "final_url": "https://rt-english.com/news/650189-colombia-cuba-nicaragua-diplomatic-ties/",
      "title": "Trump ally severs ties with Cuba and Nicaragua",
      "published_at": "2026-12-15T10:47:40+00:00",
-     "retrieved_at": "2026-12-21T10:07:16+00:00",
+     "retrieved_at": "2026-12-21T10:14:22+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -3501,7 +3579,7 @@
      "final_url": "https://tass.com/world/2235073",
      "title": "Colombia severs diplomatic ties with Cuba, Nicaragua — president",
      "published_at": "2026-12-15T04:52:11+00:00",
-     "retrieved_at": "2026-12-21T10:07:18+00:00",
+     "retrieved_at": "2026-12-21T10:14:23+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -3541,7 +3619,7 @@
     "euronews": "encontrada",
     "bbc-news": "sin_coincidencias",
     "the-guardian": "sin_coincidencias",
-    "france-24": "parcial",
+    "france-24": "encontrada",
     "tass": "parcial",
     "rt": "encontrada",
     "al-jazeera": "parcial",
@@ -3587,7 +3665,7 @@
      "final_url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
      "published_at": "2026-12-19T01:08:07+00:00",
-     "retrieved_at": "2026-12-21T10:07:19+00:00",
+     "retrieved_at": "2026-12-21T10:14:25+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -3605,7 +3683,7 @@
      "final_url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
      "title": "At least 13 killed by mudslide in Peruvian Andes",
      "published_at": "2026-12-17T20:51:07+00:00",
-     "retrieved_at": "2026-12-21T10:07:20+00:00",
+     "retrieved_at": "2026-12-21T10:14:25+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -3623,14 +3701,14 @@
      "final_url": "https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Mudslide in Peruvian Andes causes death and destruction",
      "published_at": "2026-12-18T08:47:00+00:00",
-     "retrieved_at": "2026-12-21T10:07:20+00:00",
-     "genre": "no_verificado",
-     "genre_basis": null,
-     "access_status": "inaccesible",
-     "access_reason": "no se pudo descargar (TimeoutError)",
-     "text_hash": null,
-     "text_chars": 0,
-     "extraction_scope": "ninguno",
+     "retrieved_at": "2026-12-21T10:14:26+00:00",
+     "genre": "noticia",
+     "genre_basis": "declarado: NewsArticle",
+     "access_status": "completo",
+     "access_reason": "articleBody",
+     "text_hash": "sha256:e54a075ef2d9550379cc0a2a242fe0340766aa818b5c505e08813702d1e6c511",
+     "text_chars": 1700,
+     "extraction_scope": "cuerpo_completo",
      "language": "en",
      "analyzed": false
     },
@@ -3641,14 +3719,14 @@
      "final_url": "https://elpais.com/america/2026-12-17/un-alud-de-lodo-deja-al-menos-13-muertos-y-decenas-de-evacuados-en-el-centro-de-peru.html",
      "title": "Un alud de lodo deja al menos 13 muertos y decenas de evacuados en el centro de Perú",
      "published_at": "2026-12-17T16:33:27+00:00",
-     "retrieved_at": "2026-12-21T10:07:52+00:00",
-     "genre": "noticia",
-     "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
-     "access_status": "completo",
-     "access_reason": "articleBody",
-     "text_hash": "sha256:e10a32ed600df154a00df15a395ea8c6455d370e3efb1fffd78b8f483efc8c41",
-     "text_chars": 4446,
-     "extraction_scope": "cuerpo_completo",
+     "retrieved_at": "2026-12-21T10:14:27+00:00",
+     "genre": "no_verificado",
+     "genre_basis": null,
+     "access_status": "inaccesible",
+     "access_reason": "HTTP 403 (control de acceso; no se intenta sortear)",
+     "text_hash": null,
+     "text_chars": 0,
+     "extraction_scope": "ninguno",
      "language": "es",
      "analyzed": false
     },
@@ -3659,7 +3737,7 @@
      "final_url": "https://es.euronews.com/2026/12/18/al-menos-19-muertos-y-13-desaparecidos-por-un-deslizamiento-de-barro-en-los-andes-peruanos",
      "title": "Al menos 19 muertos y 13 desaparecidos por un deslizamiento de barro en los Andes peruanos",
      "published_at": "2026-12-18T09:59:58+00:00",
-     "retrieved_at": "2026-12-21T10:07:53+00:00",
+     "retrieved_at": "2026-12-21T10:14:27+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -3677,7 +3755,7 @@
      "final_url": "https://www.france24.com/es/video/20261217-per%C3%BA-m%C3%A1s-de-una-decena-de-muertos-por-alud-de-rocas-y-lodo-en-huancavelica",
      "title": "Perú: más de una decena de muertos por alud de rocas y lodo en Huancavelica",
      "published_at": "2026-12-17T23:31:16+00:00",
-     "retrieved_at": "2026-12-21T10:07:53+00:00",
+     "retrieved_at": "2026-12-21T10:14:27+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -3695,7 +3773,7 @@
      "final_url": "https://tass.com/emergencies/2237527",
      "title": "Peru landslide death toll climbs to 19, 15 people missing",
      "published_at": "2026-12-18T08:01:07+00:00",
-     "retrieved_at": "2026-12-21T10:07:53+00:00",
+     "retrieved_at": "2026-12-21T10:14:27+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -3713,7 +3791,7 @@
      "final_url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
      "published_at": "2026-12-18T19:23:13+00:00",
-     "retrieved_at": "2026-12-21T10:07:58+00:00",
+     "retrieved_at": "2026-12-21T10:14:28+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -3743,7 +3821,7 @@
     "ara": "sin_coincidencias",
     "el-periodico": "sin_coincidencias",
     "el-nacional": "sin_coincidencias",
-    "el-pais": "encontrada",
+    "el-pais": "parcial",
     "el-mundo": "sin_coincidencias",
     "abc": "sin_coincidencias",
     "eldiario-es": "sin_coincidencias",
@@ -3762,7 +3840,7 @@
     "cgtn": "sin_coincidencias",
     "haaretz": "sin_coincidencias",
     "npr": "sin_coincidencias",
-    "dw": "parcial"
+    "dw": "encontrada"
    }
   }
  ],
@@ -3784,7 +3862,7 @@
     "cgtn",
     "haaretz"
    ],
-   "description": "Sin artículos en la muestra sobre «Intercambio masivo de prisioneros entre Rusia y Ucrania» de: RT (RU), Tehran Times (IR), CGTN (CN), Haaretz (IL). La fuente sí tenía titulares capturados en esas fechas."
+   "description": "Sin artículos en la muestra sobre «Intercambio de prisioneros entre Rusia y Ucrania en diciembre de 2026» de: RT (RU), Tehran Times (IR), CGTN (CN), Haaretz (IL). La fuente sí tenía titulares capturados en esas fechas."
   },
   {
    "event_id": "ev-ba80c032d7",
@@ -3892,13 +3970,13 @@
   "x-ratelimit-limit-requests": "100",
   "x-ratelimit-limit-tokens": "8000",
   "x-ratelimit-remaining-requests": "10",
-  "x-ratelimit-remaining-tokens": "6271",
+  "x-ratelimit-remaining-tokens": "8000",
   "x-ratelimit-reset-requests": "21h36m0s",
-  "x-ratelimit-reset-tokens": "12.967s"
+  "x-ratelimit-reset-tokens": "1ms"
  },
  "token_usage": {
   "tokens": 0,
-  "requests": 2,
-  "cache_hits": 12
+  "requests": 1,
+  "cache_hits": 14
  }
 }
