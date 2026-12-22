@@ -4,11 +4,11 @@
   {
    "week_id": "2026-W51",
    "status": "cerrado",
-   "analysis_status": "parcial",
+   "analysis_status": "sin_ia",
    "period_start": "2026-12-14T00:00:00+01:00",
    "period_end_exclusive": "2026-12-21T00:00:00+01:00",
    "cutoff_at": "2026-12-20T23:00:00+00:00",
-   "generated_at": "2026-12-21T19:31:47+00:00",
+   "generated_at": "2026-12-22T03:16:55+00:00",
    "input_hash": "sha256:8cd1614906b2d93d9765718ed915dbd711e09d0860e485bb12c04289a39044b9",
    "events": 8,
    "json": "semana/2026-W51.json",
@@ -114,10 +114,6 @@
     "e964b12830b2": "ev-2a40d762d4",
     "fc19ce7f5818": "ev-2a40d762d4",
     "17cdd019e530": "ev-2a40d762d4"
-   },
-   "ultimo_error": {
-    "at": "2026-12-22T03:01:50+00:00",
-    "message": "ValueError: ev-ba80c032d7: referencia a evidencia inexistente e-2957790ccf81-1"
    }
   },
   {
