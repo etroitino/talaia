@@ -237,7 +237,7 @@
 "2026-12-23T22"
 ],
 "rss_desde": "2026-12-20T15:16:10+00:00",
-"rss_hasta": "2026-12-23T21:43:40+00:00"
+"rss_hasta": "2026-12-23T21:54:24+00:00"
 },
 "ara": {
 "error": {
@@ -2105,7 +2105,7 @@
 "2026-12-23T22"
 ],
 "rss_desde": "2026-12-13T05:00:34+00:00",
-"rss_hasta": "2026-12-23T21:27:35+00:00"
+"rss_hasta": "2026-12-23T22:10:33+00:00"
 },
 "rtve": {
 "error": {},
@@ -2263,7 +2263,7 @@
 "2026-12-23T22"
 ],
 "rss_desde": "2026-12-20T00:09:58+00:00",
-"rss_hasta": "2026-12-23T20:32:01+00:00"
+"rss_hasta": "2026-12-23T21:52:01+00:00"
 },
 "tehran-times": {
 "error": {
@@ -2304,7 +2304,8 @@
 "2026-12-23T17": "The read operation timed out",
 "2026-12-23T19": "The read operation timed out",
 "2026-12-23T20": "The read operation timed out",
-"2026-12-23T21": "The read operation timed out"
+"2026-12-23T21": "The read operation timed out",
+"2026-12-23T22": "The read operation timed out"
 },
 "ok": [
 "2026-12-20T23",
@@ -2455,7 +2456,7 @@
 "2026-12-23T22"
 ],
 "rss_desde": "2026-12-13T12:47:24+00:00",
-"rss_hasta": "2026-12-23T21:29:06+00:00"
+"rss_hasta": "2026-12-23T21:46:48+00:00"
 },
 "verificat": {
 "error": {},
