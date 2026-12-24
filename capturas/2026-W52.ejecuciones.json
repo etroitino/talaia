@@ -604,7 +604,7 @@
 "2026-12-24T05"
 ],
 "rss_desde": "2026-12-20T13:18:42+00:00",
-"rss_hasta": "2026-12-24T05:00:22+00:00"
+"rss_hasta": "2026-12-24T05:30:10+00:00"
 },
 "dw": {
 "error": {},
@@ -1120,7 +1120,7 @@
 "2026-12-24T05"
 ],
 "rss_desde": "2026-11-30T17:00:00+00:00",
-"rss_hasta": "2026-12-24T05:15:00+00:00"
+"rss_hasta": "2026-12-24T05:30:00+00:00"
 },
 "el-periodico": {
 "error": {},
@@ -2508,7 +2508,8 @@
 "2026-12-24T01": "The read operation timed out",
 "2026-12-24T02": "The read operation timed out",
 "2026-12-24T03": "The read operation timed out",
-"2026-12-24T04": "The read operation timed out"
+"2026-12-24T04": "The read operation timed out",
+"2026-12-24T05": "The read operation timed out"
 },
 "ok": [
 "2026-12-20T23",
