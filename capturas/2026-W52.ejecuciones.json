@@ -1906,7 +1906,7 @@
 "2026-12-24T22"
 ],
 "rss_desde": "2026-12-19T23:02:16+00:00",
-"rss_hasta": "2026-12-24T20:25:22+00:00"
+"rss_hasta": "2026-12-24T21:59:12+00:00"
 },
 "global-times": {
 "error": {},
@@ -3003,7 +3003,8 @@
 "2026-12-24T17": "The read operation timed out",
 "2026-12-24T19": "The read operation timed out",
 "2026-12-24T20": "The read operation timed out",
-"2026-12-24T21": "The read operation timed out"
+"2026-12-24T21": "The read operation timed out",
+"2026-12-24T22": "The read operation timed out"
 },
 "ok": [
 "2026-12-20T23",
