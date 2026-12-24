@@ -252,7 +252,7 @@
 "2026-12-24T03"
 ],
 "rss_desde": "2026-12-20T15:16:10+00:00",
-"rss_hasta": "2026-12-24T02:33:44+00:00"
+"rss_hasta": "2026-12-24T03:25:47+00:00"
 },
 "ara": {
 "error": {
@@ -2404,7 +2404,7 @@
 "2026-12-24T03"
 ],
 "rss_desde": "2026-12-20T00:09:58+00:00",
-"rss_hasta": "2026-12-24T01:55:00+00:00"
+"rss_hasta": "2026-12-24T02:41:01+00:00"
 },
 "tehran-times": {
 "error": {
@@ -2450,7 +2450,8 @@
 "2026-12-23T23": "The read operation timed out",
 "2026-12-24T00": "The read operation timed out",
 "2026-12-24T01": "The read operation timed out",
-"2026-12-24T02": "The read operation timed out"
+"2026-12-24T02": "The read operation timed out",
+"2026-12-24T03": "The read operation timed out"
 },
 "ok": [
 "2026-12-20T23",
