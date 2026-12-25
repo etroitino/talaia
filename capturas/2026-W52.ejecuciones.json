@@ -650,7 +650,7 @@
 "2026-12-25T03"
 ],
 "rss_desde": "2026-12-16T05:24:51+00:00",
-"rss_hasta": "2026-12-24T01:33:51+00:00"
+"rss_hasta": "2026-12-25T01:56:36+00:00"
 },
 "diari-de-girona": {
 "error": {},
@@ -2864,7 +2864,7 @@
 "2026-12-25T03"
 ],
 "rss_desde": "2026-12-13T05:00:34+00:00",
-"rss_hasta": "2026-12-25T00:43:41+00:00"
+"rss_hasta": "2026-12-25T03:04:30+00:00"
 },
 "rtve": {
 "error": {},
@@ -3080,7 +3080,7 @@
 "2026-12-25T03"
 ],
 "rss_desde": "2026-12-20T00:09:58+00:00",
-"rss_hasta": "2026-12-25T01:46:49+00:00"
+"rss_hasta": "2026-12-25T03:11:11+00:00"
 },
 "tehran-times": {
 "error": {
@@ -3148,7 +3148,8 @@
 "2026-12-24T23": "The read operation timed out",
 "2026-12-25T00": "The read operation timed out",
 "2026-12-25T01": "The read operation timed out",
-"2026-12-25T02": "The read operation timed out"
+"2026-12-25T02": "The read operation timed out",
+"2026-12-25T03": "The read operation timed out"
 },
 "ok": [
 "2026-12-20T23",
@@ -3356,7 +3357,7 @@
 "2026-12-25T03"
 ],
 "rss_desde": "2026-12-13T12:47:24+00:00",
-"rss_hasta": "2026-12-25T02:43:10+00:00"
+"rss_hasta": "2026-12-25T02:59:32+00:00"
 },
 "verificat": {
 "error": {},
