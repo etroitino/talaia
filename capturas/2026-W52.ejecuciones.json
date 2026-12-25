@@ -117,7 +117,7 @@
 "2026-12-25T12"
 ],
 "rss_desde": "2024-12-24T09:09:12+00:00",
-"rss_hasta": "2026-12-25T12:03:09+00:00"
+"rss_hasta": "2026-12-25T12:23:20+00:00"
 },
 "abc": {
 "error": {},
@@ -234,7 +234,7 @@
 "2026-12-25T12"
 ],
 "rss_desde": "2026-12-20T12:32:11+00:00",
-"rss_hasta": "2026-12-25T11:37:12+00:00"
+"rss_hasta": "2026-12-25T12:15:00+00:00"
 },
 "al-jazeera": {
 "error": {},
@@ -1172,7 +1172,7 @@
 "2026-12-25T12"
 ],
 "rss_desde": "2026-11-10T04:00:00+00:00",
-"rss_hasta": "2026-12-25T10:45:00+00:00"
+"rss_hasta": "2026-12-25T12:30:00+00:00"
 },
 "el-mundo": {
 "error": {},
@@ -1289,7 +1289,7 @@
 "2026-12-25T12"
 ],
 "rss_desde": "2026-12-19T21:13:34+00:00",
-"rss_hasta": "2026-12-25T11:57:20+00:00"
+"rss_hasta": "2026-12-25T12:26:33+00:00"
 },
 "el-nacional": {
 "error": {},
@@ -1406,7 +1406,7 @@
 "2026-12-25T12"
 ],
 "rss_desde": "2026-12-18T04:30:00+00:00",
-"rss_hasta": "2026-12-25T11:51:01+00:00"
+"rss_hasta": "2026-12-25T12:30:00+00:00"
 },
 "el-pais": {
 "error": {},
@@ -1675,7 +1675,8 @@
 "2026-12-23T07": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-25T03": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-25T04": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-25T11": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-25T11": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-25T12": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-20T23",
@@ -2863,7 +2864,7 @@
 "2026-12-25T12"
 ],
 "rss_desde": "2026-12-18T09:11:00+00:00",
-"rss_hasta": "2026-12-25T10:56:42+00:00"
+"rss_hasta": "2026-12-25T12:21:37+00:00"
 },
 "politico-europe": {
 "error": {
@@ -3335,7 +3336,7 @@
 "2026-12-25T12"
 ],
 "rss_desde": "2026-12-20T00:09:58+00:00",
-"rss_hasta": "2026-12-25T11:51:17+00:00"
+"rss_hasta": "2026-12-25T12:24:40+00:00"
 },
 "tehran-times": {
 "error": {
@@ -3412,7 +3413,8 @@
 "2026-12-25T08": "The read operation timed out",
 "2026-12-25T09": "The read operation timed out",
 "2026-12-25T10": "The read operation timed out",
-"2026-12-25T11": "The read operation timed out"
+"2026-12-25T11": "The read operation timed out",
+"2026-12-25T12": "The read operation timed out"
 },
 "ok": [
 "2026-12-20T23",
