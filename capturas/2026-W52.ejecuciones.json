@@ -602,7 +602,7 @@
 "2026-12-26T21"
 ],
 "rss_desde": "2022-05-13T13:56:22+00:00",
-"rss_hasta": "2026-12-26T20:12:29+00:00"
+"rss_hasta": "2026-12-26T20:47:50+00:00"
 },
 "bbc-news": {
 "error": {},
@@ -1652,7 +1652,7 @@
 "2026-12-26T21"
 ],
 "rss_desde": "2026-12-19T21:13:34+00:00",
-"rss_hasta": "2026-12-26T20:31:24+00:00"
+"rss_hasta": "2026-12-26T21:07:30+00:00"
 },
 "el-nacional": {
 "error": {},
@@ -1802,7 +1802,7 @@
 "2026-12-26T21"
 ],
 "rss_desde": "2026-12-18T04:30:00+00:00",
-"rss_hasta": "2026-12-26T20:54:43+00:00"
+"rss_hasta": "2026-12-26T21:08:43+00:00"
 },
 "el-pais": {
 "error": {},
@@ -1952,7 +1952,7 @@
 "2026-12-26T21"
 ],
 "rss_desde": "2026-11-30T04:30:00+00:00",
-"rss_hasta": "2026-12-26T20:55:47+00:00"
+"rss_hasta": "2026-12-26T21:06:22+00:00"
 },
 "el-periodico": {
 "error": {},
@@ -2450,7 +2450,7 @@
 "2026-12-26T21"
 ],
 "rss_desde": "2024-04-27T20:10:15+00:00",
-"rss_hasta": "2026-12-26T20:29:42+00:00"
+"rss_hasta": "2026-12-26T20:57:41+00:00"
 },
 "euronews": {
 "error": {},
@@ -2600,7 +2600,7 @@
 "2026-12-26T21"
 ],
 "rss_desde": "2026-12-19T11:00:25+00:00",
-"rss_hasta": "2026-12-26T17:36:34+00:00"
+"rss_hasta": "2026-12-26T21:01:32+00:00"
 },
 "france-24": {
 "error": {
@@ -2624,7 +2624,8 @@
 "2026-12-25T18": "HTTP Error 403: Forbidden",
 "2026-12-26T10": "HTTP Error 403: Forbidden",
 "2026-12-26T12": "HTTP Error 403: Forbidden",
-"2026-12-26T15": "HTTP Error 403: Forbidden"
+"2026-12-26T15": "HTTP Error 403: Forbidden",
+"2026-12-26T21": "HTTP Error 403: Forbidden"
 },
 "ok": [
 "2026-12-20T23",
@@ -3829,7 +3830,8 @@
 "rt": {
 "error": {
 "2026-12-22T17": "The read operation timed out",
-"2026-12-25T18": "sin entradas (<unknown>:18:10: not well-formed (invalid token))"
+"2026-12-25T18": "sin entradas (<unknown>:18:10: not well-formed (invalid token))",
+"2026-12-26T21": "<urlopen error [Errno -2] Name or service not known>"
 },
 "ok": [
 "2026-12-20T23",
