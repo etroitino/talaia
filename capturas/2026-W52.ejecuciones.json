@@ -150,7 +150,7 @@
 "2026-12-26T21"
 ],
 "rss_desde": "2023-12-24T19:00:34+00:00",
-"rss_hasta": "2026-12-26T20:04:51+00:00"
+"rss_hasta": "2026-12-26T21:09:14+00:00"
 },
 "abc": {
 "error": {},
@@ -2150,7 +2150,8 @@
 "2026-12-26T14": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-26T16": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-26T18": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-26T19": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-26T19": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-26T21": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-20T23",
@@ -3073,7 +3074,7 @@
 "2026-12-26T21"
 ],
 "rss_desde": "2026-12-17T10:37:09+00:00",
-"rss_hasta": "2026-12-26T20:32:57+00:00"
+"rss_hasta": "2026-12-26T21:07:54+00:00"
 },
 "la-vanguardia": {
 "error": {},
@@ -3223,7 +3224,7 @@
 "2026-12-26T21"
 ],
 "rss_desde": "2008-12-17T02:31:00+00:00",
-"rss_hasta": "2026-12-26T20:05:00+00:00"
+"rss_hasta": "2026-12-26T21:02:37+00:00"
 },
 "maldita": {
 "error": {},
