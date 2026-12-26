@@ -151,7 +151,7 @@
 "2026-12-26T22"
 ],
 "rss_desde": "2023-12-24T19:00:34+00:00",
-"rss_hasta": "2026-12-26T22:01:50+00:00"
+"rss_hasta": "2026-12-26T22:48:57+00:00"
 },
 "abc": {
 "error": {},
@@ -1663,7 +1663,7 @@
 "2026-12-26T22"
 ],
 "rss_desde": "2026-12-19T21:13:34+00:00",
-"rss_hasta": "2026-12-26T21:42:34+00:00"
+"rss_hasta": "2026-12-26T22:46:20+00:00"
 },
 "el-nacional": {
 "error": {},
@@ -2165,7 +2165,8 @@
 "2026-12-26T16": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-26T18": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-26T19": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-26T21": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-26T21": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-26T22": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-20T23",
