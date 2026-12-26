@@ -390,7 +390,7 @@
 "2026-12-26T01"
 ],
 "rss_desde": "2026-12-20T15:16:10+00:00",
-"rss_hasta": "2026-12-26T01:01:03+00:00"
+"rss_hasta": "2026-12-26T01:08:32+00:00"
 },
 "ara": {
 "error": {
@@ -1862,7 +1862,8 @@
 "2026-12-25T13": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-25T16": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-25T20": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-25T21": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-25T21": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-26T01": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-20T23",
@@ -2401,7 +2402,7 @@
 "2026-12-26T01"
 ],
 "rss_desde": "2026-12-19T23:02:16+00:00",
-"rss_hasta": "2026-12-26T01:11:14+00:00"
+"rss_hasta": "2026-12-26T01:34:51+00:00"
 },
 "global-times": {
 "error": {},
@@ -3706,7 +3707,7 @@
 "2026-12-26T01"
 ],
 "rss_desde": "2026-12-20T00:09:58+00:00",
-"rss_hasta": "2026-12-26T01:13:59+00:00"
+"rss_hasta": "2026-12-26T01:42:32+00:00"
 },
 "tehran-times": {
 "error": {
