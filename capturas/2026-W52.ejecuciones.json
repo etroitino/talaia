@@ -296,7 +296,7 @@
 "2026-12-26T19"
 ],
 "rss_desde": "2026-12-20T12:32:11+00:00",
-"rss_hasta": "2026-12-26T18:47:05+00:00"
+"rss_hasta": "2026-12-26T19:03:21+00:00"
 },
 "al-jazeera": {
 "error": {},
@@ -1630,7 +1630,7 @@
 "2026-12-26T19"
 ],
 "rss_desde": "2026-12-19T21:13:34+00:00",
-"rss_hasta": "2026-12-26T18:21:42+00:00"
+"rss_hasta": "2026-12-26T18:51:34+00:00"
 },
 "el-nacional": {
 "error": {},
@@ -1778,7 +1778,7 @@
 "2026-12-26T19"
 ],
 "rss_desde": "2026-12-18T04:30:00+00:00",
-"rss_hasta": "2026-12-26T19:01:01+00:00"
+"rss_hasta": "2026-12-26T19:26:58+00:00"
 },
 "el-pais": {
 "error": {},
@@ -2121,7 +2121,8 @@
 "2026-12-26T09": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-26T14": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-26T16": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-26T18": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-26T18": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-26T19": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-20T23",
@@ -2735,7 +2736,7 @@
 "2026-12-26T19"
 ],
 "rss_desde": "2026-12-19T23:02:16+00:00",
-"rss_hasta": "2026-12-26T19:01:28+00:00"
+"rss_hasta": "2026-12-26T19:24:56+00:00"
 },
 "global-times": {
 "error": {},
@@ -4220,7 +4221,7 @@
 "2026-12-26T19"
 ],
 "rss_desde": "2026-12-20T00:09:58+00:00",
-"rss_hasta": "2026-12-26T18:29:56+00:00"
+"rss_hasta": "2026-12-26T19:18:11+00:00"
 },
 "tehran-times": {
 "error": {
