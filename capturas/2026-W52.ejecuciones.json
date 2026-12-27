@@ -459,7 +459,7 @@
 "2026-12-27T00"
 ],
 "rss_desde": "2026-12-20T15:16:10+00:00",
-"rss_hasta": "2026-12-27T00:00:02+00:00"
+"rss_hasta": "2026-12-27T00:12:17+00:00"
 },
 "ara": {
 "error": {
@@ -2194,7 +2194,8 @@
 "2026-12-26T18": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-26T19": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-26T21": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-26T22": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-26T22": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-27T00": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-20T23",
@@ -4365,7 +4366,7 @@
 "2026-12-27T00"
 ],
 "rss_desde": "2026-12-20T00:09:58+00:00",
-"rss_hasta": "2026-12-27T00:06:57+00:00"
+"rss_hasta": "2026-12-27T00:10:01+00:00"
 },
 "tehran-times": {
 "error": {
