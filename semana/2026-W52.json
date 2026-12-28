@@ -5,9 +5,9 @@
  "period_start": "2026-12-21T00:00:00+01:00",
  "period_end_exclusive": "2026-12-28T00:00:00+01:00",
  "cutoff_at": "2026-12-27T23:00:00+00:00",
- "generated_at": "2026-12-28T00:16:22+00:00",
+ "generated_at": "2026-12-28T00:22:19+00:00",
  "status": "cerrado",
- "analysis_status": "sin_ia",
+ "analysis_status": "parcial",
  "analysis_note": "análisis interrumpido: cuota de Groq agotada (HTTP 429)",
  "coverage_warnings": [
   {
@@ -32,11 +32,11 @@
   "last_capture": "2026-12-27T22:00:00+00:00",
   "capture_hours": 168,
   "expected_hours": 168,
-  "articles": 9191
+  "articles": 9193
  },
- "model_id": null,
+ "model_id": "openai/gpt-oss-120b",
  "prompt_version": "2026-10-25.1",
- "input_hash": "sha256:f47d4c5c053f1f28ccf4f938a74584d067fcf86a9b09542e88e5e09e3e05dbcb",
+ "input_hash": "sha256:9157e548f90ead6282980cec9c388e612bb0e8f38ebd66c357d639774d913dce",
  "synthetic": false,
  "sources": [
   {
@@ -325,10 +325,10 @@
    "status": "evaluable",
    "window_start": "2026-12-21T06:00:25+00:00",
    "window_end": "2026-12-27T21:47:41+00:00",
-   "articles_in_period": 403,
-   "articles_evaluated": 5,
+   "articles_in_period": 405,
+   "articles_evaluated": 6,
    "access_counts": {
-    "parcial": 4,
+    "parcial": 5,
     "completo": 1
    },
    "capture_hours_ok": 168,
@@ -790,10 +790,24 @@
  "events": [
   {
    "id": "ev-e013046fa9",
-   "title": "Hezbolá entierra en medio de una demostración de fuerza a su jefe militar, asesinado por Israel",
-   "title_is_headline": true,
-   "title_source_id": "el-pais",
-   "summary_claims": [],
+   "title": "Israel mata al jefe del Estado Mayor de Hezbollah en ataque cerca de Beirut",
+   "title_is_headline": false,
+   "summary_claims": [
+    {
+     "id": "ev-e013046fa9-c1",
+     "text": "Varios medios informan que Israel realizó un ataque que mató a Bilal Abu Issa, jefe del Estado Mayor de Hezbollah",
+     "evidence_ids": [
+      "e-ab77309c8476-1"
+     ]
+    },
+    {
+     "id": "ev-e013046fa9-c2",
+     "text": "Hezbollah confirmó la muerte de su jefe militar tras el ataque israelí",
+     "evidence_ids": [
+      "e-ab77309c8476-1"
+     ]
+    }
+   ],
    "source_ids": [
     "3cat-324",
     "al-jazeera",
@@ -831,7 +845,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/israel-mata-el-cap-militar-de-hezbollah-i-ordena-evacuar-tota-una-poblacio-de-lest-del-liban/noticia/3447176/",
      "title": "Israel mata el cap militar de Hezbollah en el primer atac al Líban sota el govern d'Eisenkot",
      "published_at": "2026-12-27T08:00:28+00:00",
-     "retrieved_at": "2026-12-28T00:17:53+00:00",
+     "retrieved_at": "2026-12-28T00:23:21+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -849,7 +863,7 @@
      "final_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
      "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
      "published_at": "2026-12-27T15:00:43+00:00",
-     "retrieved_at": "2026-12-28T00:17:56+00:00",
+     "retrieved_at": "2026-12-28T00:23:24+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -867,7 +881,7 @@
      "final_url": "https://www.ara.cat/internacional/proxim-orient/israel-diu-matat-cap-l-major-hezbollah_25_5954532.html",
      "title": "Israel diu que ha matat el cap de l’estat major de Hezbollah",
      "published_at": "2026-12-26T20:47:50+00:00",
-     "retrieved_at": "2026-12-28T00:17:58+00:00",
+     "retrieved_at": "2026-12-28T00:23:26+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -885,7 +899,7 @@
      "final_url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
      "published_at": "2026-12-27T06:17:00+00:00",
-     "retrieved_at": "2026-12-28T00:18:01+00:00",
+     "retrieved_at": "2026-12-28T00:23:29+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -903,7 +917,7 @@
      "final_url": "https://www.elmundo.es/internacional/2026/12/27/6b30c1bcfc6c83ea748b4570.html",
      "title": "Israel vuelve a atacar el Líbano tras haber eliminado al jefe del Estado mayor de Hizbulá",
      "published_at": "2026-12-27T07:59:16+00:00",
-     "retrieved_at": "2026-12-28T00:18:07+00:00",
+     "retrieved_at": "2026-12-28T00:23:35+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
      "access_status": "completo",
@@ -921,7 +935,7 @@
      "final_url": "https://elpais.com/internacional/2026-12-27/hezbola-entierra-en-medio-de-una-demostracion-de-fuerza-a-su-jefe-militar-asesinado-por-israel.html",
      "title": "Hezbolá entierra en medio de una demostración de fuerza a su jefe militar, asesinado por Israel",
      "published_at": "2026-12-27T18:33:43+00:00",
-     "retrieved_at": "2026-12-28T00:18:09+00:00",
+     "retrieved_at": "2026-12-28T00:23:37+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -939,7 +953,7 @@
      "final_url": "https://www.eldiario.es/internacional/hizbula-confirma-asesinato-jefe-mayor-levanta-bloqueos-libano_1_13760282.html",
      "title": "Hizbulá confirma el asesinato de su jefe del Estado Mayor y levanta el bloqueo del aeropuerto de Beirut",
      "published_at": "2026-12-27T07:46:04+00:00",
-     "retrieved_at": "2026-12-28T00:18:11+00:00",
+     "retrieved_at": "2026-12-28T00:23:40+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -957,7 +971,7 @@
      "final_url": "https://es.euronews.com/2026/12/27/israel-acaba-con-la-vida-de-bilal-abu-issa-jefe-del-estado-mayor-de-hezbola",
      "title": "Israel acaba con la vida de Bilal Abu Issa, jefe del Estado Mayor de Hezbolá",
      "published_at": "2026-12-27T07:13:35+00:00",
-     "retrieved_at": "2026-12-28T00:18:14+00:00",
+     "retrieved_at": "2026-12-28T00:23:43+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -975,7 +989,7 @@
      "final_url": "https://www.france24.com/es/video/20261227-israel-retoma-ataques-contra-l%C3%ADbano-y-mata-a-jefe-del-estado-mayor-de-hezbol%C3%A1",
      "title": "Israel retoma ataques contra Líbano y mata a jefe del Estado Mayor de Hezbolá",
      "published_at": "2026-12-27T16:17:41+00:00",
-     "retrieved_at": "2026-12-28T00:18:17+00:00",
+     "retrieved_at": "2026-12-28T00:23:45+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -993,7 +1007,7 @@
      "final_url": "https://www.haaretz.com/israel-news/israel-security/2026-12-26/ty-article/.premium/idf-targets-hezbollahs-military-chief-deep-inside-lebanon/000001a2-b3ef-dcd0-adbf-bffff49c0000",
      "title": "Hezbollah confirms military chief killed by Israel in Mount Lebanon strike",
      "published_at": "2026-12-26T20:05:33+00:00",
-     "retrieved_at": "2026-12-28T00:18:19+00:00",
+     "retrieved_at": "2026-12-28T00:23:47+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -1002,7 +1016,7 @@
      "text_chars": 237,
      "extraction_scope": "cuerpo_parcial",
      "language": "en",
-     "analyzed": false
+     "analyzed": true
     },
     {
      "id": "ce57c99192f1",
@@ -1011,7 +1025,7 @@
      "final_url": "https://www.lavanguardia.com/internacional/20261226/11717345/israel-dice-matado-jefe-mayor-hizbula.html",
      "title": "Israel ataca al jefe de Estado Mayor de Hizbulah en la periferia sur de Beirut",
      "published_at": "2026-12-26T20:56:54+00:00",
-     "retrieved_at": "2026-12-28T00:18:21+00:00",
+     "retrieved_at": "2026-12-28T00:23:50+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1029,7 +1043,7 @@
      "final_url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
      "published_at": "2026-12-27T14:56:47+00:00",
-     "retrieved_at": "2026-12-28T00:18:23+00:00",
+     "retrieved_at": "2026-12-28T00:23:52+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1047,7 +1061,7 @@
      "final_url": "https://rt-english.com/news/650611-israel-claims-strike-hezbollah-commander/",
      "title": "Israel kills top Hezbollah commander (VIDEOS)",
      "published_at": "2026-12-27T02:08:11+00:00",
-     "retrieved_at": "2026-12-28T00:18:26+00:00",
+     "retrieved_at": "2026-12-28T00:23:54+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1065,7 +1079,7 @@
      "final_url": "https://tass.com/world/2241623",
      "title": "Hezbollah confirmes death of its commander in Israeli airstrike",
      "published_at": "2026-12-27T07:46:13+00:00",
-     "retrieved_at": "2026-12-28T00:18:30+00:00",
+     "retrieved_at": "2026-12-28T00:23:58+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -1083,7 +1097,7 @@
      "final_url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
      "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
      "published_at": "2026-12-26T21:51:28+00:00",
-     "retrieved_at": "2026-12-28T00:18:34+00:00",
+     "retrieved_at": "2026-12-28T00:24:02+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1092,19 +1106,186 @@
      "text_chars": 4800,
      "extraction_scope": "cuerpo_completo",
      "language": "en",
-     "analyzed": false
+     "analyzed": true
     }
    ],
-   "evidence": [],
-   "comparisons": [],
-   "omissions": [],
+   "evidence": [
+    {
+     "id": "e-ce57c99192f1-2",
+     "article_id": "ce57c99192f1",
+     "exact_quote": "Todos entendemos que Hizbulah es un tumor. Es un cáncer en el corazón del Líbano”, afirmó.",
+     "language": "es",
+     "translation_es": null,
+     "speaker": {
+      "type": "fuente_citada",
+      "name": "portavoz"
+     },
+     "text_hash": "sha256:928a3dc217fdb04b695d7abe17042b36a1b877b75497254272e6caf4dd530645",
+     "extraction_scope": "cuerpo_completo"
+    },
+    {
+     "id": "e-ab77309c8476-1",
+     "article_id": "ab77309c8476",
+     "exact_quote": "Print in a simple, ad-free format Ad-free and in a comfortable reading format Lebanese militant group Hezbollah confirmed early Sunday that its chief of staff, Bilal Abu Issa, was killed in an Israeli strike on Mount Lebanon on Saturday.",
+     "language": "en",
+     "translation_es": null,
+     "speaker": {
+      "type": "periodista",
+      "name": null
+     },
+     "text_hash": "sha256:ac43cb78531474b1850693a752f3a79cbdd24021ad97fc03cf92f650567d4fe4",
+     "extraction_scope": "cuerpo_parcial"
+    }
+   ],
+   "comparisons": [
+    {
+     "source_id": "dw",
+     "article_ids": [
+      "1ecc1fbfdbb0"
+     ],
+     "framing_claims": [],
+     "language_claims": [],
+     "actor_claims": [],
+     "cited_source_claims": []
+    },
+    {
+     "source_id": "euronews",
+     "article_ids": [
+      "fa1574742805"
+     ],
+     "framing_claims": [],
+     "language_claims": [],
+     "actor_claims": [],
+     "cited_source_claims": []
+    },
+    {
+     "source_id": "haaretz",
+     "article_ids": [
+      "ab77309c8476"
+     ],
+     "framing_claims": [
+      {
+       "text": "Presenta el suceso como una confirmación de Hezbollah de la muerte de su jefe militar en un ataque israelí",
+       "evidence_ids": [
+        "e-ab77309c8476-1"
+       ]
+      }
+     ],
+     "language_claims": [
+      {
+       "term": "militant group",
+       "descriptive_alternative": "grupo armado",
+       "evidence_ids": [
+        "e-ab77309c8476-1"
+       ]
+      }
+     ],
+     "actor_claims": [
+      {
+       "actor": "Hezbollah",
+       "role": "grupo militante que confirma la muerte de su jefe",
+       "evidence_ids": [
+        "e-ab77309c8476-1"
+       ]
+      },
+      {
+       "actor": "Bilal Abu Issa",
+       "role": "jefe de estado mayor de Hezbollah, fallecido",
+       "evidence_ids": [
+        "e-ab77309c8476-1"
+       ]
+      },
+      {
+       "actor": "Israel",
+       "role": "autor del ataque que mató al jefe de estado mayor",
+       "evidence_ids": [
+        "e-ab77309c8476-1"
+       ]
+      }
+     ],
+     "cited_source_claims": [
+      {
+       "source": "Hezbollah",
+       "evidence_ids": [
+        "e-ab77309c8476-1"
+       ]
+      }
+     ]
+    },
+    {
+     "source_id": "la-vanguardia",
+     "article_ids": [
+      "ce57c99192f1"
+     ],
+     "framing_claims": [],
+     "language_claims": [
+      {
+       "term": "tumor",
+       "descriptive_alternative": "organismo nocivo",
+       "evidence_ids": [
+        "e-ce57c99192f1-2"
+       ]
+      },
+      {
+       "term": "cáncer",
+       "descriptive_alternative": "grave problema",
+       "evidence_ids": [
+        "e-ce57c99192f1-2"
+       ]
+      }
+     ],
+     "actor_claims": [],
+     "cited_source_claims": []
+    },
+    {
+     "source_id": "rt",
+     "article_ids": [
+      "42f5c7a6879f"
+     ],
+     "framing_claims": [],
+     "language_claims": [],
+     "actor_claims": [],
+     "cited_source_claims": []
+    },
+    {
+     "source_id": "the-guardian",
+     "article_ids": [
+      "776b7d770d2c"
+     ],
+     "framing_claims": [],
+     "language_claims": [],
+     "actor_claims": [],
+     "cited_source_claims": []
+    }
+   ],
+   "omissions": [
+    {
+     "id": "ev-e013046fa9-o1",
+     "fact": "Hezbollah confirmó que su jefe de estado mayor, Bilal Abu Issa, fue asesinado en un ataque israelí en el Monte Líbano el sábado",
+     "supporting_evidence_ids": [
+      "e-ab77309c8476-1"
+     ],
+     "compared_article_ids": [
+      "ce57c99192f1"
+     ],
+     "scope": "Texto completo extraído de los artículos comparados, publicados después de 2026-12-26T20:05:33+00:00; no contienen: Hezbollah, Bilal Abu Issa, Mount Lebanon, Saturday."
+    }
+   ],
    "figure_differences": [],
    "temporal_notes": [
     "Los artículos comparados se publicaron con hasta 22 h de diferencia (el primero, de Haaretz; el último, de El País). Una nota temprana y una crónica posterior no disponían de la misma información.",
     "No todos los textos están completos: de los artículos con texto parcial o sin texto no se deducen omisiones."
    ],
-   "highlight_claims": [],
-   "analysis_status": "sin_ia",
+   "highlight_claims": [
+    {
+     "id": "ev-e013046fa9-l1",
+     "text": "La Vanguardia describe a Hezbollah como \"un tumor\" y \"un cáncer\", un lenguaje que no aparece en los demás medios",
+     "evidence_ids": [
+      "e-ce57c99192f1-2"
+     ]
+    }
+   ],
+   "analysis_status": "completo",
    "matrix": {
     "diari-de-girona": "sin_coincidencias",
     "el-punt-avui-girona": "sin_coincidencias",
@@ -1173,7 +1354,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/mes-de-7000-morts-a-lrd-congo-per-lepidemia-de-lebola-que-ja-arriba-a-vuit-provincies-sera-llarga/noticia/3447177/",
      "title": "Més de 7.000 morts a l'RD Congo per l'epidèmia de l'Ebola, que ja arriba a vuit províncies: \"Serà llarga\"",
      "published_at": "2026-12-27T11:07:11+00:00",
-     "retrieved_at": "2026-12-28T00:18:36+00:00",
+     "retrieved_at": "2026-12-28T00:24:04+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1191,7 +1372,7 @@
      "final_url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
      "title": "Ebola cases soar to 14,000 in DR Congo",
      "published_at": "2026-12-27T18:01:45+00:00",
-     "retrieved_at": "2026-12-28T00:18:37+00:00",
+     "retrieved_at": "2026-12-28T00:24:05+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1209,7 +1390,7 @@
      "final_url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
      "published_at": "2026-12-23T09:34:19+00:00",
-     "retrieved_at": "2026-12-28T00:18:37+00:00",
+     "retrieved_at": "2026-12-28T00:24:05+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -1227,7 +1408,7 @@
      "final_url": "https://newsaf.cgtn.com/news/2026-12-23/Kenya-declares-end-of-Ebola-Bundibugyo-outbreak-1T6NYPysd3O/p.html",
      "title": "Kenya declares end of Ebola Bundibugyo outbreak",
      "published_at": "2026-12-23T13:22:55+00:00",
-     "retrieved_at": "2026-12-28T00:18:40+00:00",
+     "retrieved_at": "2026-12-28T00:24:08+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -1245,7 +1426,7 @@
      "final_url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7000/a-80297642?maca=en-rss-en-all-1573-xml-mrss",
      "title": "DR Congo: Ebola outbreak death toll tops 7,000",
      "published_at": "2026-12-26T10:48:00+00:00",
-     "retrieved_at": "2026-12-28T00:18:42+00:00",
+     "retrieved_at": "2026-12-28T00:24:10+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1263,7 +1444,7 @@
      "final_url": "https://es.euronews.com/2026/12/27/la-epidemia-de-ebola-en-la-republica-democratica-del-congo-ya-deja-mas-de-7000-muertos",
      "title": "La epidemia de ébola en la República Democrática del Congo ya deja más de 7.000 muertos",
      "published_at": "2026-12-27T20:26:55+00:00",
-     "retrieved_at": "2026-12-28T00:18:45+00:00",
+     "retrieved_at": "2026-12-28T00:24:13+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1272,7 +1453,7 @@
      "text_chars": 1269,
      "extraction_scope": "cuerpo_completo",
      "language": "es",
-     "analyzed": false
+     "analyzed": true
     },
     {
      "id": "76745ea93392",
@@ -1281,7 +1462,7 @@
      "final_url": "https://www.france24.com/es/video/20261221-rd-del-congo-ensaya-dos-nuevas-vacunas-contra-el-%C3%A9bola-ante-el-aumento-de-contagios",
      "title": "RD del Congo ensaya dos nuevas vacunas contra el ébola ante el aumento de contagios",
      "published_at": "2026-12-21T02:49:44+00:00",
-     "retrieved_at": "2026-12-28T00:18:45+00:00",
+     "retrieved_at": "2026-12-28T00:24:14+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -1299,7 +1480,7 @@
      "final_url": "https://www.lavanguardia.com/internacional/20261226/11717152/congo-afirma-numero-fallecidos-brote-ebola-supera-7-000.html",
      "title": "El Congo afirma que el número de fallecidos por el brote de ébola supera los 7.000",
      "published_at": "2026-12-26T12:43:01+00:00",
-     "retrieved_at": "2026-12-28T00:18:46+00:00",
+     "retrieved_at": "2026-12-28T00:24:14+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1308,7 +1489,7 @@
      "text_chars": 1587,
      "extraction_scope": "cuerpo_completo",
      "language": "es",
-     "analyzed": false
+     "analyzed": true
     },
     {
      "id": "5a3b93d83b4f",
@@ -1317,7 +1498,7 @@
      "final_url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
      "published_at": "2026-12-27T19:07:38+00:00",
-     "retrieved_at": "2026-12-28T00:18:46+00:00",
+     "retrieved_at": "2026-12-28T00:24:14+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1335,7 +1516,7 @@
      "final_url": "https://tass.com/society/2241679",
      "title": "Number of Ebola cases in DR Congo tops 14,000 — health ministry",
      "published_at": "2026-12-27T13:50:00+00:00",
-     "retrieved_at": "2026-12-28T00:18:47+00:00",
+     "retrieved_at": "2026-12-28T00:24:15+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1431,7 +1612,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/els-eua-reconeixen-exercicis-militars-prop-de-cuba-mentre-creix-la-tensio-amb-lhavana/noticia/3446758/",
      "title": "Els EUA reconeixen exercicis militars prop de Cuba mentre creix la tensió amb l'Havana",
      "published_at": "2026-12-22T21:34:52+00:00",
-     "retrieved_at": "2026-12-28T00:18:48+00:00",
+     "retrieved_at": "2026-12-28T00:24:16+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1449,7 +1630,7 @@
      "final_url": "https://www.abc.es/internacional/trump-afirma-estados-unidos-oportunidad-liberar-cuba-20261227225327-nt.html",
      "title": "Trump afirma que Estados Unidos tiene «la oportunidad de liberar Cuba»",
      "published_at": "2026-12-27T21:53:27+00:00",
-     "retrieved_at": "2026-12-28T00:18:49+00:00",
+     "retrieved_at": "2026-12-28T00:24:17+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -1467,7 +1648,7 @@
      "final_url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
      "title": "Is Trump planning to invade Cuba? What we know",
      "published_at": "2026-12-23T21:33:27+00:00",
-     "retrieved_at": "2026-12-28T00:18:52+00:00",
+     "retrieved_at": "2026-12-28T00:24:19+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1485,7 +1666,7 @@
      "final_url": "https://www.ara.cat/internacional/america/trump-refreda-l-atac-imminent-cuba-no-petroli_1_5953377.html",
      "title": "Trump refreda l’atac imminent contra Cuba: “No té petroli”",
      "published_at": "2026-12-24T17:06:35+00:00",
-     "retrieved_at": "2026-12-28T00:18:52+00:00",
+     "retrieved_at": "2026-12-28T00:24:19+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -1503,7 +1684,7 @@
      "final_url": "https://news.cgtn.com/news/2026-12-25/Trump-says-US-to-review-military-action-against-Cuba-in-coming-weeks-1T9Fi7IEGoE/p.html",
      "title": "Trump says US to review military action against Cuba in coming weeks",
      "published_at": "2026-12-25T01:56:36+00:00",
-     "retrieved_at": "2026-12-28T00:18:53+00:00",
+     "retrieved_at": "2026-12-28T00:24:20+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -1521,7 +1702,7 @@
      "final_url": "https://www.diaridegirona.cat/espanya-internacional/2026/12/25/trump-rebaixa-les-expectatives-d-137820531.html",
      "title": "Trump rebaixa les expectatives d’una intervenció militar a Cuba",
      "published_at": "2026-12-24T23:26:00+00:00",
-     "retrieved_at": "2026-12-28T00:18:55+00:00",
+     "retrieved_at": "2026-12-28T00:24:22+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "solo_titular",
@@ -1539,7 +1720,7 @@
      "final_url": "https://www.elmundo.es/internacional/2026/12/27/6b315cc1e4d4d85a7f8b4571.html",
      "title": "Trump acusa a La Habana de \"fabricar misiles y drones\" y afirma que EEUU tiene \"la oportunidad de liberar Cuba\"",
      "published_at": "2026-12-27T18:56:10+00:00",
-     "retrieved_at": "2026-12-28T00:18:55+00:00",
+     "retrieved_at": "2026-12-28T00:24:23+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
      "access_status": "completo",
@@ -1557,7 +1738,7 @@
      "final_url": "https://www.elnacional.cat/ca/internacional/trump-justifica-intervencio-cuba-qui-acusa-fabricar-drons-missils-tota-illa_1745607_102.html",
      "title": "Trump justifica una intervenció a Cuba, a qui acusa de fabricar \"drons i míssils\" per tota l'illa",
      "published_at": "2026-12-27T22:00:30+00:00",
-     "retrieved_at": "2026-12-28T00:18:56+00:00",
+     "retrieved_at": "2026-12-28T00:24:23+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1575,7 +1756,7 @@
      "final_url": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html",
      "title": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán",
      "published_at": "2026-12-27T21:21:53+00:00",
-     "retrieved_at": "2026-12-28T00:19:01+00:00",
+     "retrieved_at": "2026-12-28T00:24:26+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -1593,7 +1774,7 @@
      "final_url": "https://www.eldiario.es/internacional/trump-acusa-cuba-fabricar-misiles-drones-pais-justifica-accion-liberar-isla_1_13760982.html",
      "title": "Trump acusa a Cuba de fabricar \"misiles y drones por todo el país\" y justifica una acción para \"liberar\" la isla",
      "published_at": "2026-12-27T21:45:30+00:00",
-     "retrieved_at": "2026-12-28T00:19:01+00:00",
+     "retrieved_at": "2026-12-28T00:24:26+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1611,7 +1792,7 @@
      "final_url": "https://es.euronews.com/2026/12/27/diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-posible-agresion-militar-de-estados-uni",
      "title": "Díaz-Canel asegura que Cuba no se rendirá ante una posible agresión militar de Estados Unidos",
      "published_at": "2026-12-27T08:47:29+00:00",
-     "retrieved_at": "2026-12-28T00:19:01+00:00",
+     "retrieved_at": "2026-12-28T00:24:27+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1629,7 +1810,7 @@
      "final_url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba",
      "title": "En directo: \"Tenemos la oportunidad de liberar a Cuba\": Trump a 'Fox' en plena tensión con La Habana",
      "published_at": "2026-12-27T14:45:37+00:00",
-     "retrieved_at": "2026-12-28T00:19:02+00:00",
+     "retrieved_at": "2026-12-28T00:24:27+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1647,7 +1828,7 @@
      "final_url": "https://www.lavanguardia.com/internacional/20261226/11717355/diaz-canel-asegura-habra-rendicion-sorpresas-cuba-amenazas-ee-uu.html",
      "title": "Díaz-Canel asegura que no habrá “rendición, ni sorpresas” en Cuba tras amenazas de EE.UU.",
      "published_at": "2026-12-26T22:21:13+00:00",
-     "retrieved_at": "2026-12-28T00:19:02+00:00",
+     "retrieved_at": "2026-12-28T00:24:27+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1665,7 +1846,7 @@
      "final_url": "https://rt-english.com/news/650582-trump-teases-decision-cuba/",
      "title": "Trump teases decision on Cuba operation in ‘next couple of weeks’",
      "published_at": "2026-12-25T21:25:11+00:00",
-     "retrieved_at": "2026-12-28T00:19:02+00:00",
+     "retrieved_at": "2026-12-28T00:24:27+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1683,7 +1864,7 @@
      "final_url": "https://tass.com/world/2241013",
      "title": "US unlikely to invade Cuba in 2027, says Havana’s envoy to UN",
      "published_at": "2026-12-25T08:39:53+00:00",
-     "retrieved_at": "2026-12-28T00:19:03+00:00",
+     "retrieved_at": "2026-12-28T00:24:28+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -1701,7 +1882,7 @@
      "final_url": "https://www.tehrantimes.com/news/533541/Possible-imminent-US-invasion-of-Cuba-at-Rubio-s-urging",
      "title": "Possible imminent US invasion of Cuba at Rubio’s urging",
      "published_at": "2026-12-27T17:52:10+00:00",
-     "retrieved_at": "2026-12-28T00:19:05+00:00",
+     "retrieved_at": "2026-12-28T00:24:29+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1719,7 +1900,7 @@
      "final_url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
      "published_at": "2026-12-27T19:52:14+00:00",
-     "retrieved_at": "2026-12-28T00:19:09+00:00",
+     "retrieved_at": "2026-12-28T00:24:33+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1808,7 +1989,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/almenys-56-soldats-morts-i-145-ferits-en-un-atac-de-boko-haram-al-txad-a-la-frontera-amb-el-niger/noticia/3447125/",
      "title": "Almenys 56 soldats morts i 145 ferits en un atac de Boko Haram al Txad, a la frontera amb el Níger",
      "published_at": "2026-12-26T10:05:28+00:00",
-     "retrieved_at": "2026-12-28T00:19:09+00:00",
+     "retrieved_at": "2026-12-28T00:24:33+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1826,7 +2007,7 @@
      "final_url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
      "title": "Chad says 56 soldiers killed in Boko Haram attack",
      "published_at": "2026-12-26T09:08:28+00:00",
-     "retrieved_at": "2026-12-28T00:19:10+00:00",
+     "retrieved_at": "2026-12-28T00:24:34+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1844,7 +2025,7 @@
      "final_url": "https://www.ara.cat/internacional/africa/grup-terrorista-boko-haram-mata-56-soldats-txad_25_5954096.html",
      "title": "El grup terrorista Boko Haram mata 56 soldats del Txad",
      "published_at": "2026-12-26T09:57:39+00:00",
-     "retrieved_at": "2026-12-28T00:19:10+00:00",
+     "retrieved_at": "2026-12-28T00:24:34+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -1862,7 +2043,7 @@
      "final_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
      "published_at": "2026-12-26T08:34:20+00:00",
-     "retrieved_at": "2026-12-28T00:19:11+00:00",
+     "retrieved_at": "2026-12-28T00:24:35+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -1880,7 +2061,7 @@
      "final_url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
      "published_at": "2026-12-26T09:45:00+00:00",
-     "retrieved_at": "2026-12-28T00:19:11+00:00",
+     "retrieved_at": "2026-12-28T00:24:35+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1898,7 +2079,7 @@
      "final_url": "https://es.euronews.com/2026/12/26/un-ataque-de-boko-haram-en-el-lago-chad-mata-a-56-soldados-chadianos-y-deja-145-heridos",
      "title": "Un ataque de Boko Haram en el lago Chad mata a 56 soldados chadianos y deja 145 heridos",
      "published_at": "2026-12-26T16:27:22+00:00",
-     "retrieved_at": "2026-12-28T00:19:12+00:00",
+     "retrieved_at": "2026-12-28T00:24:38+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1916,7 +2097,7 @@
      "final_url": "https://www.lavanguardia.com/internacional/20261226/11717105/boko-haram-mata-soldados-chad.html",
      "title": "Boko Haram mata a 56 soldados y hiere a 145 en Chad",
      "published_at": "2026-12-26T09:27:17+00:00",
-     "retrieved_at": "2026-12-28T00:19:13+00:00",
+     "retrieved_at": "2026-12-28T00:24:38+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1934,7 +2115,7 @@
      "final_url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
      "title": "Boko Haram attack kills dozens of Chadian soldiers",
      "published_at": "2026-12-26T11:32:03+00:00",
-     "retrieved_at": "2026-12-28T00:19:13+00:00",
+     "retrieved_at": "2026-12-28T00:24:38+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -1952,7 +2133,7 @@
      "final_url": "https://www.tehrantimes.com/news/533495/Boko-Haram-kills-56-soldiers-in-Chad-army",
      "title": "Boko Haram kills 56 soldiers in Chad: army",
      "published_at": "2026-12-26T14:11:53+00:00",
-     "retrieved_at": "2026-12-28T00:19:14+00:00",
+     "retrieved_at": "2026-12-28T00:24:39+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -1970,7 +2151,7 @@
      "final_url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
      "published_at": "2026-12-26T07:15:27+00:00",
-     "retrieved_at": "2026-12-28T00:19:15+00:00",
+     "retrieved_at": "2026-12-28T00:24:40+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2057,7 +2238,7 @@
      "final_url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
      "published_at": "2026-12-23T01:49:45+00:00",
-     "retrieved_at": "2026-12-28T00:19:15+00:00",
+     "retrieved_at": "2026-12-28T00:24:40+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2075,7 +2256,7 @@
      "final_url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
      "published_at": "2026-12-23T02:16:02+00:00",
-     "retrieved_at": "2026-12-28T00:19:16+00:00",
+     "retrieved_at": "2026-12-28T00:24:41+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -2093,7 +2274,7 @@
      "final_url": "https://news.cgtn.com/news/2026-12-23/news-1T6e3pxrXGg/p.html",
      "title": "Trump says no immediate plan to strike Iran after talks with Eisenkot",
      "published_at": "2026-12-22T23:33:33+00:00",
-     "retrieved_at": "2026-12-28T00:19:16+00:00",
+     "retrieved_at": "2026-12-28T00:24:41+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -2111,7 +2292,7 @@
      "final_url": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-xml-mrss",
      "title": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks",
      "published_at": "2026-12-22T22:22:00+00:00",
-     "retrieved_at": "2026-12-28T00:19:16+00:00",
+     "retrieved_at": "2026-12-28T00:24:41+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2129,7 +2310,7 @@
      "final_url": "https://www.eldiario.es/internacional/trump-reconoce-primer-ministro-israeli-eisenkot-no-pasos-seguir-iran-no-plan-inmediato-absoluto_1_13754963.html",
      "title": "Trump reconoce ante el primer ministro israelí Eisenkot que no sabe qué pasos seguir con Irán: \"No tenemos ningún plan inmediato en absoluto\"",
      "published_at": "2026-12-23T01:23:16+00:00",
-     "retrieved_at": "2026-12-28T00:19:17+00:00",
+     "retrieved_at": "2026-12-28T00:24:41+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2147,7 +2328,7 @@
      "final_url": "https://es.euronews.com/2026/12/23/trump-descarta-por-ahora-una-ofensiva-conjunta-contra-iran-tras-reunirse-con-eisenkot",
      "title": "Trump descarta por ahora una ofensiva conjunta contra Irán tras reunirse con Eisenkot",
      "published_at": "2026-12-23T06:38:59+00:00",
-     "retrieved_at": "2026-12-28T00:19:18+00:00",
+     "retrieved_at": "2026-12-28T00:24:43+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2165,7 +2346,7 @@
      "final_url": "https://www.lavanguardia.com/internacional/20261223/11715386/trump-descarta-plan-inmediato-sobre-iran-reunirse-eisenkot.html",
      "title": "Trump descarta un “plan inmediato” sobre Irán tras reunirse con Eisenkot",
      "published_at": "2026-12-22T23:58:58+00:00",
-     "retrieved_at": "2026-12-28T00:19:18+00:00",
+     "retrieved_at": "2026-12-28T00:24:43+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2183,7 +2364,7 @@
      "final_url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
      "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
      "published_at": "2026-12-23T06:11:14+00:00",
-     "retrieved_at": "2026-12-28T00:19:18+00:00",
+     "retrieved_at": "2026-12-28T00:24:43+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2201,7 +2382,7 @@
      "final_url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
      "published_at": "2026-12-22T22:55:51+00:00",
-     "retrieved_at": "2026-12-28T00:19:19+00:00",
+     "retrieved_at": "2026-12-28T00:24:43+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2292,7 +2473,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/quinze-motius-i-films-que-demostren-que-clint-eastwood-va-ser-un-dels-grans-del-cinema/noticia/3446858/",
      "title": "Quinze motius (i films) que demostren que Clint Eastwood va ser un dels grans del cinema",
      "published_at": "2026-12-23T17:51:32+00:00",
-     "retrieved_at": "2026-12-28T00:19:19+00:00",
+     "retrieved_at": "2026-12-28T00:24:44+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2310,7 +2491,7 @@
      "final_url": "https://www.abc.es/play/series/clint-eastwood-20261224154208-nt.html",
      "title": "Clint Eastwood, personajes que dicen poco; director que decía mucho",
      "published_at": "2026-12-24T15:56:12+00:00",
-     "retrieved_at": "2026-12-28T00:19:20+00:00",
+     "retrieved_at": "2026-12-28T00:24:45+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2328,7 +2509,7 @@
      "final_url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
      "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
      "published_at": "2026-12-23T05:32:08+00:00",
-     "retrieved_at": "2026-12-28T00:19:20+00:00",
+     "retrieved_at": "2026-12-28T00:24:46+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2346,7 +2527,7 @@
      "final_url": "https://www.ara.cat/cultura/cinema/mor-clint-eastwood-llegenda-cinema-als-96-anys_1_5951966.html",
      "title": "Mor Clint Eastwood, l’últim ‘cowboy’ de Hollywood",
      "published_at": "2026-12-23T05:57:01+00:00",
-     "retrieved_at": "2026-12-28T00:19:20+00:00",
+     "retrieved_at": "2026-12-28T00:24:46+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -2364,7 +2545,7 @@
      "final_url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o",
      "title": "The complicated politics of Clint Eastwood",
      "published_at": "2026-12-23T22:56:45+00:00",
-     "retrieved_at": "2026-12-28T00:19:21+00:00",
+     "retrieved_at": "2026-12-28T00:24:46+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -2382,7 +2563,7 @@
      "final_url": "https://www.diaridegirona.cat/videos/cultura/2026/12/23/video-mor-clint-eastwood-llegenda-137781296.html",
      "title": "Vídeo | Mor Clint Eastwood, llegenda del cinema, als 96 anys",
      "published_at": "2026-12-23T10:55:41+00:00",
-     "retrieved_at": "2026-12-28T00:19:21+00:00",
+     "retrieved_at": "2026-12-28T00:24:47+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "solo_titular",
@@ -2400,7 +2581,7 @@
      "final_url": "https://www.dw.com/en/hollywood-star-clint-eastwood-obituary/a-80283173?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Clint Eastwood, Hollywood star and director, dies at 96",
      "published_at": "2026-12-23T07:57:00+00:00",
-     "retrieved_at": "2026-12-28T00:19:21+00:00",
+     "retrieved_at": "2026-12-28T00:24:47+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2418,7 +2599,7 @@
      "final_url": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b92ebe9cf4abc6b8b45d8.html",
      "title": "Clint Eastwood y su estrecha relación con España: de 'Por un puñado de dólares' a 'El bueno, el feo y el malo', los rodajes en nuestro país que lo convirtieron en una leyenda",
      "published_at": "2026-12-23T21:34:12+00:00",
-     "retrieved_at": "2026-12-28T00:19:22+00:00",
+     "retrieved_at": "2026-12-28T00:24:48+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
      "access_status": "parcial",
@@ -2436,7 +2617,7 @@
      "final_url": "https://www.elnacional.cat/ca/cultura/pellicules-imprescindibles-clint-eastwood-ultim-cowboy-cineasta-classic_1744254_102.html",
      "title": "Les pel·lícules imprescindibles de Clint Eastwood, l'últim 'cowboy' i cineasta clàssic",
      "published_at": "2026-12-23T09:12:17+00:00",
-     "retrieved_at": "2026-12-28T00:19:23+00:00",
+     "retrieved_at": "2026-12-28T00:24:48+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2454,7 +2635,7 @@
      "final_url": "https://elpais.com/cultura/2026-12-23/con-clint-eastwood-y-un-punado-de-pesetas-por-madrid.html",
      "title": "Con Clint Eastwood y un puñado de pesetas por Madrid",
      "published_at": "2026-12-23T12:16:56+00:00",
-     "retrieved_at": "2026-12-28T00:19:23+00:00",
+     "retrieved_at": "2026-12-28T00:24:48+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -2472,7 +2653,7 @@
      "final_url": "https://www.eldiario.es/cultura/cine/clint-eastwood-ultimo-hombre-oeste_129_13757341.html",
      "title": "Clint Eastwood, el último hombre del Oeste",
      "published_at": "2026-12-23T19:31:47+00:00",
-     "retrieved_at": "2026-12-28T00:19:23+00:00",
+     "retrieved_at": "2026-12-28T00:24:48+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2490,7 +2671,7 @@
      "final_url": "https://es.euronews.com/2026/12/23/clint-eastwood-icono-de-hollywood-muere-a-los-96-anos",
      "title": "Clint Eastwood, leyenda de Hollywood, muere a los 96 años",
      "published_at": "2026-12-23T03:43:22+00:00",
-     "retrieved_at": "2026-12-28T00:19:24+00:00",
+     "retrieved_at": "2026-12-28T00:24:49+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2508,7 +2689,7 @@
      "final_url": "https://www.france24.com/es/video/20261223-adi%C3%B3s-a-una-de-las-leyendas-de-hollywood-falleci%C3%B3-clint-eastwood-a-los-96-a%C3%B1os",
      "title": "Adiós a una de las leyendas de Hollywood: falleció Clint Eastwood a los 96 años",
      "published_at": "2026-12-23T21:00:28+00:00",
-     "retrieved_at": "2026-12-28T00:19:24+00:00",
+     "retrieved_at": "2026-12-28T00:24:49+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -2526,7 +2707,7 @@
      "final_url": "https://www.lavanguardia.com/deportes/20261225/11716479/lecciones-clint-eastwood.html",
      "title": "Las lecciones de Clint Eastwood",
      "published_at": "2026-12-25T05:00:00+00:00",
-     "retrieved_at": "2026-12-28T00:19:25+00:00",
+     "retrieved_at": "2026-12-28T00:24:51+00:00",
      "genre": "opinion",
      "genre_basis": "declarado: OpinionNewsArticle",
      "access_status": "parcial",
@@ -2544,7 +2725,7 @@
      "final_url": "https://tass.com/society/2239697",
      "title": "Hollywood icon Clint Eastwood dies at 96 — NYT",
      "published_at": "2026-12-23T02:26:01+00:00",
-     "retrieved_at": "2026-12-28T00:19:25+00:00",
+     "retrieved_at": "2026-12-28T00:24:51+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -2562,7 +2743,7 @@
      "final_url": "https://www.theguardian.com/us-news/2026/dec/23/first-thing-hollywood-mourns-death-of-screen-legend-clint-eastwood",
      "title": "Hollywood mourns death of screen legend Clint Eastwood | First Thing",
      "published_at": "2026-12-23T11:49:14+00:00",
-     "retrieved_at": "2026-12-28T00:19:27+00:00",
+     "retrieved_at": "2026-12-28T00:24:52+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2624,6 +2805,7 @@
    "source_ids": [
     "3cat-324",
     "al-jazeera",
+    "ara",
     "bbc-news",
     "dw",
     "el-mundo",
@@ -2652,7 +2834,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/almenys-21-morts-en-una-allau-humana-a-lentrada-dun-concert-al-camerun/noticia/3447215/",
      "title": "Almenys 21 morts en una allau humana a l'entrada d'un concert al Camerun",
      "published_at": "2026-12-27T18:19:14+00:00",
-     "retrieved_at": "2026-12-28T00:19:27+00:00",
+     "retrieved_at": "2026-12-28T00:24:52+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2670,7 +2852,7 @@
      "final_url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
      "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
      "published_at": "2026-12-27T15:21:37+00:00",
-     "retrieved_at": "2026-12-28T00:19:28+00:00",
+     "retrieved_at": "2026-12-28T00:24:53+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2682,13 +2864,31 @@
      "analyzed": false
     },
     {
+     "id": "85e1862f5f89",
+     "source_id": "ara",
+     "url": "https://www.ara.cat/internacional/21-persones-mortes-allau-humana-l-entrada-d-concert-camerun_25_5954972.html",
+     "final_url": "https://www.ara.cat/internacional/21-persones-mortes-allau-humana-l-entrada-d-concert-camerun_25_5954972.html",
+     "title": "21 persones mortes en una allau humana a l’entrada d’un concert al Camerun",
+     "published_at": "2026-12-27T17:31:40+00:00",
+     "retrieved_at": "2026-12-28T00:24:53+00:00",
+     "genre": "noticia",
+     "genre_basis": "declarado: NewsArticle",
+     "access_status": "parcial",
+     "access_reason": "texto corto (238 caracteres, articleBody)",
+     "text_hash": "sha256:25aab7b1626a56b122483d2e65e4e4001799b3363080b101346483d4806c247d",
+     "text_chars": 238,
+     "extraction_scope": "cuerpo_parcial",
+     "language": "ca",
+     "analyzed": false
+    },
+    {
      "id": "ceb6a2011b98",
      "source_id": "bbc-news",
      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
      "final_url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
      "published_at": "2026-12-27T04:12:33+00:00",
-     "retrieved_at": "2026-12-28T00:19:28+00:00",
+     "retrieved_at": "2026-12-28T00:24:53+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -2706,7 +2906,7 @@
      "final_url": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-xml-mrss",
      "title": "Cameroon: Many killed in Tiakola concert crush",
      "published_at": "2026-12-27T17:10:00+00:00",
-     "retrieved_at": "2026-12-28T00:19:29+00:00",
+     "retrieved_at": "2026-12-28T00:24:53+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2724,7 +2924,7 @@
      "final_url": "https://www.elmundo.es/internacional/2026/12/27/6b30af1a21efa0fd328b4594.html",
      "title": "Al menos 21 personas mueren por aglomeraciones en los accesos a un concierto en Camerún",
      "published_at": "2026-12-27T06:24:49+00:00",
-     "retrieved_at": "2026-12-28T00:19:29+00:00",
+     "retrieved_at": "2026-12-28T00:24:54+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle/ReportageNewsArticle",
      "access_status": "completo",
@@ -2742,7 +2942,7 @@
      "final_url": "https://www.elnacional.cat/ca/internacional/bogeria-raper-tiakola-camerun-provoca-mort-almenys-21-persones-en-allau-humana_1745595_102.html",
      "title": "La bogeria pel raper Tiakola al Camerun provoca la mort d'almenys 21 persones en una allau humana",
      "published_at": "2026-12-27T20:29:33+00:00",
-     "retrieved_at": "2026-12-28T00:19:29+00:00",
+     "retrieved_at": "2026-12-28T00:24:54+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2760,7 +2960,7 @@
      "final_url": "https://es.euronews.com/2026/12/27/al-menos-9-muertos-en-una-avalancha-ante-concierto-de-tiakola-en-camerun",
      "title": "Al menos 21 muertos en una estampida durante un concierto en Camerún",
      "published_at": "2026-12-27T14:37:36+00:00",
-     "retrieved_at": "2026-12-28T00:19:30+00:00",
+     "retrieved_at": "2026-12-28T00:24:54+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2778,7 +2978,7 @@
      "final_url": "https://www.france24.com/es/%C3%A1frica/20261227-una-estampida-en-un-concierto-en-la-capital-de-camer%C3%BAn-deja-decenas-de-muertos",
      "title": "Una estampida en un concierto en la capital de Camerún deja decenas de muertos",
      "published_at": "2026-12-27T16:30:31+00:00",
-     "retrieved_at": "2026-12-28T00:19:30+00:00",
+     "retrieved_at": "2026-12-28T00:24:54+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2796,7 +2996,7 @@
      "final_url": "https://www.lavanguardia.com/internacional/20261227/11717600/nueve-muertas-camerun-concierto-rapero-tiakola.html",
      "title": "Al menos 21 muertos y 31 heridos en Camerún antes del concierto del rapero Tiakola",
      "published_at": "2026-12-27T09:58:45+00:00",
-     "retrieved_at": "2026-12-28T00:19:30+00:00",
+     "retrieved_at": "2026-12-28T00:24:55+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2814,7 +3014,7 @@
      "final_url": "https://tass.com/world/2241717",
      "title": "Over 20 people killed in concert stampede in Cameroon — authorities",
      "published_at": "2026-12-27T18:15:29+00:00",
-     "retrieved_at": "2026-12-28T00:19:31+00:00",
+     "retrieved_at": "2026-12-28T00:24:55+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -2832,7 +3032,7 @@
      "final_url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
      "published_at": "2026-12-27T16:48:23+00:00",
-     "retrieved_at": "2026-12-28T00:19:33+00:00",
+     "retrieved_at": "2026-12-28T00:24:56+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2859,7 +3059,7 @@
     "el-punt-avui-girona": "sin_coincidencias",
     "3cat-324": "encontrada",
     "la-vanguardia": "encontrada",
-    "ara": "sin_coincidencias",
+    "ara": "parcial",
     "el-periodico": "sin_coincidencias",
     "el-nacional": "encontrada",
     "el-pais": "sin_coincidencias",
@@ -2921,7 +3121,7 @@
      "final_url": "https://www.3cat.cat/3catinfo/spacex-fa-historia-amb-la-primera-recuperacio-completa-del-coet-starship/noticia/3446753/",
      "title": "SpaceX fa història amb la primera recuperació completa del coet Starship",
      "published_at": "2026-12-22T19:58:20+00:00",
-     "retrieved_at": "2026-12-28T00:19:33+00:00",
+     "retrieved_at": "2026-12-28T00:24:56+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2939,7 +3139,7 @@
      "final_url": "https://www.abc.es/ciencia/spacex-intenta-atrapar-vuelo-nave-starship-doblete-20261222163238-nt.html",
      "title": "SpaceX hace historia y recupera entero su cohete orbital Starship por primera vez",
      "published_at": "2026-12-22T16:03:33+00:00",
-     "retrieved_at": "2026-12-28T00:19:33+00:00",
+     "retrieved_at": "2026-12-28T00:24:57+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -2957,7 +3157,7 @@
      "final_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
      "title": "SpaceX completes historic double-catch of orbital rocket",
      "published_at": "2026-12-23T00:47:26+00:00",
-     "retrieved_at": "2026-12-28T00:19:34+00:00",
+     "retrieved_at": "2026-12-28T00:24:57+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -2975,7 +3175,7 @@
      "final_url": "https://www.ara.cat/ciencia-medi-ambient/fita-aeroespacial-starship-coet-orbital-torna-cop-sencer-terra_1_5951885.html",
      "title": "Fita aeroespacial de Starship: un coet orbital torna per primer cop sencer a la Terra",
      "published_at": "2026-12-22T21:26:14+00:00",
-     "retrieved_at": "2026-12-28T00:19:34+00:00",
+     "retrieved_at": "2026-12-28T00:24:58+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -2993,7 +3193,7 @@
      "final_url": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
      "title": "SpaceX makes historic double catch of Starship rocket",
      "published_at": "2026-12-22T20:13:34+00:00",
-     "retrieved_at": "2026-12-28T00:19:34+00:00",
+     "retrieved_at": "2026-12-28T00:24:58+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -3011,7 +3211,7 @@
      "final_url": "https://news.cgtn.com/news/2026-12-22/SpaceX-catches-Starship-booster-in-16th-flight-test-1T4UbD5UlXO/p.html",
      "title": "SpaceX catches Starship booster in 16th flight test",
      "published_at": "2026-12-22T04:55:38+00:00",
-     "retrieved_at": "2026-12-28T00:19:35+00:00",
+     "retrieved_at": "2026-12-28T00:24:59+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: ReportageNewsArticle",
      "access_status": "completo",
@@ -3029,7 +3229,7 @@
      "final_url": "https://www.elnacional.cat/ca/tecnologia/spacex-fa-historia-starship-recupera-primera-vegada-dues-etapes-coet-orbital_1744326_102.html",
      "title": "SpaceX fa història amb Starship: recupera per primera vegada les dues etapes d'un coet orbital",
      "published_at": "2026-12-23T09:46:08+00:00",
-     "retrieved_at": "2026-12-28T00:19:35+00:00",
+     "retrieved_at": "2026-12-28T00:24:59+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -3047,7 +3247,7 @@
      "final_url": "https://elpais.com/ciencia/2026-12-22/regreso-de-la-nave-starship-de-spacex-decimosexto-vuelo-de-prueba-de-elon-musk.html",
      "title": "Starship hace historia: es el primer cohete orbital que regresa entero a la Tierra",
      "published_at": "2026-12-22T17:45:36+00:00",
-     "retrieved_at": "2026-12-28T00:19:35+00:00",
+     "retrieved_at": "2026-12-28T00:24:59+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "inaccesible",
@@ -3065,7 +3265,7 @@
      "final_url": "https://es.euronews.com/video/2026/12/23/spacex-recupera-por-primera-vez-las-dos-etapas-del-cohete-starship",
      "title": "SpaceX recupera por primera vez las dos piezas del cohete Starship",
      "published_at": "2026-12-23T08:49:18+00:00",
-     "retrieved_at": "2026-12-28T00:19:35+00:00",
+     "retrieved_at": "2026-12-28T00:24:59+00:00",
      "genre": "no_verificado",
      "genre_basis": null,
      "access_status": "parcial",
@@ -3083,7 +3283,7 @@
      "final_url": "https://www.lavanguardia.com/vida/20261224/11715981/starship-primer-cohete-rehutilizable-mira-marte-diez-veinte-anos-llevar-humanos.html",
      "title": "Starship, el primer cohete reutilizable que mira hacia Marte: “En diez o veinte años podría llevar humanos”",
      "published_at": "2026-12-24T05:00:00+00:00",
-     "retrieved_at": "2026-12-28T00:19:36+00:00",
+     "retrieved_at": "2026-12-28T00:25:00+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "completo",
@@ -3101,7 +3301,7 @@
      "final_url": "https://tass.com/science/2239085",
      "title": "SpaceX implemented 16th test launch of Starship",
      "published_at": "2026-12-21T23:55:42+00:00",
-     "retrieved_at": "2026-12-28T00:19:36+00:00",
+     "retrieved_at": "2026-12-28T00:25:00+00:00",
      "genre": "noticia",
      "genre_basis": "declarado: NewsArticle",
      "access_status": "parcial",
@@ -3161,7 +3361,7 @@
     "bbc-news",
     "tehran-times"
    ],
-   "description": "Sin artículos en la muestra sobre «Hezbolá entierra en medio de una demostración de fuerza a su jefe militar, asesinado por Israel» de: BBC News (GB), Tehran Times (IR). La fuente sí tenía titulares capturados en esas fechas."
+   "description": "Sin artículos en la muestra sobre «Israel mata al jefe del Estado Mayor de Hezbollah en ataque cerca de Beirut» de: BBC News (GB), Tehran Times (IR). La fuente sí tenía titulares capturados en esas fechas."
   },
   {
    "event_id": "ev-339bf42e1a",
@@ -3274,14 +3474,14 @@
  "api_limits": {
   "x-ratelimit-limit-requests": "100",
   "x-ratelimit-limit-tokens": "8000",
-  "x-ratelimit-remaining-requests": "87",
-  "x-ratelimit-remaining-tokens": "1708",
-  "x-ratelimit-reset-requests": "3h7m12s",
-  "x-ratelimit-reset-tokens": "47.19s"
+  "x-ratelimit-remaining-requests": "78",
+  "x-ratelimit-remaining-tokens": "1918",
+  "x-ratelimit-reset-requests": "5h16m48s",
+  "x-ratelimit-reset-tokens": "45.615s"
  },
  "token_usage": {
-  "tokens": 8755,
-  "requests": 14,
-  "cache_hits": 1
+  "tokens": 13274,
+  "requests": 16,
+  "cache_hits": 4
  }
 }
