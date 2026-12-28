@@ -142,7 +142,8 @@
 },
 "el-punt-avui-girona": {
 "error": {
-"2026-12-28T00": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-28T00": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-28T01": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-27T23",
@@ -180,7 +181,7 @@
 "2026-12-28T01"
 ],
 "rss_desde": "2026-12-26T20:19:47+00:00",
-"rss_hasta": "2026-12-28T00:57:55+00:00"
+"rss_hasta": "2026-12-28T01:02:02+00:00"
 },
 "global-times": {
 "error": {},
