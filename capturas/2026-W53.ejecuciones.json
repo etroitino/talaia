@@ -58,7 +58,7 @@
 "2026-12-28T06"
 ],
 "rss_desde": "2022-05-13T13:56:22+00:00",
-"rss_hasta": "2026-12-28T06:01:05+00:00"
+"rss_hasta": "2026-12-28T06:15:15+00:00"
 },
 "bbc-news": {
 "error": {},
@@ -208,7 +208,7 @@
 "2026-12-28T06"
 ],
 "rss_desde": "2026-12-24T04:00:57+00:00",
-"rss_hasta": "2026-12-27T12:44:54+00:00"
+"rss_hasta": "2026-12-28T05:16:00+00:00"
 },
 "el-punt-avui-girona": {
 "error": {
@@ -216,7 +216,8 @@
 "2026-12-28T01": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-28T02": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-28T03": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-28T05": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-28T05": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-28T06": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-27T23",
