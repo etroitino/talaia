@@ -56,7 +56,7 @@
 "2026-12-28T20"
 ],
 "rss_desde": "2026-12-27T12:21:12+00:00",
-"rss_hasta": "2026-12-28T19:47:38+00:00"
+"rss_hasta": "2026-12-28T19:56:36+00:00"
 },
 "al-jazeera": {
 "error": {},
@@ -346,7 +346,7 @@
 "2026-12-28T20"
 ],
 "rss_desde": "2026-12-25T04:30:00+00:00",
-"rss_hasta": "2026-12-28T20:00:00+00:00"
+"rss_hasta": "2026-12-28T20:13:11+00:00"
 },
 "el-pais": {
 "error": {},
@@ -375,7 +375,7 @@
 "2026-12-28T20"
 ],
 "rss_desde": "2026-12-14T09:00:29+00:00",
-"rss_hasta": "2026-12-28T19:56:54+00:00"
+"rss_hasta": "2026-12-28T20:10:56+00:00"
 },
 "el-periodico": {
 "error": {},
@@ -419,7 +419,8 @@
 "2026-12-28T10": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-28T12": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-28T16": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-28T17": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-28T17": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-28T20": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-27T23",
@@ -475,7 +476,7 @@
 "2026-12-28T20"
 ],
 "rss_desde": "2026-10-04T10:42:43+00:00",
-"rss_hasta": "2026-12-28T19:14:11+00:00"
+"rss_hasta": "2026-12-28T20:06:20+00:00"
 },
 "euronews": {
 "error": {},
@@ -504,7 +505,7 @@
 "2026-12-28T20"
 ],
 "rss_desde": "2026-12-26T10:01:59+00:00",
-"rss_hasta": "2026-12-28T19:55:20+00:00"
+"rss_hasta": "2026-12-28T20:08:59+00:00"
 },
 "france-24": {
 "error": {
@@ -547,7 +548,7 @@
 "2026-12-28T20"
 ],
 "rss_desde": "2026-12-26T20:19:47+00:00",
-"rss_hasta": "2026-12-28T19:25:11+00:00"
+"rss_hasta": "2026-12-28T20:09:14+00:00"
 },
 "global-times": {
 "error": {},
@@ -779,7 +780,7 @@
 "2026-12-28T20"
 ],
 "rss_desde": "2026-12-19T08:34:16+00:00",
-"rss_hasta": "2026-12-28T16:12:30+00:00"
+"rss_hasta": "2026-12-28T20:06:36+00:00"
 },
 "rtve": {
 "error": {},
@@ -837,7 +838,7 @@
 "2026-12-28T20"
 ],
 "rss_desde": "2026-12-26T23:10:01+00:00",
-"rss_hasta": "2026-12-28T19:55:52+00:00"
+"rss_hasta": "2026-12-28T20:14:11+00:00"
 },
 "tehran-times": {
 "error": {},
@@ -895,7 +896,7 @@
 "2026-12-28T20"
 ],
 "rss_desde": "2026-12-23T06:00:25+00:00",
-"rss_hasta": "2026-12-28T19:41:14+00:00"
+"rss_hasta": "2026-12-28T20:02:43+00:00"
 },
 "verificat": {
 "error": {},
