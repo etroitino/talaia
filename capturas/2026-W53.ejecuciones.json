@@ -163,7 +163,7 @@
 "2026-12-29T00"
 ],
 "rss_desde": "2026-12-25T00:09:13+00:00",
-"rss_hasta": "2026-12-28T20:28:25+00:00"
+"rss_hasta": "2026-12-29T00:08:40+00:00"
 },
 "cgtn": {
 "error": {},
@@ -229,7 +229,7 @@
 "2026-12-29T00"
 ],
 "rss_desde": "2026-12-27T15:01:01+00:00",
-"rss_hasta": "2026-12-28T23:10:26+00:00"
+"rss_hasta": "2026-12-28T23:59:57+00:00"
 },
 "dw": {
 "error": {},
@@ -476,7 +476,8 @@
 "2026-12-28T12": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-28T16": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-28T17": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-28T20": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-28T20": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-29T00": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-27T23",
@@ -540,7 +541,7 @@
 "2026-12-29T00"
 ],
 "rss_desde": "2026-10-04T10:42:43+00:00",
-"rss_hasta": "2026-12-28T20:06:20+00:00"
+"rss_hasta": "2026-12-29T00:01:34+00:00"
 },
 "euronews": {
 "error": {},
@@ -622,7 +623,7 @@
 "2026-12-29T00"
 ],
 "rss_desde": "2026-12-26T20:19:47+00:00",
-"rss_hasta": "2026-12-28T22:47:33+00:00"
+"rss_hasta": "2026-12-29T00:03:37+00:00"
 },
 "global-times": {
 "error": {},
@@ -952,7 +953,7 @@
 "2026-12-29T00"
 ],
 "rss_desde": "2026-12-26T23:10:01+00:00",
-"rss_hasta": "2026-12-28T23:55:28+00:00"
+"rss_hasta": "2026-12-29T00:06:32+00:00"
 },
 "tehran-times": {
 "error": {},
