@@ -74,7 +74,7 @@
 "2026-12-29T05"
 ],
 "rss_desde": "2026-12-27T12:21:12+00:00",
-"rss_hasta": "2026-12-29T03:00:00+00:00"
+"rss_hasta": "2026-12-29T05:09:40+00:00"
 },
 "al-jazeera": {
 "error": {},
@@ -150,7 +150,7 @@
 "2026-12-29T05"
 ],
 "rss_desde": "2022-05-13T13:56:22+00:00",
-"rss_hasta": "2026-12-28T22:59:55+00:00"
+"rss_hasta": "2026-12-29T05:00:56+00:00"
 },
 "bbc-news": {
 "error": {},
@@ -264,7 +264,7 @@
 "2026-12-29T05"
 ],
 "rss_desde": "2026-12-27T15:01:01+00:00",
-"rss_hasta": "2026-12-29T01:46:52+00:00"
+"rss_hasta": "2026-12-29T05:00:06+00:00"
 },
 "dw": {
 "error": {},
@@ -492,7 +492,7 @@
 "2026-12-29T05"
 ],
 "rss_desde": "2026-12-14T09:00:29+00:00",
-"rss_hasta": "2026-12-29T04:15:00+00:00"
+"rss_hasta": "2026-12-29T05:01:00+00:00"
 },
 "el-periodico": {
 "error": {},
@@ -530,7 +530,7 @@
 "2026-12-29T05"
 ],
 "rss_desde": "2026-12-24T04:00:57+00:00",
-"rss_hasta": "2026-12-28T17:31:36+00:00"
+"rss_hasta": "2026-12-29T04:00:32+00:00"
 },
 "el-punt-avui-girona": {
 "error": {
@@ -550,7 +550,8 @@
 "2026-12-29T00": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-29T01": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-29T02": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-29T03": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-29T03": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-29T05": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-27T23",
@@ -624,7 +625,7 @@
 "2026-12-29T05"
 ],
 "rss_desde": "2026-10-04T10:42:43+00:00",
-"rss_hasta": "2026-12-29T00:01:34+00:00"
+"rss_hasta": "2026-12-29T05:01:41+00:00"
 },
 "euronews": {
 "error": {},
@@ -662,7 +663,7 @@
 "2026-12-29T05"
 ],
 "rss_desde": "2026-12-26T10:01:59+00:00",
-"rss_hasta": "2026-12-28T21:29:25+00:00"
+"rss_hasta": "2026-12-29T05:00:33+00:00"
 },
 "france-24": {
 "error": {
@@ -1097,7 +1098,7 @@
 "2026-12-29T05"
 ],
 "rss_desde": "2026-12-26T23:10:01+00:00",
-"rss_hasta": "2026-12-29T04:48:32+00:00"
+"rss_hasta": "2026-12-29T05:07:35+00:00"
 },
 "tehran-times": {
 "error": {},
@@ -1173,7 +1174,7 @@
 "2026-12-29T05"
 ],
 "rss_desde": "2026-12-23T06:00:25+00:00",
-"rss_hasta": "2026-12-29T04:09:26+00:00"
+"rss_hasta": "2026-12-29T05:00:42+00:00"
 },
 "verificat": {
 "error": {},
