@@ -8,7 +8,7 @@
    "period_start": "2026-12-21T00:00:00+01:00",
    "period_end_exclusive": "2026-12-28T00:00:00+01:00",
    "cutoff_at": "2026-12-27T23:00:00+00:00",
-   "generated_at": "2026-12-28T19:31:49+00:00",
+   "generated_at": "2026-12-29T01:46:22+00:00",
    "input_hash": "sha256:01f8516039732e562cc9a26eb7d719fc8e76ec3ec6d9e65bed86d14d8c9cb381",
    "events": 8,
    "json": "semana/2026-W52.json",
