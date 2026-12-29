@@ -327,7 +327,7 @@
 "2026-12-29T14"
 ],
 "rss_desde": "2026-12-27T15:01:01+00:00",
-"rss_hasta": "2026-12-29T13:44:01+00:00"
+"rss_hasta": "2026-12-29T14:00:46+00:00"
 },
 "dw": {
 "error": {},
@@ -515,7 +515,7 @@
 "2026-12-29T14"
 ],
 "rss_desde": "2026-12-26T20:23:23+00:00",
-"rss_hasta": "2026-12-29T13:40:11+00:00"
+"rss_hasta": "2026-12-29T13:49:07+00:00"
 },
 "el-nacional": {
 "error": {},
@@ -562,7 +562,7 @@
 "2026-12-29T14"
 ],
 "rss_desde": "2026-12-25T04:30:00+00:00",
-"rss_hasta": "2026-12-29T13:58:26+00:00"
+"rss_hasta": "2026-12-29T14:03:30+00:00"
 },
 "el-pais": {
 "error": {},
@@ -609,7 +609,7 @@
 "2026-12-29T14"
 ],
 "rss_desde": "2026-12-14T09:00:29+00:00",
-"rss_hasta": "2026-12-29T13:58:46+00:00"
+"rss_hasta": "2026-12-29T14:04:48+00:00"
 },
 "el-periodico": {
 "error": {},
@@ -681,7 +681,8 @@
 "2026-12-29T06": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-29T07": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-29T08": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-29T09": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-29T09": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-29T14": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-27T23",
@@ -773,7 +774,7 @@
 "2026-12-29T14"
 ],
 "rss_desde": "2026-10-04T10:42:43+00:00",
-"rss_hasta": "2026-12-29T13:28:25+00:00"
+"rss_hasta": "2026-12-29T14:00:16+00:00"
 },
 "euronews": {
 "error": {},
