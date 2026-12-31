@@ -162,7 +162,7 @@
 "2026-12-31T01"
 ],
 "rss_desde": "2026-12-27T12:21:12+00:00",
-"rss_hasta": "2026-12-31T00:21:12+00:00"
+"rss_hasta": "2026-12-31T01:08:57+00:00"
 },
 "al-jazeera": {
 "error": {},
@@ -408,7 +408,7 @@
 "2026-12-31T01"
 ],
 "rss_desde": "2026-12-25T00:09:13+00:00",
-"rss_hasta": "2026-12-31T01:09:09+00:00"
+"rss_hasta": "2026-12-31T01:16:09+00:00"
 },
 "cgtn": {
 "error": {},
@@ -1185,7 +1185,8 @@
 "2026-12-30T11": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-30T21": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-30T22": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-31T00": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-31T00": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-31T01": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-27T23",
@@ -1540,7 +1541,7 @@
 "2026-12-31T01"
 ],
 "rss_desde": "2026-12-26T20:19:47+00:00",
-"rss_hasta": "2026-12-31T01:01:50+00:00"
+"rss_hasta": "2026-12-31T01:23:46+00:00"
 },
 "global-times": {
 "error": {},
@@ -2530,7 +2531,7 @@
 "2026-12-31T01"
 ],
 "rss_desde": "2026-12-23T06:00:25+00:00",
-"rss_hasta": "2026-12-31T00:57:15+00:00"
+"rss_hasta": "2026-12-31T01:09:30+00:00"
 },
 "verificat": {
 "error": {},
