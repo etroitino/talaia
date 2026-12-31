@@ -1449,7 +1449,8 @@
 "2026-12-31T11": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-31T14": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-31T16": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-31T18": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-31T18": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-31T19": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-27T23",
@@ -1747,7 +1748,7 @@
 "2026-12-31T19"
 ],
 "rss_desde": "2026-12-26T10:01:59+00:00",
-"rss_hasta": "2026-12-31T18:55:37+00:00"
+"rss_hasta": "2026-12-31T19:00:10+00:00"
 },
 "france-24": {
 "error": {
@@ -1875,10 +1876,11 @@
 "2026-12-31T15",
 "2026-12-31T16",
 "2026-12-31T17",
-"2026-12-31T18"
+"2026-12-31T18",
+"2026-12-31T19"
 ],
 "rss_desde": "2026-12-26T20:19:47+00:00",
-"rss_hasta": "2026-12-31T17:16:24+00:00"
+"rss_hasta": "2026-12-31T19:00:50+00:00"
 },
 "global-times": {
 "error": {},
