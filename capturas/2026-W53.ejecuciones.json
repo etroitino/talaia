@@ -1493,7 +1493,8 @@
 "2026-12-31T16": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-31T18": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
 "2026-12-31T19": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
-"2026-12-31T20": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
+"2026-12-31T20": "sin entradas (<unknown>:18:88: not well-formed (invalid token))",
+"2026-12-31T22": "sin entradas (<unknown>:18:88: not well-formed (invalid token))"
 },
 "ok": [
 "2026-12-27T23",
@@ -1935,7 +1936,7 @@
 "2026-12-31T22"
 ],
 "rss_desde": "2026-12-26T20:19:47+00:00",
-"rss_hasta": "2026-12-31T21:10:14+00:00"
+"rss_hasta": "2026-12-31T22:18:34+00:00"
 },
 "global-times": {
 "error": {},
@@ -3181,7 +3182,7 @@
 "2026-12-31T22"
 ],
 "rss_desde": "2026-12-23T06:00:25+00:00",
-"rss_hasta": "2026-12-31T21:27:09+00:00"
+"rss_hasta": "2026-12-31T22:14:26+00:00"
 },
 "verificat": {
 "error": {},
