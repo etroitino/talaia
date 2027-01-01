@@ -3087,13 +3087,14 @@
 "2027-01-01T02"
 ],
 "rss_desde": "2026-12-26T23:10:01+00:00",
-"rss_hasta": "2027-01-01T01:11:00+00:00"
+"rss_hasta": "2027-01-01T02:13:01+00:00"
 },
 "tehran-times": {
 "error": {
 "2026-12-31T21": "The read operation timed out",
 "2026-12-31T22": "The read operation timed out",
-"2027-01-01T01": "The read operation timed out"
+"2027-01-01T01": "The read operation timed out",
+"2027-01-01T02": "The read operation timed out"
 },
 "ok": [
 "2026-12-27T23",
