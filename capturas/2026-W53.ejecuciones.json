@@ -1309,7 +1309,7 @@
 "2027-01-01T14"
 ],
 "rss_desde": "2026-12-26T20:23:23+00:00",
-"rss_hasta": "2027-01-01T13:42:27+00:00"
+"rss_hasta": "2027-01-01T14:07:03+00:00"
 },
 "el-nacional": {
 "error": {},
@@ -1547,7 +1547,7 @@
 "2027-01-01T14"
 ],
 "rss_desde": "2026-12-14T09:00:29+00:00",
-"rss_hasta": "2027-01-01T13:57:07+00:00"
+"rss_hasta": "2027-01-01T14:13:37+00:00"
 },
 "el-periodico": {
 "error": {
@@ -2079,7 +2079,7 @@
 "2027-01-01T14"
 ],
 "rss_desde": "2026-12-26T10:01:59+00:00",
-"rss_hasta": "2027-01-01T14:00:52+00:00"
+"rss_hasta": "2027-01-01T14:29:03+00:00"
 },
 "france-24": {
 "error": {
@@ -3427,7 +3427,7 @@
 "2027-01-01T14"
 ],
 "rss_desde": "2026-12-26T23:10:01+00:00",
-"rss_hasta": "2027-01-01T13:43:48+00:00"
+"rss_hasta": "2027-01-01T14:18:26+00:00"
 },
 "tehran-times": {
 "error": {
@@ -3437,7 +3437,8 @@
 "2027-01-01T02": "The read operation timed out",
 "2027-01-01T03": "The read operation timed out",
 "2027-01-01T08": "The read operation timed out",
-"2027-01-01T09": "The read operation timed out"
+"2027-01-01T09": "The read operation timed out",
+"2027-01-01T14": "The read operation timed out"
 },
 "ok": [
 "2026-12-27T23",
@@ -3673,7 +3674,7 @@
 "2027-01-01T14"
 ],
 "rss_desde": "2026-12-23T06:00:25+00:00",
-"rss_hasta": "2027-01-01T14:00:20+00:00"
+"rss_hasta": "2027-01-01T14:11:33+00:00"
 },
 "verificat": {
 "error": {},
