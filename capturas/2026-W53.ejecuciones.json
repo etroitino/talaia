@@ -1638,7 +1638,7 @@
 "2027-01-01T21"
 ],
 "rss_desde": "2026-12-14T09:00:29+00:00",
-"rss_hasta": "2027-01-01T20:37:01+00:00"
+"rss_hasta": "2027-01-01T20:52:31+00:00"
 },
 "el-periodico": {
 "error": {
@@ -2074,7 +2074,7 @@
 "2027-01-01T21"
 ],
 "rss_desde": "2025-12-31T08:27:08+00:00",
-"rss_hasta": "2027-01-01T19:59:42+00:00"
+"rss_hasta": "2027-01-01T20:54:35+00:00"
 },
 "euronews": {
 "error": {},
@@ -2358,7 +2358,7 @@
 "2027-01-01T21"
 ],
 "rss_desde": "2026-12-26T20:19:47+00:00",
-"rss_hasta": "2027-01-01T20:13:54+00:00"
+"rss_hasta": "2027-01-01T20:55:44+00:00"
 },
 "global-times": {
 "error": {},
@@ -3625,7 +3625,7 @@
 "2027-01-01T21"
 ],
 "rss_desde": "2026-12-26T23:10:01+00:00",
-"rss_hasta": "2027-01-01T20:37:10+00:00"
+"rss_hasta": "2027-01-01T21:07:11+00:00"
 },
 "tehran-times": {
 "error": {
@@ -3640,7 +3640,8 @@
 "2027-01-01T15": "The read operation timed out",
 "2027-01-01T16": "The read operation timed out",
 "2027-01-01T17": "The read operation timed out",
-"2027-01-01T20": "The read operation timed out"
+"2027-01-01T20": "The read operation timed out",
+"2027-01-01T21": "The read operation timed out"
 },
 "ok": [
 "2026-12-27T23",
