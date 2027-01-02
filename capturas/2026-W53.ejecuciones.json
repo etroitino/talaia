@@ -260,7 +260,7 @@
 "2027-01-02T01"
 ],
 "rss_desde": "2026-12-27T12:21:12+00:00",
-"rss_hasta": "2027-01-02T00:50:51+00:00"
+"rss_hasta": "2027-01-02T01:10:40+00:00"
 },
 "al-jazeera": {
 "error": {},
@@ -1690,7 +1690,7 @@
 "2027-01-02T01"
 ],
 "rss_desde": "2026-12-14T09:00:29+00:00",
-"rss_hasta": "2027-01-01T23:28:31+00:00"
+"rss_hasta": "2027-01-02T01:18:56+00:00"
 },
 "el-periodico": {
 "error": {
@@ -3742,7 +3742,7 @@
 "2027-01-02T01"
 ],
 "rss_desde": "2026-12-26T23:10:01+00:00",
-"rss_hasta": "2027-01-02T00:46:15+00:00"
+"rss_hasta": "2027-01-02T01:26:15+00:00"
 },
 "tehran-times": {
 "error": {
@@ -3760,7 +3760,8 @@
 "2027-01-01T20": "The read operation timed out",
 "2027-01-01T21": "The read operation timed out",
 "2027-01-01T22": "The read operation timed out",
-"2027-01-01T23": "The read operation timed out"
+"2027-01-01T23": "The read operation timed out",
+"2027-01-02T01": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
 },
 "ok": [
 "2026-12-27T23",
@@ -4018,7 +4019,7 @@
 "2027-01-02T01"
 ],
 "rss_desde": "2026-12-23T06:00:25+00:00",
-"rss_hasta": "2027-01-02T00:57:57+00:00"
+"rss_hasta": "2027-01-02T01:08:23+00:00"
 },
 "verificat": {
 "error": {
